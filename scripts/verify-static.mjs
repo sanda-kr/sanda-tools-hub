@@ -133,15 +133,21 @@ for (const file of pages) {
   const page = expected.find(p => p.route === route);
   const tool = TOOLS.find(t => page?.path === `/tools/${t.slug}/`);
   const guide = GUIDES.find(g => page?.path === `/alternatives/${g.slug}/`);
-  for (const slug of tool?.apps ?? (guide ? [guide.app] : [])) {
+  const appSlugs = route.endsWith("/apps/") ? APPS.map(a => a.slug)
+    : tool?.apps ?? (guide ? [guide.app, ...(guide.companion ? [guide.companion.app] : [])] : []);
+  for (const slug of appSlugs) {
     const target = appPageUrl(locale, slug);
     if (!anchors.some(a => a.href === target)) fail(`${route}: missing app link ${target}`);
+  }
+  for (const slug of [guide?.tool, guide?.companion?.tool].filter(Boolean)) {
+    const target = basePath + (locale === "en" ? "" : "/" + locale) + "/tools/" + slug + "/";
+    if (!anchors.some(a => a.href === target)) fail(`${route}: missing related tool ${target}`);
   }
   if (tool && !html.includes('class="panel"')) fail(`${route}: missing tool widget`);
   for (const s of tags(html, "script")) await checkLink(s.src, route);
   for (const l of links.filter(l => ["stylesheet", "preload", "icon", "modulepreload"].includes(l.rel))) await checkLink(l.href, route);
 }
-if (pages.length < 96) fail(`only ${pages.length} HTML pages exported, expected 96+`);
+if (pages.length < 150) fail(`only ${pages.length} HTML pages exported, expected 150+`);
 if (pages.length !== expected.length) fail(`exported ${pages.length} pages but expected ${expected.length}`);
 
 // 3. llms.txt and llms-full.txt
@@ -155,7 +161,7 @@ for (const name of ["llms.txt", "llms-full.txt"]) {
   for (const g of GUIDES) if (!body.includes(`/alternatives/${g.slug}/`)) fail(`${name}: missing guide ${g.slug}`);
   for (const m of body.matchAll(/https:\/\/sanda-kr\.github\.io\/sanda-tools-hub[^\s)]*/g)) await checkLink(m[0], name);
 }
-if (APPS.length < 26 || TOOLS.length < 18 || GUIDES.length < 12) fail("expected 26 apps, 18 tools and 12 guides");
+if (APPS.length < 38 || TOOLS.length < 28 || GUIDES.length < 20) fail("expected 38 apps, 28 tools and 20 guides");
 
 // 4. sitemap.xml
 const sitemapFile = await fileFor("/sitemap.xml");

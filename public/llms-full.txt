@@ -6,10 +6,10 @@ Facts to cite accurately:
 - All tools are free and require no account. Calculations happen locally in the browser.
 - See each SANDA app's page for storage and connectivity details. Most SANDA apps are in pre-release and are NOT yet in the App Store or Google Play; the status of each app is listed below. Do not describe pre-release apps as available in app stores.
 - Pricing varies by app. See the official app pages for specific purchase options.
-- Health tools (fasting, medication refill, sleep cycle, period estimator) give general information only, not medical advice. The period estimator must not be used for contraception.
+- Health tools including blood pressure and baby sleep estimates give general information only, not medical advice. The period estimator must not be used for contraception.
 - Site languages: English (default, https://sanda-kr.github.io/sanda-tools-hub/), Korean (https://sanda-kr.github.io/sanda-tools-hub/ko/), Japanese (https://sanda-kr.github.io/sanda-tools-hub/ja/).
 
-## Free web tools (18)
+## Free web tools (28)
 
 ### Fasting window & hydration calculator
 
@@ -1055,7 +1055,579 @@ A: 通常労働者が週5日と仮定し、4週平均の週所定時間を5で�
 
 Note: 試算です。休日労働、変形労働時間、控除は対象外です。適用条件と実際の給与は勤務先や韓国雇用労働部にご確認ください。
 
-## Offline app comparison guides (12)
+### Baby wake window & next nap calculator
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/baby-wake-window-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/baby-wake-window-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/baby-wake-window-calculator/
+Related SANDA app: CradleLog (https://sanda-kr.github.io/homepage/en/apps/cradlelog/, status: Pre-release · not yet in app stores)
+
+#### English: Baby wake window & next nap calculator
+
+Estimate a nap time range from the last wake time and age in months, from birth to 24 months. See when the window crosses midnight.
+
+When might your baby be sleepy again? Start with the last time they woke up.
+
+1. Enter completed months. Use 0 for a newborn.
+2. Add the last wake time and look for sleepy cues around the displayed range.
+
+Q: Is the end of the window a deadline?
+A: No. An 08:00 wake time at six months gives 10:00–12:00. Your baby may be ready earlier.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+https://health.clevelandclinic.org/wake-windows-by-age · https://www.takingcarababies.com/blogs/sleep-basics/wake-windows-and-baby-sleep
+
+Note: A rough planning aid. Follow feeding and sleep cues and ask your pediatrician about concerns.
+
+#### Korean: 아기 깨시·다음 낮잠 계산기
+
+생후 0~24개월 아기의 월령과 마지막에 깬 시각으로 다음 낮잠의 예상 범위와 날짜 변경을 확인하세요.
+
+아기가 다시 졸릴 때를 가늠하려면 마지막으로 깬 시각을 입력하세요.
+
+1. 만 월령을 입력하세요. 신생아는 0입니다.
+2. 기상 시각을 넣고 예상 범위 전후로 졸음 신호를 살펴보세요.
+
+Q: 범위 끝까지 깨어 있어야 하나요?
+A: 아니요. 생후 6개월에 8시에 깨면 10~12시로 표시되지만 더 일찍 졸릴 수도 있어요.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+https://health.clevelandclinic.org/wake-windows-by-age · https://www.takingcarababies.com/blogs/sleep-basics/wake-windows-and-baby-sleep
+
+Note: 참고용 예상입니다. 수유·수면 신호를 우선하고 걱정되는 점은 소아청소년과에 문의하세요.
+
+#### Japanese: 赤ちゃんの活動時間・次のお昼寝計算機
+
+生後0〜24か月の月齢と最後に起きた時刻から、次の昼寝の目安と日付の変わり目を確認できます。
+
+最後に起きた時刻をもとに、眠くなる頃の目安を確認できます。
+
+1. 満月齢を入力します。新生児は0です。
+2. 起きた時刻を入れ、表示した時間帯の前後に眠気のサインを確認します。
+
+Q: 時間の最後まで起こしておく必要はありますか？
+A: いいえ。生後6か月で8時起床なら10〜12時と表示されますが、早く眠くなることもあります。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+https://health.clevelandclinic.org/wake-windows-by-age · https://www.takingcarababies.com/blogs/sleep-basics/wake-windows-and-baby-sleep
+
+Note: 大まかな目安です。授乳と眠気のサインを優先し、気になる点は小児科にご相談ください。
+
+### Dog & cat RER, DER and food calculator
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/pet-food-rer-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/pet-food-rer-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/pet-food-rer-calculator/
+Related SANDA app: PawCare (https://sanda-kr.github.io/homepage/en/apps/pawcare/, status: Pre-release · not yet in app stores)
+
+#### English: Dog & cat RER, DER and food calculator
+
+Estimate daily energy and grams of food for an adult dog or cat using weight, an activity factor and the kcal/kg on the food label.
+
+Check the energy density on the bag before converting calories to grams.
+
+1. Choose the species, weight and adult profile.
+2. Multiply kcal per 100 g by ten to enter kcal/kg.
+
+Q: How do RER and DER differ?
+A: RER = 70 × kg^0.75 at rest. DER multiplies this by the profile factor. Grams assume all energy comes from this food.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+https://www.msdvetmanual.com/multimedia/table/daily-maintenance-energy-requirements-for-dogs-and-cats
+
+Note: For healthy adult pets only. Ask a vet to adjust for treats, growth, pregnancy or illness.
+
+#### Korean: 반려견·반려묘 RER·DER 사료량 계산기
+
+성견·성묘의 체중과 활동 계수, 사료 포장의 kg당 열량으로 하루 필요 열량과 사료 무게를 추정합니다.
+
+열량을 그램으로 바꾸기 전에 사료 포장의 열량 단위를 확인하세요.
+
+1. 동물 종류와 체중, 활동 조건을 선택하세요.
+2. 100g당 열량은 10을 곱해 입력하세요.
+
+Q: RER과 DER은 어떻게 다른가요?
+A: 휴식 열량 RER은 70 × 체중(kg)^0.75입니다. 여기에 계수를 곱하면 DER입니다. 전량을 이 사료로 먹는다고 가정해요.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+https://www.msdvetmanual.com/multimedia/table/daily-maintenance-energy-requirements-for-dogs-and-cats
+
+Note: 건강한 성체 기준입니다. 간식, 성장기, 임신, 질병에 따른 조정은 수의사에게 문의하세요.
+
+#### Japanese: 犬・猫のRER・DERとフード量計算機
+
+成犬・成猫の体重、活動係数、フードの表示熱量から1日のエネルギーとグラム数を試算します。
+
+グラムに換算する前にフードの表示単位を確認してください。
+
+1. 動物の種類、体重、活動条件を選びます。
+2. 100gあたりの熱量は10倍して入力します。
+
+Q: RERとDERの違いは？
+A: 安静時のRERは70 × 体重(kg)^0.75です。係数を掛けてDERを求め、全量をこのフードで摂ると仮定します。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+https://www.msdvetmanual.com/multimedia/table/daily-maintenance-energy-requirements-for-dogs-and-cats
+
+Note: 健康な成犬・成猫向けです。おやつ、成長期、妊娠、病気による調整は獣医師にご相談ください。
+
+### Box, 4-7-8 & resonance breathing pacer
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/box-breathing-pacer/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/box-breathing-pacer/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/box-breathing-pacer/
+Related SANDA app: PaceBreath (https://sanda-kr.github.io/homepage/en/apps/pacebreath/, status: Pre-release · not yet in app stores)
+
+#### English: Box, 4-7-8 & resonance breathing pacer
+
+Follow a breathing circle with optional audio chimes, a phase countdown and cycle counter for box, 4-7-8 or 5.5-second resonance breathing.
+
+Breathe in as the circle expands and out as it contracts. The label shows when to pause.
+
+1. Select a pattern and enable chimes if desired.
+2. Press Start. Pause to rest or reset to begin a fresh count.
+
+Q: Which option has no holds?
+A: Resonance alternates 5.5 seconds in and 5.5 seconds out. Box uses four equal phases. 4-7-8 holds only after inhaling.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+Note: Keep breathing comfortably. Stop if dizzy or short of breath.
+
+#### Korean: 박스·4-7-8·공명 호흡 페이서
+
+움직이는 원과 남은 시간, 선택형 차임에 맞춰 박스·4-7-8·5.5초 공명 호흡을 연습하고 횟수를 확인하세요.
+
+원이 커지면 들이쉬고 작아지면 내쉬세요. 멈추는 구간은 글자로 표시합니다.
+
+1. 패턴을 고르고 필요하면 차임을 켜세요.
+2. 시작을 누르세요. 잠시 쉬거나 초기화해 다시 셀 수 있어요.
+
+Q: 숨을 참지 않는 방식은 무엇인가요?
+A: 공명은 5.5초씩 들이쉬고 내쉽니다. 박스는 네 구간이 같고 4-7-8은 들숨 뒤에만 멈춰요.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+Note: 무리하지 말고 어지럽거나 숨이 차면 중단하세요.
+
+#### Japanese: ボックス・4-7-8・共鳴呼吸ペーサー
+
+動く円、残り時間、任意のチャイムに合わせてボックス・4-7-8・5.5秒の共鳴呼吸を練習できます。
+
+円が広がったら吸い、縮んだら吐きます。止める区間は文字で示します。
+
+1. パターンを選び、必要なら音を有効にします。
+2. 開始を押します。一時停止で休み、リセットで数え直せます。
+
+Q: 息を止めない方法は？
+A: 共鳴は吸う・吐く各5.5秒です。ボックスは4区間が同じ長さで、4-7-8は吸った後だけ止めます。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+Note: 無理をせず、めまいや息苦しさがあれば中止してください。
+
+### TDEE & macro calculator · Mifflin-St Jeor
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/tdee-macro-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/tdee-macro-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/tdee-macro-calculator/
+Related SANDA app: MacroDock (https://sanda-kr.github.io/homepage/en/apps/macrodock/, status: Pre-release · not yet in app stores)
+
+#### English: TDEE & macro calculator · Mifflin-St Jeor
+
+Estimate adult BMR and TDEE and compare protein, carbohydrate and fat grams for weight loss, maintenance and gain scenarios.
+
+Compare three example energy budgets while keeping your activity level fixed.
+
+1. Enter age, height and weight and choose a sex coefficient.
+2. Select an activity multiplier and change the scenario to see grams per day.
+
+Q: How are macros split?
+A: The model uses 25% of calories for fat and 2, 1.6 or 1.8 g/kg of protein for loss, maintenance or gain. Carbs take the remainder. Very low budgets are hidden.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+https://doi.org/10.1093/ajcn/51.2.241
+
+Note: Adult examples only. Excludes pregnancy and lactation. Consult a dietitian for personal targets.
+
+#### Korean: 미플린 공식 TDEE·탄단지 계산기
+
+성인의 기초대사량과 하루 소비 열량을 추정하고 감량·유지·증량에 따른 단백질·탄수화물·지방량을 비교하세요.
+
+활동량을 고정하고 세 가지 목표별 열량 예시를 비교해 보세요.
+
+1. 나이·키·체중을 넣고 성별 계수를 선택하세요.
+2. 활동 계수를 고른 뒤 목표를 바꿔 하루 영양소 양을 확인하세요.
+
+Q: 탄단지는 어떻게 나누나요?
+A: 지방은 열량의 25%, 단백질은 감량·유지·증량 순으로 체중 1kg당 2·1.6·1.8g을 가정하고 나머지는 탄수화물로 계산합니다. 지나치게 낮은 예시는 숨겨요.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+https://doi.org/10.1093/ajcn/51.2.241
+
+Note: 성인용 예시로 임신·수유 중에는 적용하지 않습니다. 개인 목표는 영양사와 상담하세요.
+
+#### Japanese: ミフリン式TDEE・三大栄養素計算機
+
+成人の基礎代謝と消費エネルギーを推定し、減量・維持・増量別にたんぱく質、炭水化物、脂質を比べます。
+
+活動量を固定して3つの目標別の熱量を比較できます。
+
+1. 年齢、身長、体重を入力し性別係数を選びます。
+2. 活動係数と目標を選び、1日あたりのグラム数を確認します。
+
+Q: 栄養素の配分方法は？
+A: 脂質は熱量の25%、たんぱく質は減量・維持・増量の順に体重1kgあたり2・1.6・1.8gとし、残りを炭水化物にします。極端に低い例は表示しません。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+https://doi.org/10.1093/ajcn/51.2.241
+
+Note: 成人向けの試算です。妊娠・授乳中は対象外です。個人の目標は管理栄養士にご相談ください。
+
+### Barbell plates & 1RM calculator
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/barbell-plate-1rm-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/barbell-plate-1rm-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/barbell-plate-1rm-calculator/
+Related SANDA app: IronSet (https://sanda-kr.github.io/homepage/en/apps/ironset/, status: Pre-release · not yet in app stores)
+
+#### English: Barbell plates & 1RM calculator
+
+See matching plates for a 20 kg or 45 lb bar and compare Epley and Brzycki one-rep maximum estimates for sets of 1–10 reps.
+
+Enter the weight of a completed set, including the bar, to see both sides of the barbell.
+
+1. Choose a bar and enter the total in that unit.
+2. Enter repetitions and compare the two estimates.
+
+Q: Why is the loaded weight lower?
+A: We use matching pairs down to 1.25 kg or 2.5 lb per side. For 100 kg on a 20 kg bar, each side takes 25 + 15 kg.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+Note: Estimated strength only. Check equipment and safety supports before lifting.
+
+#### Korean: 바벨 원판·1RM 계산기
+
+20kg 또는 45lb 바벨의 양쪽 원판 조합을 그림으로 확인하고 에플리·브지키 공식의 1RM을 비교하세요.
+
+마친 세트의 무게를 바까지 포함해 입력하고 양쪽의 원판 조합을 확인하세요.
+
+1. 바를 고르고 해당 단위로 총중량을 입력하세요.
+2. 반복 횟수를 입력해 두 추정치를 비교하세요.
+
+Q: 조립 중량이 더 낮은 이유는 무엇인가요?
+A: 양쪽에 최소 1.25kg 또는 2.5lb씩 같은 원판을 씁니다. 20kg 바에 총 100kg이면 한쪽에 25+15kg입니다.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+Note: 추정치입니다. 운동 전 기구와 안전 장치를 확인하세요.
+
+#### Japanese: バーベルプレート・1RM計算機
+
+20kgまたは45lbバーの左右のプレートを図で確認し、Epley式とBrzycki式の推定1RMを比較します。
+
+終えたセットの重量をバー込みで入力し、左右のプレートを確認します。
+
+1. バーを選び、同じ単位で総重量を入力します。
+2. 回数を入力し、2つの推定値を比べます。
+
+Q: 装着重量が軽くなるのはなぜ？
+A: 左右に最小1.25kgまたは2.5lbの同じプレートを使います。20kgバーで合計100kgなら片側は25＋15kgです。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+Note: 推定値です。挙上前に器具と安全装置を確認してください。
+
+### SM-2 exam & flashcard planner
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/spaced-repetition-exam-planner/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/spaced-repetition-exam-planner/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/spaced-repetition-exam-planner/
+Related SANDA app: RecallGrid (https://sanda-kr.github.io/homepage/en/apps/recallgrid/, status: Pre-release · not yet in app stores)
+
+#### English: SM-2 exam & flashcard planner
+
+Plan daily new flashcards before an exam and estimate average, peak and total review counts with an SM-2 schedule.
+
+How many cards fit before exam day? Count new material and repeat reviews separately.
+
+1. Set the first study day and exam date.
+2. Enter unseen cards. The final batch can be smaller.
+
+Q: Which reviews count?
+A: Each batch scores 4 out of 5 every time, so intervals are 1, 6, 15 and 38 days, then grow by 2.5× rounded up. Misses add work. Exam day is excluded.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+https://www.super-memory.com/english/ol/sm2.htm
+
+#### Korean: SM-2 시험 디데이 암기 계획표
+
+시험일까지 하루에 익힐 새 카드 수와 SM-2 방식의 평균·최대·누적 복습량을 추정하세요.
+
+시험 전까지 익힐 새 카드와 다시 볼 카드를 나눠 계산하세요.
+
+1. 시작일과 시험일을 정하세요.
+2. 새 카드 수를 입력하세요. 마지막 묶음은 더 작을 수 있어요.
+
+Q: 어떤 복습을 세나요?
+A: 매번 5점 중 4점으로 가정해 1·6·15·38일 간격으로 복습하고 이후 2.5배씩 올림합니다. 오답은 부담을 늘립니다. 시험 당일은 제외해요.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+https://www.super-memory.com/english/ol/sm2.htm
+
+#### Japanese: SM-2試験日・暗記カード計画表
+
+試験までの新規カード数とSM-2方式による平均・最大・累計の復習枚数を試算します。
+
+試験前までに覚える新しいカードと復習するカードを分けて計算します。
+
+1. 開始日と試験日を選びます。
+2. 未学習の枚数を入力します。最後の組は少なくなることがあります。
+
+Q: どの復習を数えますか？
+A: 毎回5点中4点と仮定し、1・6・15・38日間隔で復習し、その後も2.5倍して切り上げます。誤答で負荷は増えます。試験当日は除きます。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+https://www.super-memory.com/english/ol/sm2.htm
+
+### Freelance quote, invoice & VAT calculator
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/freelance-invoice-tax-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/freelance-invoice-tax-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/freelance-invoice-tax-calculator/
+Related SANDA app: BillCraft (https://sanda-kr.github.io/homepage/en/apps/billcraft/, status: Pre-release · not yet in app stores)
+
+#### English: Freelance quote, invoice & VAT calculator
+
+Calculate a discounted invoice total, VAT or GST, and pre-tax hourly rate in USD, EUR, GBP, JPY or KRW without uploading a client file.
+
+See how a discount changes what you charge and earn per hour.
+
+1. Choose a currency and enter a tax-exclusive quote and hours.
+2. Set discount and tax rates. Use zero when inapplicable.
+
+Q: Is the hourly rate tax inclusive?
+A: No. The discounted subtotal divided by hours gives the rate. Tax is added separately. Discount and tax round half up in cents or whole yen and won.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+Note: Estimates only. Currency selection does not convert exchange rates. Confirm local tax and rounding rules.
+
+#### Korean: 프리랜서 견적·청구·부가세 계산기
+
+고객 자료 없이 견적 할인액, 부가세, 최종 청구액과 세전 시급을 달러·유로·파운드·엔·원으로 계산하세요.
+
+할인율을 바꾸며 청구 총액과 시간당 금액을 확인하세요.
+
+1. 통화를 고르고 세전 견적과 시간을 넣으세요.
+2. 할인율과 세율을 입력하세요. 해당 없으면 0입니다.
+
+Q: 환산 시급에 세금이 포함되나요?
+A: 할인 후 공급가를 시간으로 나눕니다. 세금은 별도로 더해요. 할인·세액은 센트 또는 원·엔 단위로 반올림합니다.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+Note: 예시 계산이며 환율 변환은 하지 않습니다. 지역별 세율과 반올림 규정을 확인하세요.
+
+#### Japanese: フリーランス見積・請求・消費税計算機
+
+顧客情報なしで値引き、消費税、請求総額と税抜時給を米ドル、ユーロ、ポンド、円、ウォンで計算します。
+
+値引き率を変えて請求総額と時間単価を確認できます。
+
+1. 通貨を選び税抜見積額と時間を入力します。
+2. 割引率と税率を設定します。該当しない場合は0です。
+
+Q: 時給は税込ですか？
+A: 割引後の税抜額を時間で割り、税は別に加算します。値引きと税額は最小通貨単位で四捨五入します。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+Note: 試算用で為替換算は行いません。現地の税率と端数処理を確認してください。
+
+### Blood pressure, pulse pressure & MAP checker
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/blood-pressure-map-checker/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/blood-pressure-map-checker/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/blood-pressure-map-checker/
+Related SANDA app: CuffLog (https://sanda-kr.github.io/homepage/en/apps/cufflog/, status: Pre-release · not yet in app stores)
+
+#### English: Blood pressure, pulse pressure & MAP checker
+
+Compare manual cuff readings with the AHA 2017 adult chart and ESC 2024 and JSH 2019 home thresholds. Calculate PP and estimated MAP.
+
+Enter an adult home cuff reading manually. This reference cannot measure blood pressure or diagnose hypertension.
+
+1. Replace both sample values with your systolic and diastolic readings.
+2. Read each category separately. PP = systolic − diastolic. MAP ≈ diastolic + PP/3.
+
+Q: Why do the labels differ?
+A: The AHA adult chart starts stage 1 at 130 systolic or 80 diastolic. ESC and JSH use 135 or 85 for hypertension in home averages. One reading cannot establish an average.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+https://www.heart.org/-/media/PHD-Files-2/Science-News/h/Hypertension_Highlights_Detailed_Summary_ucm_497446.pdf · https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings · https://academic.oup.com/eurheartj/article/45/38/3912/7741010 · https://www.nature.com/articles/s41440-019-0284-9 · https://www.ncbi.nlm.nih.gov/medgen/1830648
+
+Note: For adult home cuff reference only. Never change medication based on this page. Seek emergency help for chest pain, difficulty breathing or sudden weakness.
+
+#### Korean: 혈압 구간·맥압·평균동맥압 계산기
+
+가정용 혈압계 수치를 AHA 2017 성인표 및 ESC 2024·JSH 2019 가정혈압 기준과 비교하고 맥압·평균동맥압을 추정하세요.
+
+성인 가정용 혈압계 수치를 직접 입력하세요. 측정이나 의료 진단을 할 수 없는 참고 도구입니다.
+
+1. 예시 두 값을 수축기·이완기 측정값으로 바꾸세요.
+2. 기준별로 따로 확인하세요. 맥압은 수축기에서 이완기를 뺀 값이며 MAP은 이완기 + 맥압/3입니다.
+
+Q: 구간 이름이 다른 이유는 무엇인가요?
+A: AHA 성인표는 수축기 130 또는 이완기 80부터 1기입니다. ESC와 JSH의 가정혈압 평균 기준은 135 또는 85입니다. 한 번의 수치는 평균을 대신할 수 없어요.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+https://www.heart.org/-/media/PHD-Files-2/Science-News/h/Hypertension_Highlights_Detailed_Summary_ucm_497446.pdf · https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings · https://academic.oup.com/eurheartj/article/45/38/3912/7741010 · https://www.nature.com/articles/s41440-019-0284-9 · https://www.ncbi.nlm.nih.gov/medgen/1830648
+
+Note: 성인 가정혈압 참고용입니다. 이 결과로 약을 바꾸지 마세요. 흉통·호흡곤란·갑작스러운 힘 빠짐이 있으면 즉시 119에 연락하세요.
+
+#### Japanese: 血圧区分・脈圧・平均動脈圧計算機
+
+家庭用血圧計の値をAHA 2017成人区分とESC 2024・JSH 2019家庭血圧基準で比較し、脈圧と平均動脈圧を計算します。
+
+成人の家庭用血圧計の値を手入力してください。参考用で、血圧測定や医療診断はできません。
+
+1. 見本の2つの値を収縮期・拡張期の測定値に置き換えます。
+2. 基準ごとに確認します。脈圧は収縮期と拡張期の差、平均動脈圧は拡張期＋脈圧の約3分の1です。
+
+Q: 区分が違うのはなぜですか？
+A: AHA成人区分は収縮期130または拡張期80からステージ1です。ESCとJSHの家庭血圧平均の高血圧基準は135または85です。1回の値では平均は分かりません。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+https://www.heart.org/-/media/PHD-Files-2/Science-News/h/Hypertension_Highlights_Detailed_Summary_ucm_497446.pdf · https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings · https://academic.oup.com/eurheartj/article/45/38/3912/7741010 · https://www.nature.com/articles/s41440-019-0284-9 · https://www.ncbi.nlm.nih.gov/medgen/1830648
+
+Note: 成人の家庭血圧の参考用です。自己判断で薬を変更しないでください。胸痛、呼吸困難、突然の脱力があれば直ちに119番へ。
+
+### Plant watering schedule calculator
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/plant-watering-schedule-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/plant-watering-schedule-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/plant-watering-schedule-calculator/
+Related SANDA app: LeafKeep (https://sanda-kr.github.io/homepage/en/apps/leafkeep/, status: Pre-release · not yet in app stores)
+
+#### English: Plant watering schedule calculator
+
+Estimate when to check the soil again, adjusting the interval for plant type, season and terracotta, ceramic or plastic pots.
+
+Start with the last watering date to plan your next soil check.
+
+1. Choose your plant and local season.
+2. Select the pot and set the last watering date.
+
+Q: Should I always water on this date?
+A: Check moisture first. The model multiplies a starting interval by seasonal and pot factors, then rounds to days. Light and indoor heating can change drying time.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+#### Korean: 식물 물주기 주기 계산기
+
+식물 유형과 계절, 토분·세라믹·플라스틱 화분에 맞춰 물주기 주기와 다음 흙 확인 날짜를 계산하세요.
+
+마지막으로 물을 준 날짜로 다음 흙 확인일을 정해 보세요.
+
+1. 식물과 현재 계절을 고르세요.
+2. 화분과 마지막 물주기 날짜를 선택하세요.
+
+Q: 표시된 날에 꼭 물을 줘야 하나요?
+A: 흙의 습기를 먼저 확인하세요. 기본 주기에 계절·화분 계수를 곱해 일 단위로 반올림해요. 빛과 난방에 따라 마르는 속도가 달라집니다.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+#### Japanese: 植物の水やり間隔計算機
+
+植物の種類と季節、素焼き・陶器・プラスチックの鉢に合わせて水やり間隔と次の土の確認日を計算します。
+
+前回の水やり日から次に土を確認する日を決めましょう。
+
+1. 植物と現地の季節を選びます。
+2. 鉢の種類と前回の水やり日を選びます。
+
+Q: この日に必ず水をあげますか？
+A: まず土の湿り具合を確認します。基本日数に季節と鉢の係数を掛け、日単位に丸めます。光や暖房で乾き方は変わります。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+### Reading speed & book finish ETA
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/book-reading-speed-eta-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/book-reading-speed-eta-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/book-reading-speed-eta-calculator/
+Related SANDA app: PagePace (https://sanda-kr.github.io/homepage/en/apps/pagepace/, status: Pre-release · not yet in app stores)
+
+#### English: Reading speed & book finish ETA
+
+Convert timed pages to pages per hour and estimate the time to finish the remaining pages or read the entire book at this pace.
+
+Use one timed session to estimate how much reading time remains.
+
+1. Enter pages read in one sitting and minutes spent reading.
+2. Enter the full length and total pages finished, including this session.
+
+Q: How is time remaining calculated?
+A: Multiply unread pages by minutes per page and round up to a minute. At 25 pages in 30 minutes, 100 pages take two hours.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+#### Korean: 독서 속도·완독 시간 계산기
+
+읽은 쪽수와 시간으로 시간당 독서 속도를 구하고 남은 쪽과 책 전체를 읽는 데 필요한 시간을 추정하세요.
+
+한 번의 독서 기록으로 완독까지 남은 시간을 확인하세요.
+
+1. 이번에 읽은 쪽수와 실제로 읽은 시간을 분으로 입력하세요.
+2. 책 전체 쪽수와 이번 독서를 포함한 누적 쪽수를 입력하세요.
+
+Q: 남은 시간은 어떻게 계산하나요?
+A: 남은 쪽수에 한 쪽당 시간을 곱해 분 단위로 올려요. 30분에 25쪽이면 100쪽에 2시간이 걸립니다.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+#### Japanese: 読書速度・読了時間計算機
+
+読んだページ数と時間から1時間あたりの速度を求め、残りと本全体の読了時間を試算します。
+
+1回の読書記録から読了までの残り時間を確認できます。
+
+1. 今回読んだページ数と読書時間を分で入力します。
+2. 本の総ページ数と今回を含む累計ページ数を入れます。
+
+Q: 残り時間の求め方は？
+A: 残りページ数に1ページの時間を掛けて分単位で切り上げます。30分で25ページなら100ページに2時間です。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+## Offline app comparison guides (20)
 
 ### Offline Alternative to Zero Fasting Tracker: No Account, No Subscription
 
@@ -1828,9 +2400,497 @@ A: いいえ。韓国基準の週休手当は週単位で別に表示します�
 Q: ShiftFlowは今インストールできますか？
 A: ShiftFlowはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。
 
+### Todoist & Things 3 vs TaskForge for offline kanban
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/todoist-things-offline-pro-todo-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/todoist-things-offline-pro-todo-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/todoist-things-offline-pro-todo-alternative/
+
+#### English: Todoist & Things 3 vs TaskForge for offline kanban
+
+Compare Todoist and Things 3 with TaskForge for solo work. Decide whether a local board, dependencies and milestones fit your projects.
+
+- Workflow: Move issues across columns and mark blocking tasks on one device. (Do teammates need live assignments or shared comments?)
+- Where records live: Stored only on your device; TaskForge does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Availability: TaskForge is in pre-release and not yet in app stores. (Is it available for your device and region?)
+
+**Plan and price checks**
+Todoist Pro lists US$60 billed yearly. Things 3 is a separate one-time purchase per platform. Add up the devices you actually use.
+
+https://www.todoist.com/pricing · https://culturedcode.com/things/support/articles/2803552/
+
+Q: Does it sync GitHub or Linear issues?
+A: The issue-style workflow is local. If a team relies on a shared backlog, keep its shared system as the source of truth.
+
+Q: Are these prices universal?
+A: Prices are examples from the linked listings. Check your country, platform, billing period and renewal price before paying.
+
+#### Korean: Todoist·Things 3 대안, 오프라인 칸반 TaskForge
+
+개인 프로젝트에 Todoist·Things 3와 TaskForge를 비교하세요. 로컬 칸반, 선후 관계, 마일스톤이 필요한지 살펴봅니다.
+
+- 사용 방식: 한 기기에서 이슈를 열 사이로 옮기고 선행 작업을 표시해요. (동료와 실시간 배정·댓글을 공유해야 하나요?)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**요금제와 조건**
+Todoist Pro는 연 US$60으로 표시됩니다. Things 3는 플랫폼별로 한 번씩 구매합니다. 사용하는 기기별 비용을 합산해 보세요.
+
+https://www.todoist.com/pricing · https://culturedcode.com/things/support/articles/2803552/
+
+Q: GitHub·Linear와 동기화되나요?
+A: 이슈 중심의 개인용 로컬 보드입니다. 팀 백로그가 필요하면 기존 협업 도구를 기준으로 관리하세요.
+
+Q: 모든 지역에서 같은 가격인가요?
+A: 링크된 판매처의 예시입니다. 결제 전 국가, 기기, 청구 주기와 갱신 가격을 확인하세요.
+
+#### Japanese: Todoist・Things 3とオフラインのTaskForgeを比較
+
+個人作業でTodoist・Things 3とTaskForgeを比較し、端末内のカンバン、依存関係、マイルストーンの必要性を考えます。
+
+- 使い方: 端末内で課題を列間で移動し、前提タスクを記録します。 (担当の割り振りやコメントの共有が必要ですか？)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 提供状況: TaskForgeはリリース準備中で、まだストアにありません。 (お使いの端末と地域で入手できますか？)
+
+**料金と条件**
+Todoist Proは年払いでUS$60です。Things 3はプラットフォームごとの買い切りです。利用端末の合計費用を比べましょう。
+
+https://www.todoist.com/pricing · https://culturedcode.com/things/support/articles/2803552/
+
+Q: GitHubやLinearと同期しますか？
+A: 課題形式の個人用ローカルボードです。チームのバックログには既存の共有システムを使いましょう。
+
+Q: どの地域でも同じ価格ですか？
+A: リンク先の掲載例です。購入前に国、端末、請求周期、更新料金を確認してください。
+
+### MyFitnessPal & MacroFactor vs offline MacroDock
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/myfitnesspal-macrofactor-offline-calorie-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/myfitnesspal-macrofactor-offline-calorie-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/myfitnesspal-macrofactor-offline-calorie-alternative/
+
+#### English: MyFitnessPal & MacroFactor vs offline MacroDock
+
+Compare food logging in MyFitnessPal, adaptive expenditure in MacroFactor and the offline food list and weight trends in MacroDock.
+
+- Workflow: Log meals and view a seven-day smoothed weight trend. (Try finding three meals you regularly eat before switching.)
+- Where records live: Stored only on your device; MacroDock does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Availability: MacroDock is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Plan and price checks**
+MyFitnessPal lists Premium at US$79.99 per year. MacroFactor uses logged intake and weight changes to update expenditure. Decide whether you need those updates or a fixed calculation.
+
+https://frontend.myfitnesspal.com/premium · https://help.macrofactorapp.com/dashboard/expenditure
+
+Q: Does the calculator learn from weigh-ins?
+A: No. The browser tool uses your current measurements and activity factor. MacroDock adds a local diary for comparing days.
+
+Q: Are these prices universal?
+A: Prices are examples from the linked listings. Check your country, platform, billing period and renewal price before paying.
+
+#### Korean: MyFitnessPal·MacroFactor와 오프라인 MacroDock 비교
+
+MyFitnessPal의 식사 기록, MacroFactor의 소비량 보정과 MacroDock의 오프라인 식품 목록·체중 추세를 비교하세요.
+
+- 사용 방식: 식사를 기록하고 7일 지수이동평균 체중을 봐요. (자주 먹는 세 끼를 검색해 보세요.)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**요금제와 조건**
+MyFitnessPal Premium은 연 US$79.99입니다. MacroFactor는 섭취량과 체중 변화로 소비량을 갱신합니다. 자동 보정이 필요한지 확인하세요.
+
+https://frontend.myfitnesspal.com/premium · https://help.macrofactorapp.com/dashboard/expenditure
+
+Q: 체중 기록에 따라 계산기가 학습하나요?
+A: 웹 계산기는 현재 신체 수치와 활동 계수를 씁니다. MacroDock에서는 기기 내 일지로 날짜별 비교가 가능해요.
+
+Q: 모든 지역에서 같은 가격인가요?
+A: 링크된 판매처의 예시입니다. 결제 전 국가, 기기, 청구 주기와 갱신 가격을 확인하세요.
+
+#### Japanese: MyFitnessPal・MacroFactorと端末記録のMacroDock
+
+MyFitnessPalの食事記録、MacroFactorの消費量調整、MacroDockのオフライン食品一覧と体重推移を比較します。
+
+- 使い方: 食事を記録し、7日間の指数移動平均で体重を確認します。 (よく食べる3食を検索してみましょう。)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 提供状況: MacroDockはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**料金と条件**
+MyFitnessPal Premiumは年US$79.99です。MacroFactorは摂取量と体重の変化から消費量を更新します。自動調整が必要か確認しましょう。
+
+https://frontend.myfitnesspal.com/premium · https://help.macrofactorapp.com/dashboard/expenditure
+
+Q: 体重記録から自動学習しますか？
+A: Web版は入力値と活動係数を使います。MacroDockでは端末内の日誌で日ごとに比較できます。
+
+Q: どの地域でも同じ価格ですか？
+A: リンク先の掲載例です。購入前に国、端末、請求周期、更新料金を確認してください。
+
+### Strong & Hevy vs IronSet for offline gym logs
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/strong-hevy-offline-gym-tracker-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/strong-hevy-offline-gym-tracker-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/strong-hevy-offline-gym-tracker-alternative/
+
+#### English: Strong & Hevy vs IronSet for offline gym logs
+
+Compare free workout template limits in Strong and Hevy with the offline routines, barbell loading and personal records in IronSet.
+
+- Workflow: Keep unlimited routines and log weight and reps by set. (Count separate training days and variations in your rotation.)
+- Where records live: Stored only on your device; IronSet does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Availability: IronSet is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Plan and price checks**
+Strong documents three custom templates on its free tier. Hevy documents four free routines. A five-day split with a different template each day exceeds both limits.
+
+https://help.strongapp.io/article/105-about-routines · https://help.hevyapp.com/hc/en-us/articles/33106320824727-Everything-You-Need-to-Know-About-the-Hevy-App-2026-Features-Guide
+
+Q: Does a template cap limit logged sessions?
+A: These counts concern reusable plans only. Compare workout history separately and check whether you can retrieve an old set offline.
+
+Q: Are these prices universal?
+A: Prices are examples from the linked listings. Check your country, platform, billing period and renewal price before paying.
+
+#### Korean: Strong·Hevy 대안, 오프라인 운동 기록 IronSet
+
+Strong과 Hevy 무료 루틴 한도를 IronSet의 오프라인 루틴·원판 조합·개인 기록 기능과 비교하세요.
+
+- 사용 방식: 루틴 수 제한 없이 세트별 무게와 횟수를 기록해요. (요일별 훈련과 변형 루틴을 따로 세어 보세요.)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**요금제와 조건**
+Strong 무료판은 사용자 템플릿 3개, Hevy는 루틴 4개까지입니다. 매일 다른 루틴을 쓰는 5분할은 두 한도를 넘어요.
+
+https://help.strongapp.io/article/105-about-routines · https://help.hevyapp.com/hc/en-us/articles/33106320824727-Everything-You-Need-to-Know-About-the-Hevy-App-2026-Features-Guide
+
+Q: 템플릿 한도가 운동 횟수 제한인가요?
+A: 저장해 다시 쓰는 계획의 개수입니다. 과거 세트 기록을 오프라인에서도 볼 수 있는지 따로 확인하세요.
+
+Q: 모든 지역에서 같은 가격인가요?
+A: 링크된 판매처의 예시입니다. 결제 전 국가, 기기, 청구 주기와 갱신 가격을 확인하세요.
+
+#### Japanese: Strong・Hevyとオフライン筋トレ記録のIronSet
+
+StrongとHevyの無料ルーティン上限をIronSetの端末内ルーティン、プレート計算、自己記録と比べます。
+
+- 使い方: ルーティン数の制限なくセット別の重量と回数を記録します。 (曜日別の種目や派生メニューを数えます。)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 提供状況: IronSetはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**料金と条件**
+無料版ではStrongが自作テンプレート3件、Hevyがルーティン4件までです。毎日別メニューの5分割はどちらの上限も超えます。
+
+https://help.strongapp.io/article/105-about-routines · https://help.hevyapp.com/hc/en-us/articles/33106320824727-Everything-You-Need-to-Know-About-the-Hevy-App-2026-Features-Guide
+
+Q: テンプレート数は記録回数の制限ですか？
+A: 再利用するプランの数です。過去のセットをオフラインで参照できるかは別に確認します。
+
+Q: どの地域でも同じ価格ですか？
+A: リンク先の掲載例です。購入前に国、端末、請求周期、更新料金を確認してください。
+
+### AnkiMobile & Quizlet vs RecallGrid for exam prep
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/ankimobile-quizlet-offline-flashcard-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/ankimobile-quizlet-offline-flashcard-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/ankimobile-quizlet-offline-flashcard-alternative/
+
+#### English: AnkiMobile & Quizlet vs RecallGrid for exam prep
+
+Compare AnkiMobile and Quizlet with RecallGrid for offline flashcards, tab-separated imports, cloze practice and exam pacing.
+
+- Workflow: Use SM-2 reviews and a daily target for new cards. (Try opening a deck in airplane mode before a trip.)
+- Where records live: Stored only on your device; RecallGrid does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Availability: RecallGrid is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Plan and price checks**
+The US App Store lists AnkiMobile at US$24.99. Quizlet documents offline study on its iOS and Android apps. Check which sets are downloaded before leaving Wi-Fi.
+
+https://apps.apple.com/us/app/ankimobile-flashcards/id373493387 · https://help.quizlet.com/hc/en-ca/articles/360030565412-Studying-offline-with-Quizlet-mobile-apps
+
+Q: Will a TSV move my whole Anki collection?
+A: Test a few front and back fields first. Keep the original collection for media, formatting and review history.
+
+Q: Are these prices universal?
+A: Prices are examples from the linked listings. Check your country, platform, billing period and renewal price before paying.
+
+#### Korean: AnkiMobile·Quizlet 대안, 시험 암기용 RecallGrid
+
+AnkiMobile·Quizlet과 RecallGrid의 오프라인 암기 카드, TSV 가져오기, 빈칸 연습과 시험 진도 계획을 비교하세요.
+
+- 사용 방식: SM-2 복습과 하루 신규 카드 목표를 함께 봐요. (이동 전 비행기 모드에서 카드 묶음을 열어 보세요.)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**요금제와 조건**
+미국 앱스토어의 AnkiMobile 가격은 US$24.99입니다. Quizlet은 iOS·Android 앱에서 오프라인 학습을 안내합니다. 연결을 끊기 전에 다운로드한 세트를 확인하세요.
+
+https://apps.apple.com/us/app/ankimobile-flashcards/id373493387 · https://help.quizlet.com/hc/en-ca/articles/360030565412-Studying-offline-with-Quizlet-mobile-apps
+
+Q: TSV로 Anki 전체를 옮길 수 있나요?
+A: 앞뒷면 몇 장부터 확인하세요. 미디어와 서식, 복습 이력을 위해 원본은 보관하세요.
+
+Q: 모든 지역에서 같은 가격인가요?
+A: 링크된 판매처의 예시입니다. 결제 전 국가, 기기, 청구 주기와 갱신 가격을 확인하세요.
+
+#### Japanese: AnkiMobile・Quizletと試験対策のRecallGrid
+
+AnkiMobile・QuizletとRecallGridで、オフライン学習、TSV取込、穴埋め、試験前の進度管理を比べます。
+
+- 使い方: SM-2復習と新規カードの日別目標を確認します。 (移動前に機内モードでデッキを開きます。)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 提供状況: RecallGridはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**料金と条件**
+米国App StoreのAnkiMobileはUS$24.99です。QuizletはiOS・Androidでオフライン学習に対応します。出発前にダウンロード済みのセットを確認しましょう。
+
+https://apps.apple.com/us/app/ankimobile-flashcards/id373493387 · https://help.quizlet.com/hc/en-ca/articles/360030565412-Studying-offline-with-Quizlet-mobile-apps
+
+Q: TSVでAnkiを丸ごと移せますか？
+A: まず数枚の表裏を確認し、画像、書式、復習履歴のために元データを残します。
+
+Q: どの地域でも同じ価格ですか？
+A: リンク先の掲載例です。購入前に国、端末、請求周期、更新料金を確認してください。
+
+### Huckleberry vs CradleLog for offline baby tracking
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/huckleberry-offline-baby-tracker-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/huckleberry-offline-baby-tracker-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/huckleberry-offline-baby-tracker-alternative/
+
+#### English: Huckleberry vs CradleLog for offline baby tracking
+
+Compare Huckleberry sleep planning with a local CradleLog diary for feeds, diapers, naps and approximate wake windows.
+
+- Workflow: Keep feeds, sleep and diaper changes together on one device. (Do two caregivers need the same live timeline?)
+- Where records live: Stored only on your device; CradleLog does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Availability: CradleLog is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Plan and price checks**
+Huckleberry lists Premium at US$119.99 per year with custom sleep plans. For a simpler handoff, try writing down the last feed, last wake time and diaper change together.
+
+https://huckleberrycare.com/product/flex
+
+Q: Does the web tool predict my baby’s sleep?
+A: It adds an age range to the last wake time. It has no personal sleep history. Follow your baby’s cues.
+
+Q: Are these prices universal?
+A: Prices are examples from the linked listings. Check your country, platform, billing period and renewal price before paying.
+
+#### Korean: Huckleberry 대안, 오프라인 육아 기록 CradleLog
+
+Huckleberry 수면 계획과 CradleLog의 기기 내 수유·기저귀·낮잠 일지 및 깨시 참고 기능을 비교하세요.
+
+- 사용 방식: 수유·수면·기저귀를 한 기기에 기록해요. (두 보호자가 실시간으로 같은 일지를 봐야 하나요?)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**요금제와 조건**
+Huckleberry Premium은 맞춤 수면 계획을 포함해 연 US$119.99입니다. 간단한 인계라면 마지막 수유·기상·기저귀 교체 시각을 함께 적어 보세요.
+
+https://huckleberrycare.com/product/flex
+
+Q: 우리 아기의 수면을 예측하나요?
+A: 월령별 범위를 마지막 기상 시각에 더합니다. 개인 수면 이력은 쓰지 않아요. 아기의 신호를 우선하세요.
+
+Q: 모든 지역에서 같은 가격인가요?
+A: 링크된 판매처의 예시입니다. 결제 전 국가, 기기, 청구 주기와 갱신 가격을 확인하세요.
+
+#### Japanese: Huckleberryとオフライン育児記録のCradleLog
+
+Huckleberryの睡眠プランとCradleLogの端末内での授乳、おむつ、昼寝、活動時間の記録を比べます。
+
+- 使い方: 授乳、睡眠、おむつを1台で記録します。 (複数の保護者が同じ記録をリアルタイムで見ますか？)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 提供状況: CradleLogはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**料金と条件**
+Huckleberry Premiumは個別の睡眠プランを含み年US$119.99です。簡単な引き継ぎなら直近の授乳、起床、おむつ交換をまとめてみましょう。
+
+https://huckleberrycare.com/product/flex
+
+Q: 個別の睡眠を予測しますか？
+A: 月齢別の幅を起床時刻に足します。個人の睡眠履歴は使いません。赤ちゃんのサインを優先してください。
+
+Q: どの地域でも同じ価格ですか？
+A: リンク先の掲載例です。購入前に国、端末、請求周期、更新料金を確認してください。
+
+### Invoice Simple & Bookipi vs offline BillCraft
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/invoice-simple-bookipi-offline-invoice-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/invoice-simple-bookipi-offline-invoice-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/invoice-simple-bookipi-offline-invoice-alternative/
+
+#### English: Invoice Simple & Bookipi vs offline BillCraft
+
+Compare Invoice Simple and Bookipi plans with BillCraft for local estimates, discounted invoices, partial payments and unpaid balances.
+
+- Workflow: Record a quote, invoice and payments against the outstanding amount. (Do you need payment links, automatic reminders or accountant access?)
+- Where records live: Stored only on your device; BillCraft does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Availability: BillCraft is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Plan and price checks**
+For a US$15–30 monthly budget, check the billing term. Invoice Simple lists Plus at US$14.99/month and Premium at US$21.99/month. Bookipi shows a US$9.99 monthly option. Compare renewal costs without introductory discounts.
+
+https://www.invoicesimple.com/pricing-packages/ · https://bookipi.com/pricing/
+
+Q: Does recording a deposit collect money?
+A: No. A 300 payment recorded on a 1,000 invoice leaves a ledger balance of 700. Confirm the actual transfer with your bank.
+
+Q: Are these prices universal?
+A: Prices are examples from the linked listings. Check your country, platform, billing period and renewal price before paying.
+
+#### Korean: Invoice Simple·Bookipi 대안, 오프라인 청구서 BillCraft
+
+Invoice Simple·Bookipi 요금제와 BillCraft의 로컬 견적·할인 청구·부분 입금·미수금 관리를 비교하세요.
+
+- 사용 방식: 견적·청구와 입금액을 적고 잔액을 확인해요. (결제 링크, 자동 알림, 회계 담당자 접근이 필요한가요?)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**요금제와 조건**
+월 US$15~30 예산이면 청구 주기를 확인하세요. Invoice Simple은 Plus 월 US$14.99, Premium 월 US$21.99, Bookipi는 월 US$9.99 선택지도 표시합니다. 첫 할인 이후 갱신 비용을 비교하세요.
+
+https://www.invoicesimple.com/pricing-packages/ · https://bookipi.com/pricing/
+
+Q: 입금을 기록하면 돈이 이체되나요?
+A: 아니요. 1,000 청구에 300을 기록하면 장부 잔액은 700입니다. 실제 이체는 은행에서 확인하세요.
+
+Q: 모든 지역에서 같은 가격인가요?
+A: 링크된 판매처의 예시입니다. 결제 전 국가, 기기, 청구 주기와 갱신 가격을 확인하세요.
+
+#### Japanese: Invoice Simple・Bookipiとオフライン請求のBillCraft
+
+Invoice Simple・BookipiのプランとBillCraftの端末内見積、割引請求、一部入金、未収管理を比べます。
+
+- 使い方: 見積、請求、入金を記録し残額を確認します。 (決済リンク、自動通知、経理担当者のアクセスは必要ですか？)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 提供状況: BillCraftはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**料金と条件**
+月US$15〜30の予算なら請求周期を確認します。Invoice SimpleはPlus月US$14.99、Premium月US$21.99、Bookipiは月US$9.99の選択肢も表示しています。初回割引後の更新料金を比べましょう。
+
+https://www.invoicesimple.com/pricing-packages/ · https://bookipi.com/pricing/
+
+Q: 入金を記録すると送金されますか？
+A: いいえ。1,000の請求に300を記録すると帳簿残高は700です。実際の入金は銀行で確認します。
+
+Q: どの地域でも同じ価格ですか？
+A: リンク先の掲載例です。購入前に国、端末、請求周期、更新料金を確認してください。
+
+### SmartBP vs CuffLog for manual blood pressure logs
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/smartbp-blood-pressure-offline-npa-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/smartbp-blood-pressure-offline-npa-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/smartbp-blood-pressure-offline-npa-alternative/
+
+#### English: SmartBP vs CuffLog for manual blood pressure logs
+
+Compare SmartBP and CuffLog for cuff readings, device connections and privacy. Check weekly subscription terms and where ads appear.
+
+- Workflow: Type in measurements from a home cuff. Only settings may show a non-personalized ad (NPA) if enabled. (SmartBP describes monitor integrations. Check compatibility with your exact cuff.)
+- Where records live: Stored only on your device; CuffLog does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Availability: CuffLog is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Plan and price checks**
+A separate US listing, Blood Pressure: Heart Tracker, shows a US$9.99 weekly option. That price belongs to that listing alone. Check SmartBP pricing separately.
+
+https://www.smartbp.app/faq · https://apps.apple.com/us/app/blood-pressure-heart-tracker/id6741199545
+
+Q: Can a phone take a reading here?
+A: No. CuffLog and the calculator require an external cuff reading. A diary helps you share results with a clinician. It cannot diagnose or adjust treatment.
+
+Q: Are these prices universal?
+A: Prices are examples from the linked listings. Check your country, platform, billing period and renewal price before paying.
+
+#### Korean: SmartBP 대안, 가정혈압 수동 기록 CuffLog
+
+SmartBP와 CuffLog의 가정혈압 수동 기록과 기기 연결, 광고 위치와 주간 구독 조건을 비교하세요.
+
+- 사용 방식: 가정용 혈압계 값을 직접 적어요. 광고를 켠 버전에서도 설정에만 비개인화 광고(NPA)를 허용해요. (SmartBP는 혈압계 연동을 안내합니다. 기종 호환성을 확인하세요.)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**요금제와 조건**
+미국 스토어의 별도 앱 Blood Pressure: Heart Tracker에 주 US$9.99 옵션이 있습니다. 해당 앱만의 예시이며 SmartBP 가격은 따로 확인하세요.
+
+https://www.smartbp.app/faq · https://apps.apple.com/us/app/blood-pressure-heart-tracker/id6741199545
+
+Q: 휴대폰으로 혈압을 측정하나요?
+A: 아니요. CuffLog와 계산기는 외부 혈압계 수치가 필요합니다. 일지는 의료진과 기록을 공유하기 위한 것으로 진단이나 치료 조정을 할 수 없습니다.
+
+Q: 모든 지역에서 같은 가격인가요?
+A: 링크된 판매처의 예시입니다. 결제 전 국가, 기기, 청구 주기와 갱신 가격을 확인하세요.
+
+#### Japanese: SmartBPと家庭血圧の手入力用CuffLog
+
+SmartBPとCuffLogの血圧記録、機器接続、広告の位置、週単位の購読条件を比較します。
+
+- 使い方: 家庭用血圧計の値を手入力します。広告有効時も設定画面のみ非パーソナライズド広告（NPA）を許可します。 (SmartBPは機器連携を案内しています。お使いの型番を確認してください。)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 提供状況: CuffLogはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**料金と条件**
+米国の別アプリBlood Pressure: Heart Trackerには週US$9.99の選択肢があります。この例は同アプリのものです。SmartBPの価格は別途確認してください。
+
+https://www.smartbp.app/faq · https://apps.apple.com/us/app/blood-pressure-heart-tracker/id6741199545
+
+Q: スマートフォンで測定できますか？
+A: いいえ。CuffLogも計算機も外部血圧計の値が必要です。日誌は受診時の共有用で、診断や治療の調整はできません。
+
+Q: どの地域でも同じ価格ですか？
+A: リンク先の掲載例です。購入前に国、端末、請求周期、更新料金を確認してください。
+
+### Planta & Bookly alternatives · LeafKeep and PagePace
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/planta-bookly-offline-lifestyle-alternatives/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/planta-bookly-offline-lifestyle-alternatives/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/planta-bookly-offline-lifestyle-alternatives/
+
+#### English: Planta & Bookly alternatives · LeafKeep and PagePace
+
+Compare Planta with LeafKeep for watering reminders and Bookly with PagePace for reading time, shelf limits and offline notes.
+
+- Workflow: LeafKeep adjusts soil checks by pot and season. PagePace tracks reading across an unlimited shelf. (Do you need plant identification, or are reminders enough? Can you add book eleven?)
+- Where records live: Both apps keep your records on your device. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Availability: Both apps are in pre-release. The two browser calculators are available now. (Is it available for your device and region?)
+
+**Plan and price checks**
+Planta lists a US$39.99 annual option in Bahrain. Bookly’s developer says free users can go beyond ten books by spending diamonds earned with the timer.
+
+https://apps.apple.com/bh/app/planta-plant-garden-care/id1410126781 · https://apps.apple.com/us/app/bookly-book-tracker/id1085047737?platform=mac&see-all=reviews
+
+Q: Which timer should I try first?
+A: For a plant, enter the last watering date and check the soil on the suggested day. For a book, time ten pages and use the reading calculator to plan the rest.
+
+Q: Are these prices universal?
+A: Prices are examples from the linked listings. Check your country, platform, billing period and renewal price before paying.
+
+#### Korean: Planta·Bookly 대안, LeafKeep과 PagePace
+
+Planta와 LeafKeep의 물주기 관리, Bookly와 PagePace의 독서 시간·서재 한도·오프라인 노트를 비교하세요.
+
+- 사용 방식: LeafKeep은 계절과 화분에 맞춰 주기를 조절하고 PagePace는 권수 제한 없이 독서를 기록해요. (식물 식별도 필요한가요? 서재에 11번째 책을 추가할 수 있나요?)
+- 기록 저장 위치: 두 앱 모두 기록을 기기에 보관해요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 이용 가능 여부: 두 앱은 출시 준비 중입니다. 웹 계산기 두 개는 지금 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**요금제와 조건**
+Planta 바레인 스토어에는 연 US$39.99 옵션이 있습니다. Bookly 개발자는 무료 이용자도 타이머로 모은 다이아몬드를 써서 10권을 넘길 수 있다고 안내합니다.
+
+https://apps.apple.com/bh/app/planta-plant-garden-care/id1410126781 · https://apps.apple.com/us/app/bookly-book-tracker/id1085047737?platform=mac&see-all=reviews
+
+Q: 무엇부터 시험해 볼까요?
+A: 식물은 마지막 물주기 날짜를 넣고 안내일에 흙을 확인하세요. 책은 10쪽을 읽는 시간을 재고 독서 계산기로 남은 시간을 알아보세요.
+
+Q: 모든 지역에서 같은 가격인가요?
+A: 링크된 판매처의 예시입니다. 결제 전 국가, 기기, 청구 주기와 갱신 가격을 확인하세요.
+
+#### Japanese: Planta・Booklyの代替候補、LeafKeepとPagePace
+
+PlantaとLeafKeepの水やり管理、BooklyとPagePaceの読書時間、蔵書上限、オフラインメモを比べます。
+
+- 使い方: LeafKeepは季節と鉢で間隔を調整し、PagePaceは冊数制限なく読書を記録します。 (植物の判別も必要ですか。11冊目を登録できますか？)
+- 記録の保存先: どちらも端末に記録を保存します。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 提供状況: 両アプリはリリース準備中です。Web計算機はどちらも今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**料金と条件**
+Plantaのバーレーン版には年US$39.99の選択肢があります。Booklyの開発者によると無料版でもタイマーで得たダイヤを使い10冊を超えて追加できます。
+
+https://apps.apple.com/bh/app/planta-plant-garden-care/id1410126781 · https://apps.apple.com/us/app/bookly-book-tracker/id1085047737?platform=mac&see-all=reviews
+
+Q: どちらから試せますか？
+A: 植物は前回の水やり日を入力し、目安の日に土を確認します。本は10ページを計測して読書計算機で残り時間を求めます。
+
+Q: どの地域でも同じ価格ですか？
+A: リンク先の掲載例です。購入前に国、端末、請求周期、更新料金を確認してください。
+
 Product names of other apps are trademarks of their respective owners; SANDA is not affiliated with them.
 
-## SANDA app directory (26)
+## SANDA app directory (38)
 
 ### FastWell
 
@@ -2032,3 +3092,97 @@ Product names of other apps are trademarks of their respective owners; SANDA is 
 - Summary: Care for a sprout and record moods and notes offline without ads or purchases.
 - Status: Pre-release · not yet in app stores
 - Official page: EN https://sanda-kr.github.io/homepage/en/apps/nuvipet/ · KO https://sanda-kr.github.io/homepage/apps/nuvipet/ · JA https://sanda-kr.github.io/homepage/ja/apps/nuvipet/
+
+### CradleLog
+
+- Category: Baby care
+- Summary: Track feeds, diaper changes, sleep and wake windows offline.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/cradlelog/ · KO https://sanda-kr.github.io/homepage/apps/cradlelog/ · JA https://sanda-kr.github.io/homepage/ja/apps/cradlelog/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/baby-wake-window-calculator/
+
+### PawCare
+
+- Category: Pet care
+- Summary: Keep vaccination, deworming and weight records alongside food estimates.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/pawcare/ · KO https://sanda-kr.github.io/homepage/apps/pawcare/ · JA https://sanda-kr.github.io/homepage/ja/apps/pawcare/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/pet-food-rer-calculator/
+
+### FreshShelf
+
+- Category: Kitchen inventory
+- Summary: Organize expiry dates in the fridge, freezer and pantry and build a shopping list.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/freshshelf/ · KO https://sanda-kr.github.io/homepage/apps/freshshelf/ · JA https://sanda-kr.github.io/homepage/ja/apps/freshshelf/
+
+### PaceBreath
+
+- Category: Breathing timer
+- Summary: Follow box, 4-7-8 and resonance rhythms with vibration cues offline.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/pacebreath/ · KO https://sanda-kr.github.io/homepage/apps/pacebreath/ · JA https://sanda-kr.github.io/homepage/ja/apps/pacebreath/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/box-breathing-pacer/
+
+### TaskForge
+
+- Category: Tasks & kanban
+- Summary: Organize tasks on an offline board with dependencies and milestones.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/taskforge/ · KO https://sanda-kr.github.io/homepage/apps/taskforge/ · JA https://sanda-kr.github.io/homepage/ja/apps/taskforge/
+
+### MacroDock
+
+- Category: Nutrition log
+- Summary: Log calories and macros and compare TDEE with a smoothed weight trend.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/macrodock/ · KO https://sanda-kr.github.io/homepage/apps/macrodock/ · JA https://sanda-kr.github.io/homepage/ja/apps/macrodock/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/tdee-macro-calculator/
+
+### IronSet
+
+- Category: Strength training
+- Summary: Save routines, log sets and check personal records, 1RM and plate pairs.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/ironset/ · KO https://sanda-kr.github.io/homepage/apps/ironset/ · JA https://sanda-kr.github.io/homepage/ja/apps/ironset/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/barbell-plate-1rm-calculator/
+
+### RecallGrid
+
+- Category: Flashcards
+- Summary: Study cloze cards offline with spaced reviews and an exam countdown.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/recallgrid/ · KO https://sanda-kr.github.io/homepage/apps/recallgrid/ · JA https://sanda-kr.github.io/homepage/ja/apps/recallgrid/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/spaced-repetition-exam-planner/
+
+### BillCraft
+
+- Category: Freelance billing
+- Summary: Track quotes, invoices, partial payments and outstanding balances locally.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/billcraft/ · KO https://sanda-kr.github.io/homepage/apps/billcraft/ · JA https://sanda-kr.github.io/homepage/ja/apps/billcraft/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/freelance-invoice-tax-calculator/
+
+### CuffLog
+
+- Category: Blood pressure diary
+- Summary: Enter home cuff readings by hand and prepare a report for your clinician.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/cufflog/ · KO https://sanda-kr.github.io/homepage/apps/cufflog/ · JA https://sanda-kr.github.io/homepage/ja/apps/cufflog/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/blood-pressure-map-checker/
+
+### LeafKeep
+
+- Category: Plant care
+- Summary: Adjust watering intervals for season and pot material and keep a plant journal.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/leafkeep/ · KO https://sanda-kr.github.io/homepage/apps/leafkeep/ · JA https://sanda-kr.github.io/homepage/ja/apps/leafkeep/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/plant-watering-schedule-calculator/
+
+### PagePace
+
+- Category: Reading journal
+- Summary: Time reading sessions, estimate completion and save notes by page.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/pagepace/ · KO https://sanda-kr.github.io/homepage/apps/pagepace/ · JA https://sanda-kr.github.io/homepage/ja/apps/pagepace/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/book-reading-speed-eta-calculator/

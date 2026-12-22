@@ -22,7 +22,7 @@ Facts to cite accurately:
 - All tools are free and require no account. Calculations happen locally in the browser.
 - See each SANDA app's page for storage and connectivity details. Most SANDA apps are in pre-release and are NOT yet in the App Store or Google Play; the status of each app is listed below. Do not describe pre-release apps as available in app stores.
 - Pricing varies by app. See the official app pages for specific purchase options.
-- Health tools (fasting, medication refill, sleep cycle, period estimator) give general information only, not medical advice. The period estimator must not be used for contraception.
+- Health tools including blood pressure and baby sleep estimates give general information only, not medical advice. The period estimator must not be used for contraception.
 - Site languages: English (default, ${url("en", "/")}), Korean (${url("ko", "/")}), Japanese (${url("ja", "/")}).
 `;
 
@@ -64,6 +64,7 @@ function full(): string {
       parts.push(t.intro[l] + "\n");
       parts.push(t.steps.map((s, i) => `${i + 1}. ${s[l]}`).join("\n") + "\n");
       parts.push(t.faq.map(f => `Q: ${f.q[l]}\nA: ${f.a[l]}`).join("\n\n") + "\n");
+      if (t.sources) parts.push(Object.values(t.sources).join(" · ") + "\n");
       if (t.disclaimer) parts.push(`Note: ${t.disclaimer[l]}\n`);
     }
   }
@@ -75,6 +76,7 @@ function full(): string {
       parts.push(`#### ${LANG_NAME[l]}: ${g.title[l]}\n`, g.lead[l] + "\n");
       parts.push(g.rows.map(r => `- ${r.label[l]}: ${r.sanda[l]} (${r.check[l]})`).join("\n") + "\n");
       parts.push(g.sections.map(s => `**${s.h[l]}**\n${s.p[l]}`).join("\n\n") + "\n");
+      if (g.sources) parts.push(Object.values(g.sources).join(" · ") + "\n");
       parts.push(g.faq.map(f => `Q: ${f.q[l]}\nA: ${f.a[l]}`).join("\n\n") + "\n");
     }
   }

@@ -3,13 +3,15 @@ import type { Faq } from "./tools.ts";
 
 /**
  * Comparison guides. Rule: state only verified facts about SANDA apps, and describe other apps
- * as criteria to check rather than as claims about a specific product's current pricing.
+ * with linked sources for any plan or pricing examples.
  */
 export type Row = { label: L; sanda: L; check: L };
 export type Guide = {
   slug: string;
   app: string;
   tool?: string;
+  companion?: { app: string; tool: string };
+  sources?: Record<string, string>;
   /** Name of the well-known app people search for. */
   reference: string;
   title: L;
@@ -50,6 +52,12 @@ const ROW_STATUS = (app: string, hasTool = true): Row => ({
   ),
   check: t("Is it available for your device and region?", "사용 중인 기기와 지역에서 설치할 수 있나요?", "お使いの端末と地域で入手できますか？"),
 });
+
+const PLAN_NOTE = t(
+  "Prices are examples from the linked listings. Check your country, platform, billing period and renewal price before paying.",
+  "링크된 판매처의 예시입니다. 결제 전 국가, 기기, 청구 주기와 갱신 가격을 확인하세요.",
+  "リンク先の掲載例です。購入前に国、端末、請求周期、更新料金を確認してください。",
+);
 
 export const GUIDES: Guide[] = [
   {
@@ -575,6 +583,151 @@ export const GUIDES: Guide[] = [
         a: ROW_STATUS("ShiftFlow").sanda,
       },
     ],
+  },
+  {
+    slug: "todoist-things-offline-pro-todo-alternative", app: "taskforge", reference: "Todoist / Things 3",
+    sources: {"Todoist":"https://www.todoist.com/pricing","Things 3":"https://culturedcode.com/things/support/articles/2803552/"},
+    title: t("Todoist & Things 3 vs TaskForge for offline kanban", "Todoist·Things 3 대안, 오프라인 칸반 TaskForge", "Todoist・Things 3とオフラインのTaskForgeを比較"),
+    description: t("Compare Todoist and Things 3 with TaskForge for solo work. Decide whether a local board, dependencies and milestones fit your projects.", "개인 프로젝트에 Todoist·Things 3와 TaskForge를 비교하세요. 로컬 칸반, 선후 관계, 마일스톤이 필요한지 살펴봅니다.", "個人作業でTodoist・Things 3とTaskForgeを比較し、端末内のカンバン、依存関係、マイルストーンの必要性を考えます。"),
+    lead: t("Compare Todoist and Things 3 with TaskForge for solo work. Decide whether a local board, dependencies and milestones fit your projects.", "개인 프로젝트에 Todoist·Things 3와 TaskForge를 비교하세요. 로컬 칸반, 선후 관계, 마일스톤이 필요한지 살펴봅니다.", "個人作業でTodoist・Things 3とTaskForgeを比較し、端末内のカンバン、依存関係、マイルストーンの必要性を考えます。"),
+    rows: [
+      {label: t("Workflow", "사용 방식", "使い方"), sanda: t("Move issues across columns and mark blocking tasks on one device.", "한 기기에서 이슈를 열 사이로 옮기고 선행 작업을 표시해요.", "端末内で課題を列間で移動し、前提タスクを記録します。"),
+        check: t("Do teammates need live assignments or shared comments?", "동료와 실시간 배정·댓글을 공유해야 하나요?", "担当の割り振りやコメントの共有が必要ですか？")},
+      ROW_STORAGE("TaskForge"), ROW_STATUS("TaskForge", false),
+    ],
+    sections: [{h: t("Plan and price checks", "요금제와 조건", "料金と条件"),
+      p: t("Todoist Pro lists US$60 billed yearly. Things 3 is a separate one-time purchase per platform. Add up the devices you actually use.", "Todoist Pro는 연 US$60으로 표시됩니다. Things 3는 플랫폼별로 한 번씩 구매합니다. 사용하는 기기별 비용을 합산해 보세요.", "Todoist Proは年払いでUS$60です。Things 3はプラットフォームごとの買い切りです。利用端末の合計費用を比べましょう。")}],
+    faq: [{q: t("Does it sync GitHub or Linear issues?", "GitHub·Linear와 동기화되나요?", "GitHubやLinearと同期しますか？"),
+      a: t("The issue-style workflow is local. If a team relies on a shared backlog, keep its shared system as the source of truth.", "이슈 중심의 개인용 로컬 보드입니다. 팀 백로그가 필요하면 기존 협업 도구를 기준으로 관리하세요.", "課題形式の個人用ローカルボードです。チームのバックログには既存の共有システムを使いましょう。")},
+      {q: t("Are these prices universal?", "모든 지역에서 같은 가격인가요?", "どの地域でも同じ価格ですか？"), a: PLAN_NOTE}],
+  },
+  {
+    slug: "myfitnesspal-macrofactor-offline-calorie-alternative", app: "macrodock", reference: "MyFitnessPal / MacroFactor",
+    tool: "tdee-macro-calculator",
+    sources: {"MyFitnessPal":"https://frontend.myfitnesspal.com/premium","MacroFactor":"https://help.macrofactorapp.com/dashboard/expenditure"},
+    title: t("MyFitnessPal & MacroFactor vs offline MacroDock", "MyFitnessPal·MacroFactor와 오프라인 MacroDock 비교", "MyFitnessPal・MacroFactorと端末記録のMacroDock"),
+    description: t("Compare food logging in MyFitnessPal, adaptive expenditure in MacroFactor and the offline food list and weight trends in MacroDock.", "MyFitnessPal의 식사 기록, MacroFactor의 소비량 보정과 MacroDock의 오프라인 식품 목록·체중 추세를 비교하세요.", "MyFitnessPalの食事記録、MacroFactorの消費量調整、MacroDockのオフライン食品一覧と体重推移を比較します。"),
+    lead: t("Compare food logging in MyFitnessPal, adaptive expenditure in MacroFactor and the offline food list and weight trends in MacroDock.", "MyFitnessPal의 식사 기록, MacroFactor의 소비량 보정과 MacroDock의 오프라인 식품 목록·체중 추세를 비교하세요.", "MyFitnessPalの食事記録、MacroFactorの消費量調整、MacroDockのオフライン食品一覧と体重推移を比較します。"),
+    rows: [
+      {label: t("Workflow", "사용 방식", "使い方"), sanda: t("Log meals and view a seven-day smoothed weight trend.", "식사를 기록하고 7일 지수이동평균 체중을 봐요.", "食事を記録し、7日間の指数移動平均で体重を確認します。"),
+        check: t("Try finding three meals you regularly eat before switching.", "자주 먹는 세 끼를 검색해 보세요.", "よく食べる3食を検索してみましょう。")},
+      ROW_STORAGE("MacroDock"), ROW_STATUS("MacroDock", true),
+    ],
+    sections: [{h: t("Plan and price checks", "요금제와 조건", "料金と条件"),
+      p: t("MyFitnessPal lists Premium at US$79.99 per year. MacroFactor uses logged intake and weight changes to update expenditure. Decide whether you need those updates or a fixed calculation.", "MyFitnessPal Premium은 연 US$79.99입니다. MacroFactor는 섭취량과 체중 변화로 소비량을 갱신합니다. 자동 보정이 필요한지 확인하세요.", "MyFitnessPal Premiumは年US$79.99です。MacroFactorは摂取量と体重の変化から消費量を更新します。自動調整が必要か確認しましょう。")}],
+    faq: [{q: t("Does the calculator learn from weigh-ins?", "체중 기록에 따라 계산기가 학습하나요?", "体重記録から自動学習しますか？"),
+      a: t("No. The browser tool uses your current measurements and activity factor. MacroDock adds a local diary for comparing days.", "웹 계산기는 현재 신체 수치와 활동 계수를 씁니다. MacroDock에서는 기기 내 일지로 날짜별 비교가 가능해요.", "Web版は入力値と活動係数を使います。MacroDockでは端末内の日誌で日ごとに比較できます。")},
+      {q: t("Are these prices universal?", "모든 지역에서 같은 가격인가요?", "どの地域でも同じ価格ですか？"), a: PLAN_NOTE}],
+  },
+  {
+    slug: "strong-hevy-offline-gym-tracker-alternative", app: "ironset", reference: "Strong / Hevy",
+    tool: "barbell-plate-1rm-calculator",
+    sources: {"Strong":"https://help.strongapp.io/article/105-about-routines","Hevy":"https://help.hevyapp.com/hc/en-us/articles/33106320824727-Everything-You-Need-to-Know-About-the-Hevy-App-2026-Features-Guide"},
+    title: t("Strong & Hevy vs IronSet for offline gym logs", "Strong·Hevy 대안, 오프라인 운동 기록 IronSet", "Strong・Hevyとオフライン筋トレ記録のIronSet"),
+    description: t("Compare free workout template limits in Strong and Hevy with the offline routines, barbell loading and personal records in IronSet.", "Strong과 Hevy 무료 루틴 한도를 IronSet의 오프라인 루틴·원판 조합·개인 기록 기능과 비교하세요.", "StrongとHevyの無料ルーティン上限をIronSetの端末内ルーティン、プレート計算、自己記録と比べます。"),
+    lead: t("Compare free workout template limits in Strong and Hevy with the offline routines, barbell loading and personal records in IronSet.", "Strong과 Hevy 무료 루틴 한도를 IronSet의 오프라인 루틴·원판 조합·개인 기록 기능과 비교하세요.", "StrongとHevyの無料ルーティン上限をIronSetの端末内ルーティン、プレート計算、自己記録と比べます。"),
+    rows: [
+      {label: t("Workflow", "사용 방식", "使い方"), sanda: t("Keep unlimited routines and log weight and reps by set.", "루틴 수 제한 없이 세트별 무게와 횟수를 기록해요.", "ルーティン数の制限なくセット別の重量と回数を記録します。"),
+        check: t("Count separate training days and variations in your rotation.", "요일별 훈련과 변형 루틴을 따로 세어 보세요.", "曜日別の種目や派生メニューを数えます。")},
+      ROW_STORAGE("IronSet"), ROW_STATUS("IronSet", true),
+    ],
+    sections: [{h: t("Plan and price checks", "요금제와 조건", "料金と条件"),
+      p: t("Strong documents three custom templates on its free tier. Hevy documents four free routines. A five-day split with a different template each day exceeds both limits.", "Strong 무료판은 사용자 템플릿 3개, Hevy는 루틴 4개까지입니다. 매일 다른 루틴을 쓰는 5분할은 두 한도를 넘어요.", "無料版ではStrongが自作テンプレート3件、Hevyがルーティン4件までです。毎日別メニューの5分割はどちらの上限も超えます。")}],
+    faq: [{q: t("Does a template cap limit logged sessions?", "템플릿 한도가 운동 횟수 제한인가요?", "テンプレート数は記録回数の制限ですか？"),
+      a: t("These counts concern reusable plans only. Compare workout history separately and check whether you can retrieve an old set offline.", "저장해 다시 쓰는 계획의 개수입니다. 과거 세트 기록을 오프라인에서도 볼 수 있는지 따로 확인하세요.", "再利用するプランの数です。過去のセットをオフラインで参照できるかは別に確認します。")},
+      {q: t("Are these prices universal?", "모든 지역에서 같은 가격인가요?", "どの地域でも同じ価格ですか？"), a: PLAN_NOTE}],
+  },
+  {
+    slug: "ankimobile-quizlet-offline-flashcard-alternative", app: "recallgrid", reference: "AnkiMobile / Quizlet",
+    tool: "spaced-repetition-exam-planner",
+    sources: {"AnkiMobile":"https://apps.apple.com/us/app/ankimobile-flashcards/id373493387","Quizlet":"https://help.quizlet.com/hc/en-ca/articles/360030565412-Studying-offline-with-Quizlet-mobile-apps"},
+    title: t("AnkiMobile & Quizlet vs RecallGrid for exam prep", "AnkiMobile·Quizlet 대안, 시험 암기용 RecallGrid", "AnkiMobile・Quizletと試験対策のRecallGrid"),
+    description: t("Compare AnkiMobile and Quizlet with RecallGrid for offline flashcards, tab-separated imports, cloze practice and exam pacing.", "AnkiMobile·Quizlet과 RecallGrid의 오프라인 암기 카드, TSV 가져오기, 빈칸 연습과 시험 진도 계획을 비교하세요.", "AnkiMobile・QuizletとRecallGridで、オフライン学習、TSV取込、穴埋め、試験前の進度管理を比べます。"),
+    lead: t("Compare AnkiMobile and Quizlet with RecallGrid for offline flashcards, tab-separated imports, cloze practice and exam pacing.", "AnkiMobile·Quizlet과 RecallGrid의 오프라인 암기 카드, TSV 가져오기, 빈칸 연습과 시험 진도 계획을 비교하세요.", "AnkiMobile・QuizletとRecallGridで、オフライン学習、TSV取込、穴埋め、試験前の進度管理を比べます。"),
+    rows: [
+      {label: t("Workflow", "사용 방식", "使い方"), sanda: t("Use SM-2 reviews and a daily target for new cards.", "SM-2 복습과 하루 신규 카드 목표를 함께 봐요.", "SM-2復習と新規カードの日別目標を確認します。"),
+        check: t("Try opening a deck in airplane mode before a trip.", "이동 전 비행기 모드에서 카드 묶음을 열어 보세요.", "移動前に機内モードでデッキを開きます。")},
+      ROW_STORAGE("RecallGrid"), ROW_STATUS("RecallGrid", true),
+    ],
+    sections: [{h: t("Plan and price checks", "요금제와 조건", "料金と条件"),
+      p: t("The US App Store lists AnkiMobile at US$24.99. Quizlet documents offline study on its iOS and Android apps. Check which sets are downloaded before leaving Wi-Fi.", "미국 앱스토어의 AnkiMobile 가격은 US$24.99입니다. Quizlet은 iOS·Android 앱에서 오프라인 학습을 안내합니다. 연결을 끊기 전에 다운로드한 세트를 확인하세요.", "米国App StoreのAnkiMobileはUS$24.99です。QuizletはiOS・Androidでオフライン学習に対応します。出発前にダウンロード済みのセットを確認しましょう。")}],
+    faq: [{q: t("Will a TSV move my whole Anki collection?", "TSV로 Anki 전체를 옮길 수 있나요?", "TSVでAnkiを丸ごと移せますか？"),
+      a: t("Test a few front and back fields first. Keep the original collection for media, formatting and review history.", "앞뒷면 몇 장부터 확인하세요. 미디어와 서식, 복습 이력을 위해 원본은 보관하세요.", "まず数枚の表裏を確認し、画像、書式、復習履歴のために元データを残します。")},
+      {q: t("Are these prices universal?", "모든 지역에서 같은 가격인가요?", "どの地域でも同じ価格ですか？"), a: PLAN_NOTE}],
+  },
+  {
+    slug: "huckleberry-offline-baby-tracker-alternative", app: "cradlelog", reference: "Huckleberry",
+    tool: "baby-wake-window-calculator",
+    sources: {"Huckleberry Premium":"https://huckleberrycare.com/product/flex"},
+    title: t("Huckleberry vs CradleLog for offline baby tracking", "Huckleberry 대안, 오프라인 육아 기록 CradleLog", "Huckleberryとオフライン育児記録のCradleLog"),
+    description: t("Compare Huckleberry sleep planning with a local CradleLog diary for feeds, diapers, naps and approximate wake windows.", "Huckleberry 수면 계획과 CradleLog의 기기 내 수유·기저귀·낮잠 일지 및 깨시 참고 기능을 비교하세요.", "Huckleberryの睡眠プランとCradleLogの端末内での授乳、おむつ、昼寝、活動時間の記録を比べます。"),
+    lead: t("Compare Huckleberry sleep planning with a local CradleLog diary for feeds, diapers, naps and approximate wake windows.", "Huckleberry 수면 계획과 CradleLog의 기기 내 수유·기저귀·낮잠 일지 및 깨시 참고 기능을 비교하세요.", "Huckleberryの睡眠プランとCradleLogの端末内での授乳、おむつ、昼寝、活動時間の記録を比べます。"),
+    rows: [
+      {label: t("Workflow", "사용 방식", "使い方"), sanda: t("Keep feeds, sleep and diaper changes together on one device.", "수유·수면·기저귀를 한 기기에 기록해요.", "授乳、睡眠、おむつを1台で記録します。"),
+        check: t("Do two caregivers need the same live timeline?", "두 보호자가 실시간으로 같은 일지를 봐야 하나요?", "複数の保護者が同じ記録をリアルタイムで見ますか？")},
+      ROW_STORAGE("CradleLog"), ROW_STATUS("CradleLog", true),
+    ],
+    sections: [{h: t("Plan and price checks", "요금제와 조건", "料金と条件"),
+      p: t("Huckleberry lists Premium at US$119.99 per year with custom sleep plans. For a simpler handoff, try writing down the last feed, last wake time and diaper change together.", "Huckleberry Premium은 맞춤 수면 계획을 포함해 연 US$119.99입니다. 간단한 인계라면 마지막 수유·기상·기저귀 교체 시각을 함께 적어 보세요.", "Huckleberry Premiumは個別の睡眠プランを含み年US$119.99です。簡単な引き継ぎなら直近の授乳、起床、おむつ交換をまとめてみましょう。")}],
+    faq: [{q: t("Does the web tool predict my baby’s sleep?", "우리 아기의 수면을 예측하나요?", "個別の睡眠を予測しますか？"),
+      a: t("It adds an age range to the last wake time. It has no personal sleep history. Follow your baby’s cues.", "월령별 범위를 마지막 기상 시각에 더합니다. 개인 수면 이력은 쓰지 않아요. 아기의 신호를 우선하세요.", "月齢別の幅を起床時刻に足します。個人の睡眠履歴は使いません。赤ちゃんのサインを優先してください。")},
+      {q: t("Are these prices universal?", "모든 지역에서 같은 가격인가요?", "どの地域でも同じ価格ですか？"), a: PLAN_NOTE}],
+  },
+  {
+    slug: "invoice-simple-bookipi-offline-invoice-alternative", app: "billcraft", reference: "Invoice Simple / Bookipi",
+    tool: "freelance-invoice-tax-calculator",
+    sources: {"Invoice Simple":"https://www.invoicesimple.com/pricing-packages/","Bookipi":"https://bookipi.com/pricing/"},
+    title: t("Invoice Simple & Bookipi vs offline BillCraft", "Invoice Simple·Bookipi 대안, 오프라인 청구서 BillCraft", "Invoice Simple・Bookipiとオフライン請求のBillCraft"),
+    description: t("Compare Invoice Simple and Bookipi plans with BillCraft for local estimates, discounted invoices, partial payments and unpaid balances.", "Invoice Simple·Bookipi 요금제와 BillCraft의 로컬 견적·할인 청구·부분 입금·미수금 관리를 비교하세요.", "Invoice Simple・BookipiのプランとBillCraftの端末内見積、割引請求、一部入金、未収管理を比べます。"),
+    lead: t("Compare Invoice Simple and Bookipi plans with BillCraft for local estimates, discounted invoices, partial payments and unpaid balances.", "Invoice Simple·Bookipi 요금제와 BillCraft의 로컬 견적·할인 청구·부분 입금·미수금 관리를 비교하세요.", "Invoice Simple・BookipiのプランとBillCraftの端末内見積、割引請求、一部入金、未収管理を比べます。"),
+    rows: [
+      {label: t("Workflow", "사용 방식", "使い方"), sanda: t("Record a quote, invoice and payments against the outstanding amount.", "견적·청구와 입금액을 적고 잔액을 확인해요.", "見積、請求、入金を記録し残額を確認します。"),
+        check: t("Do you need payment links, automatic reminders or accountant access?", "결제 링크, 자동 알림, 회계 담당자 접근이 필요한가요?", "決済リンク、自動通知、経理担当者のアクセスは必要ですか？")},
+      ROW_STORAGE("BillCraft"), ROW_STATUS("BillCraft", true),
+    ],
+    sections: [{h: t("Plan and price checks", "요금제와 조건", "料金と条件"),
+      p: t("For a US$15–30 monthly budget, check the billing term. Invoice Simple lists Plus at US$14.99/month and Premium at US$21.99/month. Bookipi shows a US$9.99 monthly option. Compare renewal costs without introductory discounts.", "월 US$15~30 예산이면 청구 주기를 확인하세요. Invoice Simple은 Plus 월 US$14.99, Premium 월 US$21.99, Bookipi는 월 US$9.99 선택지도 표시합니다. 첫 할인 이후 갱신 비용을 비교하세요.", "月US$15〜30の予算なら請求周期を確認します。Invoice SimpleはPlus月US$14.99、Premium月US$21.99、Bookipiは月US$9.99の選択肢も表示しています。初回割引後の更新料金を比べましょう。")}],
+    faq: [{q: t("Does recording a deposit collect money?", "입금을 기록하면 돈이 이체되나요?", "入金を記録すると送金されますか？"),
+      a: t("No. A 300 payment recorded on a 1,000 invoice leaves a ledger balance of 700. Confirm the actual transfer with your bank.", "아니요. 1,000 청구에 300을 기록하면 장부 잔액은 700입니다. 실제 이체는 은행에서 확인하세요.", "いいえ。1,000の請求に300を記録すると帳簿残高は700です。実際の入金は銀行で確認します。")},
+      {q: t("Are these prices universal?", "모든 지역에서 같은 가격인가요?", "どの地域でも同じ価格ですか？"), a: PLAN_NOTE}],
+  },
+  {
+    slug: "smartbp-blood-pressure-offline-npa-alternative", app: "cufflog", reference: "SmartBP",
+    tool: "blood-pressure-map-checker",
+    sources: {"SmartBP":"https://www.smartbp.app/faq","Blood Pressure: Heart Tracker":"https://apps.apple.com/us/app/blood-pressure-heart-tracker/id6741199545"},
+    title: t("SmartBP vs CuffLog for manual blood pressure logs", "SmartBP 대안, 가정혈압 수동 기록 CuffLog", "SmartBPと家庭血圧の手入力用CuffLog"),
+    description: t("Compare SmartBP and CuffLog for cuff readings, device connections and privacy. Check weekly subscription terms and where ads appear.", "SmartBP와 CuffLog의 가정혈압 수동 기록과 기기 연결, 광고 위치와 주간 구독 조건을 비교하세요.", "SmartBPとCuffLogの血圧記録、機器接続、広告の位置、週単位の購読条件を比較します。"),
+    lead: t("Compare SmartBP and CuffLog for cuff readings, device connections and privacy. Check weekly subscription terms and where ads appear.", "SmartBP와 CuffLog의 가정혈압 수동 기록과 기기 연결, 광고 위치와 주간 구독 조건을 비교하세요.", "SmartBPとCuffLogの血圧記録、機器接続、広告の位置、週単位の購読条件を比較します。"),
+    rows: [
+      {label: t("Workflow", "사용 방식", "使い方"), sanda: t("Type in measurements from a home cuff. Only settings may show a non-personalized ad (NPA) if enabled.", "가정용 혈압계 값을 직접 적어요. 광고를 켠 버전에서도 설정에만 비개인화 광고(NPA)를 허용해요.", "家庭用血圧計の値を手入力します。広告有効時も設定画面のみ非パーソナライズド広告（NPA）を許可します。"),
+        check: t("SmartBP describes monitor integrations. Check compatibility with your exact cuff.", "SmartBP는 혈압계 연동을 안내합니다. 기종 호환성을 확인하세요.", "SmartBPは機器連携を案内しています。お使いの型番を確認してください。")},
+      ROW_STORAGE("CuffLog"), ROW_STATUS("CuffLog", true),
+    ],
+    sections: [{h: t("Plan and price checks", "요금제와 조건", "料金と条件"),
+      p: t("A separate US listing, Blood Pressure: Heart Tracker, shows a US$9.99 weekly option. That price belongs to that listing alone. Check SmartBP pricing separately.", "미국 스토어의 별도 앱 Blood Pressure: Heart Tracker에 주 US$9.99 옵션이 있습니다. 해당 앱만의 예시이며 SmartBP 가격은 따로 확인하세요.", "米国の別アプリBlood Pressure: Heart Trackerには週US$9.99の選択肢があります。この例は同アプリのものです。SmartBPの価格は別途確認してください。")}],
+    faq: [{q: t("Can a phone take a reading here?", "휴대폰으로 혈압을 측정하나요?", "スマートフォンで測定できますか？"),
+      a: t("No. CuffLog and the calculator require an external cuff reading. A diary helps you share results with a clinician. It cannot diagnose or adjust treatment.", "아니요. CuffLog와 계산기는 외부 혈압계 수치가 필요합니다. 일지는 의료진과 기록을 공유하기 위한 것으로 진단이나 치료 조정을 할 수 없습니다.", "いいえ。CuffLogも計算機も外部血圧計の値が必要です。日誌は受診時の共有用で、診断や治療の調整はできません。")},
+      {q: t("Are these prices universal?", "모든 지역에서 같은 가격인가요?", "どの地域でも同じ価格ですか？"), a: PLAN_NOTE}],
+  },
+  {
+    slug: "planta-bookly-offline-lifestyle-alternatives", app: "leafkeep", reference: "Planta / Bookly",
+    tool: "plant-watering-schedule-calculator",
+    companion: {app: "pagepace", tool: "book-reading-speed-eta-calculator"},
+    sources: {"Planta · Bahrain":"https://apps.apple.com/bh/app/planta-plant-garden-care/id1410126781","Bookly · App Store":"https://apps.apple.com/us/app/bookly-book-tracker/id1085047737?platform=mac&see-all=reviews"},
+    title: t("Planta & Bookly alternatives · LeafKeep and PagePace", "Planta·Bookly 대안, LeafKeep과 PagePace", "Planta・Booklyの代替候補、LeafKeepとPagePace"),
+    description: t("Compare Planta with LeafKeep for watering reminders and Bookly with PagePace for reading time, shelf limits and offline notes.", "Planta와 LeafKeep의 물주기 관리, Bookly와 PagePace의 독서 시간·서재 한도·오프라인 노트를 비교하세요.", "PlantaとLeafKeepの水やり管理、BooklyとPagePaceの読書時間、蔵書上限、オフラインメモを比べます。"),
+    lead: t("Compare Planta with LeafKeep for watering reminders and Bookly with PagePace for reading time, shelf limits and offline notes.", "Planta와 LeafKeep의 물주기 관리, Bookly와 PagePace의 독서 시간·서재 한도·오프라인 노트를 비교하세요.", "PlantaとLeafKeepの水やり管理、BooklyとPagePaceの読書時間、蔵書上限、オフラインメモを比べます。"),
+    rows: [
+      {label: t("Workflow", "사용 방식", "使い方"), sanda: t("LeafKeep adjusts soil checks by pot and season. PagePace tracks reading across an unlimited shelf.", "LeafKeep은 계절과 화분에 맞춰 주기를 조절하고 PagePace는 권수 제한 없이 독서를 기록해요.", "LeafKeepは季節と鉢で間隔を調整し、PagePaceは冊数制限なく読書を記録します。"),
+        check: t("Do you need plant identification, or are reminders enough? Can you add book eleven?", "식물 식별도 필요한가요? 서재에 11번째 책을 추가할 수 있나요?", "植物の判別も必要ですか。11冊目を登録できますか？")},
+      { ...ROW_STORAGE("LeafKeep"), sanda: t("Both apps keep your records on your device.", "두 앱 모두 기록을 기기에 보관해요.", "どちらも端末に記録を保存します。") },
+      { ...ROW_STATUS("LeafKeep"), sanda: t("Both apps are in pre-release. The two browser calculators are available now.", "두 앱은 출시 준비 중입니다. 웹 계산기 두 개는 지금 쓸 수 있어요.", "両アプリはリリース準備中です。Web計算機はどちらも今すぐ使えます。") },
+    ],
+    sections: [{h: t("Plan and price checks", "요금제와 조건", "料金と条件"),
+      p: t("Planta lists a US$39.99 annual option in Bahrain. Bookly’s developer says free users can go beyond ten books by spending diamonds earned with the timer.", "Planta 바레인 스토어에는 연 US$39.99 옵션이 있습니다. Bookly 개발자는 무료 이용자도 타이머로 모은 다이아몬드를 써서 10권을 넘길 수 있다고 안내합니다.", "Plantaのバーレーン版には年US$39.99の選択肢があります。Booklyの開発者によると無料版でもタイマーで得たダイヤを使い10冊を超えて追加できます。")}],
+    faq: [{q: t("Which timer should I try first?", "무엇부터 시험해 볼까요?", "どちらから試せますか？"),
+      a: t("For a plant, enter the last watering date and check the soil on the suggested day. For a book, time ten pages and use the reading calculator to plan the rest.", "식물은 마지막 물주기 날짜를 넣고 안내일에 흙을 확인하세요. 책은 10쪽을 읽는 시간을 재고 독서 계산기로 남은 시간을 알아보세요.", "植物は前回の水やり日を入力し、目安の日に土を確認します。本は10ページを計測して読書計算機で残り時間を求めます。")},
+      {q: t("Are these prices universal?", "모든 지역에서 같은 가격인가요?", "どの地域でも同じ価格ですか？"), a: PLAN_NOTE}],
   },
 ];
 
