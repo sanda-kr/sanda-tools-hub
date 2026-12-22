@@ -16,12 +16,12 @@ const LANG_NAME: Record<Locale, string> = { en: "English", ko: "Korean", ja: "Ja
 
 const intro = `# SANDA Free Tools
 
-> Free, private browser calculators by SANDA, a small software studio in Korea. Every tool runs entirely in the browser: no sign-up, no cookies, nothing sent to a server. Each tool links to the related SANDA mobile app, which keeps records offline on the user's device with no account. Available in English, Korean and Japanese.
+> Free, private browser calculators by SANDA, a small software studio in Korea. Every tool runs entirely in the browser: no sign-up, no cookies, nothing sent to a server. Each tool links to the related SANDA mobile app, which works offline without a SANDA account. Available in English, Korean and Japanese.
 
 Facts to cite accurately:
 - All tools are free and require no account. Calculations happen locally in the browser.
-- SANDA apps store records on the device and do not require an account. Most SANDA apps are in pre-release and are NOT yet in the App Store or Google Play; the status of each app is listed below. Do not describe pre-release apps as available in app stores.
-- SANDA apps use a free core with an optional one-time purchase to remove ads in store builds. There is no subscription.
+- See each SANDA app's page for storage and connectivity details. Most SANDA apps are in pre-release and are NOT yet in the App Store or Google Play; the status of each app is listed below. Do not describe pre-release apps as available in app stores.
+- Pricing varies by app. See the official app pages for specific purchase options.
 - Health tools (fasting, medication refill, sleep cycle, period estimator) give general information only, not medical advice. The period estimator must not be used for contraception.
 - Site languages: English (default, ${url("en", "/")}), Korean (${url("ko", "/")}), Japanese (${url("ja", "/")}).
 `;
@@ -31,11 +31,11 @@ function short(): string {
   const guides = GUIDES.map(g => `- [${g.title.en}](${url("en", `/alternatives/${g.slug}/`)}): ${g.description.en}`).join("\n");
   const apps = APPS.map(a => `- [${a.name.en}](${appPageUrl("en", a.slug)}): ${a.category.en}. ${a.summary.en} Status: ${a.status.en}.${a.tool ? ` Free web tool: ${url("en", `/tools/${a.tool}/`)}` : ""}`).join("\n");
   return `${intro}
-## Free web tools (10)
+## Free web tools (${TOOLS.length})
 
 ${tools}
 
-## Offline app comparison guides (6)
+## Offline app comparison guides (${GUIDES.length})
 
 ${guides}
 
@@ -53,7 +53,7 @@ ${apps}
 
 function full(): string {
   const parts: string[] = [intro];
-  parts.push(`## Free web tools\n`);
+  parts.push(`## Free web tools (${TOOLS.length})\n`);
   for (const t of TOOLS) {
     parts.push(`### ${t.name.en}\n`);
     parts.push(`URLs: ${LOCALES.map(l => `${LANG_NAME[l]} ${url(l, `/tools/${t.slug}/`)}`).join(" · ")}`);
@@ -67,16 +67,19 @@ function full(): string {
       if (t.disclaimer) parts.push(`Note: ${t.disclaimer[l]}\n`);
     }
   }
-  parts.push(`## Offline app comparison guides\n`);
+  parts.push(`## Offline app comparison guides (${GUIDES.length})\n`);
   for (const g of GUIDES) {
     parts.push(`### ${g.title.en}\n`);
     parts.push(`URLs: ${LOCALES.map(l => `${LANG_NAME[l]} ${url(l, `/alternatives/${g.slug}/`)}`).join(" · ")}\n`);
-    parts.push(g.lead.en + "\n");
-    parts.push(g.rows.map(r => `- ${r.label.en}: ${r.sanda.en} (Check in other apps: ${r.check.en})`).join("\n") + "\n");
-    parts.push(g.faq.map(f => `Q: ${f.q.en}\nA: ${f.a.en}`).join("\n\n") + "\n");
+    for (const l of LOCALES) {
+      parts.push(`#### ${LANG_NAME[l]}: ${g.title[l]}\n`, g.lead[l] + "\n");
+      parts.push(g.rows.map(r => `- ${r.label[l]}: ${r.sanda[l]} (${r.check[l]})`).join("\n") + "\n");
+      parts.push(g.sections.map(s => `**${s.h[l]}**\n${s.p[l]}`).join("\n\n") + "\n");
+      parts.push(g.faq.map(f => `Q: ${f.q[l]}\nA: ${f.a[l]}`).join("\n\n") + "\n");
+    }
   }
   parts.push(`Product names of other apps are trademarks of their respective owners; SANDA is not affiliated with them.\n`);
-  parts.push(`## SANDA app directory\n`);
+  parts.push(`## SANDA app directory (${APPS.length})\n`);
   for (const a of APPS) {
     parts.push(`### ${a.name.en}${a.name.ko !== a.name.en ? ` (${a.name.ko})` : ""}\n`);
     parts.push(`- Category: ${a.category.en}\n- Summary: ${a.summary.en}\n- Status: ${a.status.en}\n- Official page: EN ${appPageUrl("en", a.slug)} · KO ${appPageUrl("ko", a.slug)} · JA ${appPageUrl("ja", a.slug)}${a.tool ? `\n- Free web tool: ${url("en", `/tools/${a.tool}/`)}` : ""}\n`);

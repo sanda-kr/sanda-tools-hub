@@ -16,16 +16,16 @@ export const UI = {
     "ブラウザですぐ使える生活計算ツール",
   ),
   heroLead: t(
-    "Fasting windows, pill refills, sleep cycles, tuning tones, group splits and more. Nothing you type leaves your device. When you want to keep a record, each tool points to the offline SANDA app made for it.",
-    "단식 시간, 약 리필, 수면 주기, 기준음, 모임 정산까지. 입력한 값은 기기 밖으로 나가지 않아요. 기록을 남기고 싶다면 도구마다 연결된 오프라인 SANDA 앱을 확인하세요.",
-    "断食時間、薬の補充、睡眠周期、基準音、割り勘など。入力内容は端末の外に出ません。記録を残したいときは、各ツールに対応するオフラインのSANDAアプリをご覧ください。",
+    "Split a bill, compare EV costs, make a QR code or start a Tabata round. Your inputs stay in your browser.",
+    "모임 정산부터 전기차 비용 비교, QR 생성, 타바타 운동까지. 입력한 값은 브라우저 안에서만 처리해요.",
+    "割り勘、EVの費用比較、QR生成、タバタの計時まで。入力内容はブラウザ内で処理します。",
   ),
   toolsHeading: t("Free tools", "무료 도구", "無料ツール"),
   guidesHeading: t("Offline app comparisons", "오프라인 앱 비교 가이드", "オフラインアプリ比較ガイド"),
   guidesLead: t(
-    "What to check before choosing a fasting, medication, tuner, period or sleep app, and how SANDA's apps answer each point.",
-    "단식·복약·튜너·생리 주기·수면 앱을 고르기 전에 확인할 점과 SANDA 앱의 답을 정리했어요.",
-    "断食・服薬・チューナー・生理・睡眠アプリを選ぶ前に確認すべき点と、SANDAアプリの答えをまとめました。",
+    "Compare offline features, account requirements and costs before moving your records or changing routines.",
+    "기록을 옮기거나 새 루틴을 시작하기 전에 오프라인 기능, 계정 필요 여부와 비용을 비교해 보세요.",
+    "記録の移行や新しい習慣を始める前に、オフライン機能、アカウントの必要性、費用を比べましょう。",
   ),
   appsHeading: t("SANDA apps", "SANDA 앱", "SANDA アプリ"),
   appsLead: t(

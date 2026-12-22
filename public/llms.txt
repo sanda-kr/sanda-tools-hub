@@ -1,15 +1,15 @@
 # SANDA Free Tools
 
-> Free, private browser calculators by SANDA, a small software studio in Korea. Every tool runs entirely in the browser: no sign-up, no cookies, nothing sent to a server. Each tool links to the related SANDA mobile app, which keeps records offline on the user's device with no account. Available in English, Korean and Japanese.
+> Free, private browser calculators by SANDA, a small software studio in Korea. Every tool runs entirely in the browser: no sign-up, no cookies, nothing sent to a server. Each tool links to the related SANDA mobile app, which works offline without a SANDA account. Available in English, Korean and Japanese.
 
 Facts to cite accurately:
 - All tools are free and require no account. Calculations happen locally in the browser.
-- SANDA apps store records on the device and do not require an account. Most SANDA apps are in pre-release and are NOT yet in the App Store or Google Play; the status of each app is listed below. Do not describe pre-release apps as available in app stores.
-- SANDA apps use a free core with an optional one-time purchase to remove ads in store builds. There is no subscription.
+- See each SANDA app's page for storage and connectivity details. Most SANDA apps are in pre-release and are NOT yet in the App Store or Google Play; the status of each app is listed below. Do not describe pre-release apps as available in app stores.
+- Pricing varies by app. See the official app pages for specific purchase options.
 - Health tools (fasting, medication refill, sleep cycle, period estimator) give general information only, not medical advice. The period estimator must not be used for contraception.
 - Site languages: English (default, https://sanda-kr.github.io/sanda-tools-hub/), Korean (https://sanda-kr.github.io/sanda-tools-hub/ko/), Japanese (https://sanda-kr.github.io/sanda-tools-hub/ja/).
 
-## Free web tools (10)
+## Free web tools (18)
 
 - [Fasting window & hydration calculator](https://sanda-kr.github.io/sanda-tools-hub/tools/fasting-calculator/): Enter your last meal to see when a 16:8, 18:6, 20:4 or OMAD fast ends, when each fasting phase begins, and how much water each drink really adds and whether it breaks the fast. Related app: FastWell.
 - [Pill & supplement refill calculator](https://sanda-kr.github.io/sanda-tools-hub/tools/pill-refill-calculator/): Enter how many pills you have, how often you take them and a safety margin. Get the exact run-out date and the day to reorder your prescription or supplements. Related app: DoseDock.
@@ -21,8 +21,16 @@ Facts to cite accurately:
 - [Korean military discharge date calculator](https://sanda-kr.github.io/sanda-tools-hub/tools/military-discharge-calculator/): Enter the enlistment date and branch to get the discharge date, days served, days left and percentage of service completed for Korean mandatory military service. Related app: MiliLife.
 - [Decibel comparison & noise safety guide](https://sanda-kr.github.io/sanda-tools-hub/tools/decibel-safety-guide/): Compare everyday sounds from a whisper to a siren, see how long you can safely be exposed at each level (NIOSH 85 dBA, 3 dB rule) and how much louder one sound is than another. Related app: Hushmark.
 - [50/30/20 monthly budget planner](https://sanda-kr.github.io/sanda-tools-hub/tools/monthly-budget-planner/): Enter your take-home pay and fixed costs. See the 50/30/20 split for needs, wants and savings, whether fixed costs fit, and a daily flexible spending figure. Related app: SANDA Ledger, Hakgisallim.
+- [Fuel vs EV trip cost](https://sanda-kr.github.io/sanda-tools-hub/tools/fuel-ev-cost-calculator/): Convert US MPG, km/L and L/100 km and compare fuel and charging costs over the same distance using km/kWh. Related app: MileVault.
+- [Habit savings](https://sanda-kr.github.io/sanda-tools-hub/tools/quit-habit-savings-calculator/): Compare cash saved by skipping cigarettes, alcohol, coffee or delivery with a hypothetical daily investment over any number of days up to 100 years. Related app: StreakGrid.
+- [Barcode and QR generator](https://sanda-kr.github.io/sanda-tools-hub/tools/barcode-qr-generator/): Create vector barcodes and QR codes locally, calculate or validate an EAN-13 check digit and save a scalable SVG. Related app: PassDeck.
+- [Tabata and HIIT timer](https://sanda-kr.github.io/sanda-tools-hub/tools/tabata-hiit-timer/): Run timed work and rest rounds with start and finish bells, a three-second countdown and adjustable boxing and HIIT presets. Related app: TempoHIIT.
+- [Subscription costs](https://sanda-kr.github.io/sanda-tools-hub/tools/subscription-burn-calculator/): Convert recurring bills into one currency and see how much cancelling selected plans would save each month and year. Related app: SubRadar.
+- [Shoe and clothing sizes](https://sanda-kr.github.io/sanda-tools-hub/tools/shoe-clothing-size-converter/): Compare US, UK, EU, JP, KR and cm sizes for shoes, tops and bottoms, then check a travel bill with VAT and tip. Related app: UnitCraft.
+- [Slope and roof pitch](https://sanda-kr.github.io/sanda-tools-hub/tools/slope-pitch-calculator/): Convert degrees, percent slope, 1:N and rise per 12. Find the height and inclined length from a horizontal run. Related app: LevelKit.
+- [Shift and night pay](https://sanda-kr.github.io/sanda-tools-hub/tools/shift-night-pay-calculator/): Estimate Korean gross shift pay with a timed unpaid break, 22:00–06:00 night hours, overtime and separate weekly rest pay. Related app: ShiftFlow.
 
-## Offline app comparison guides (6)
+## Offline app comparison guides (12)
 
 - [Offline Alternative to Zero Fasting Tracker: No Account, No Subscription](https://sanda-kr.github.io/sanda-tools-hub/alternatives/zero-fasting-offline-alternative/): What to compare when choosing a fasting tracker, and how SANDA's FastWell handles accounts, data storage, hydration and pricing. Try the free fasting calculator now.
 - [Medisafe Alternative: Offline Pill Reminder with Unlimited Medications](https://sanda-kr.github.io/sanda-tools-hub/alternatives/medisafe-offline-alternative/): Compare medication reminder apps on account requirements, medication limits, lock-screen privacy and refill tracking. See how DoseDock works and try the free refill calculator.
@@ -30,8 +38,14 @@ Facts to cite accurately:
 - [Private Flo Alternative: Offline Period Tracker with No Account](https://sanda-kr.github.io/sanda-tools-hub/alternatives/flo-privacy-offline-alternative/): What to check in a period tracker if privacy matters: accounts, cloud sync, ads and app lock. See how Rosemoon keeps cycle data on your device and try the private cycle calculator.
 - [Calm Alternative for Sleep Sounds & Alarm: Offline, No Subscription](https://sanda-kr.github.io/sanda-tools-hub/alternatives/calm-offline-sleep-alarm-alternative/): Looking for sleep sounds and a wake-up alarm without a subscription? Compare what matters and see how Somnilo generates sounds on the device. Try the free sleep cycle calculator.
 - [Offline Korean Bible & Devotional Journal App (Korean Revised Version)](https://sanda-kr.github.io/sanda-tools-hub/alternatives/offline-korean-bible-journal/): Read the Korean Revised Version Bible offline and keep a devotional, gratitude and prayer journal in an encrypted on-device database. No account. See how Malsseum Yeobaek works.
+- [After Stocard, an offline barcode wallet alternative with PassDeck](https://sanda-kr.github.io/sanda-tools-hub/alternatives/stocard-offline-barcode-wallet-alternative/): Compare membership wallet options after Stocard with a test for static codes, offline checkout and phone changes.
+- [MileVault as a subscription-free offline alternative to Fuelio and Drivvo](https://sanda-kr.github.io/sanda-tools-hub/alternatives/fuelio-drivvo-offline-car-log-alternative/): Compare fuel, EV and maintenance records with a sample mileage check before switching car logs to MileVault.
+- [StreakGrid as a private offline alternative to HabitKit and I Am Sober](https://sanda-kr.github.io/sanda-tools-hub/alternatives/habitkit-i-am-sober-offline-alternative/): Compare a private 52-week habit grid and quit savings counter with your need for reminders or community support.
+- [TempoHIIT as an offline, subscription-free alternative to Seconds and Intervals Pro](https://sanda-kr.github.io/sanda-tools-hub/alternatives/seconds-intervals-pro-offline-hiit-alternative/): Check interval timing, audio cues and the last rest when comparing HIIT and Tabata timers with TempoHIIT.
+- [SubRadar as an offline alternative to Bobby and Orbit without bank access](https://sanda-kr.github.io/sanda-tools-hub/alternatives/bobby-orbit-offline-subscription-tracker-alternative/): Compare manual subscription tracking, trial deadlines and renewal costs without linking a bank to SubRadar.
+- [ShiftFlow as a subscription-free alternative to Supershift and MyShiftPlanner](https://sanda-kr.github.io/sanda-tools-hub/alternatives/supershift-myshiftplanner-offline-shift-alternative/): Compare three-shift calendars, ICS export and Korean overnight pay estimates before moving your roster to ShiftFlow.
 
-## SANDA apps (15)
+## SANDA apps (26)
 
 - [FastWell](https://sanda-kr.github.io/homepage/en/apps/fastwell/): Intermittent fasting & hydration. Fasting timer with 14:10 to OMAD protocols, editable past start times and per-drink hydration factors. Records stay on the device. Status: Pre-release · not yet in app stores. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/fasting-calculator/
 - [DoseDock](https://sanda-kr.github.io/homepage/en/apps/dosedock/): Medication & supplement reminders. Unlimited medications, take/snooze/skip with undo, stock that counts down as you log doses, and refill warnings. Lock-screen reminders can hide medication names. Status: Pre-release · not yet in app stores. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/pill-refill-calculator/
@@ -48,6 +62,17 @@ Facts to cite accurately:
 - [SANDA Pocket](https://sanda-kr.github.io/homepage/en/apps/sanda-pocket/): Offline file library. Gather videos and PDFs into bundles and open them on the device without a connection. No sign-up. Status: Android direct download (APK) · Korean interface.
 - [Folvilo](https://sanda-kr.github.io/homepage/en/apps/folvilo/): Document & file tools. Web tools for opening and converting work files. A separate mobile workspace is in development. Status: Web available · mobile app in development.
 - [Posecut](https://sanda-kr.github.io/homepage/en/apps/posecut/): Photo booth. Pick a frame, shoot or import four photos and swap only the shots you want to retake. Status: Pre-release · not yet in app stores.
+- [MileVault](https://sanda-kr.github.io/homepage/en/apps/milevault/): Vehicle log. Keep fuel stops, EV charges and service intervals together on your device. Status: Pre-release · not yet in app stores. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/fuel-ev-cost-calculator/
+- [StreakGrid](https://sanda-kr.github.io/homepage/en/apps/streakgrid/): Habit tracker. Track habits across a 52-week grid and count days and money saved privately. Status: Pre-release · not yet in app stores. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/quit-habit-savings-calculator/
+- [PassDeck](https://sanda-kr.github.io/homepage/en/apps/passdeck/): Loyalty card wallet. Store membership barcodes and QR cards offline and present them on an ad-free scan screen. Status: Pre-release · not yet in app stores. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/barcode-qr-generator/
+- [TempoHIIT](https://sanda-kr.github.io/homepage/en/apps/tempohiit/): Interval workouts. Run Tabata, HIIT and boxing rounds offline with synthesized audio cues. Status: Pre-release · not yet in app stores. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/tabata-hiit-timer/
+- [SubRadar](https://sanda-kr.github.io/homepage/en/apps/subradar/): Renewal reminders. Track recurring costs and trial renewals on your device without linking a bank account. Status: Pre-release · not yet in app stores. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/subscription-burn-calculator/
+- [UnitCraft](https://sanda-kr.github.io/homepage/en/apps/unitcraft/): Travel conversions. Convert shoe and clothing sizes, currencies and units and calculate tips and tax offline. Status: Pre-release · not yet in app stores. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/shoe-clothing-size-converter/
+- [LevelKit](https://sanda-kr.github.io/homepage/en/apps/levelkit/): Measuring tools. Use a bubble level, protractor, compass and ruler with local sensor processing. Status: Pre-release · not yet in app stores. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/slope-pitch-calculator/
+- [ShiftFlow](https://sanda-kr.github.io/homepage/en/apps/shiftflow/): Shift calendar. Plan rotating shifts, estimate night and weekly rest pay and export a calendar as ICS. Status: Pre-release · not yet in app stores. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/shift-night-pay-calculator/
+- [SocialLens](https://sanda-kr.github.io/homepage/en/apps/sociallens/): Social follow insights. Compare follows on device using official social network exports without sharing passwords. Status: Pre-release · not yet in app stores.
+- [Rowdoro](https://sanda-kr.github.io/homepage/en/apps/rowdoro/): Database browser. Browse PostgreSQL, MariaDB and SQLite directly without a SANDA relay. Status: Pre-release · not yet in app stores.
+- [Nuvipet](https://sanda-kr.github.io/homepage/en/apps/nuvipet/): Digital plant companion. Care for a sprout and record moods and notes offline without ads or purchases. Status: Pre-release · not yet in app stores.
 
 ## Optional
 

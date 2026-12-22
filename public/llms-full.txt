@@ -1,15 +1,15 @@
 # SANDA Free Tools
 
-> Free, private browser calculators by SANDA, a small software studio in Korea. Every tool runs entirely in the browser: no sign-up, no cookies, nothing sent to a server. Each tool links to the related SANDA mobile app, which keeps records offline on the user's device with no account. Available in English, Korean and Japanese.
+> Free, private browser calculators by SANDA, a small software studio in Korea. Every tool runs entirely in the browser: no sign-up, no cookies, nothing sent to a server. Each tool links to the related SANDA mobile app, which works offline without a SANDA account. Available in English, Korean and Japanese.
 
 Facts to cite accurately:
 - All tools are free and require no account. Calculations happen locally in the browser.
-- SANDA apps store records on the device and do not require an account. Most SANDA apps are in pre-release and are NOT yet in the App Store or Google Play; the status of each app is listed below. Do not describe pre-release apps as available in app stores.
-- SANDA apps use a free core with an optional one-time purchase to remove ads in store builds. There is no subscription.
+- See each SANDA app's page for storage and connectivity details. Most SANDA apps are in pre-release and are NOT yet in the App Store or Google Play; the status of each app is listed below. Do not describe pre-release apps as available in app stores.
+- Pricing varies by app. See the official app pages for specific purchase options.
 - Health tools (fasting, medication refill, sleep cycle, period estimator) give general information only, not medical advice. The period estimator must not be used for contraception.
 - Site languages: English (default, https://sanda-kr.github.io/sanda-tools-hub/), Korean (https://sanda-kr.github.io/sanda-tools-hub/ko/), Japanese (https://sanda-kr.github.io/sanda-tools-hub/ja/).
 
-## Free web tools
+## Free web tools (18)
 
 ### Fasting window & hydration calculator
 
@@ -649,20 +649,434 @@ A: 「超過」と表示されます。できれば貯蓄20%を保ったまま60
 Q: 入力した収入は保存されますか？
 A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
 
-## Offline app comparison guides
+### Fuel vs EV trip cost
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/fuel-ev-cost-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/fuel-ev-cost-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/fuel-ev-cost-calculator/
+Related SANDA app: MileVault (https://sanda-kr.github.io/homepage/en/apps/milevault/, status: Pre-release · not yet in app stores)
+
+#### English: Fuel and EV cost calculator with km/L, MPG and L/100 km
+
+Convert US MPG, km/L and L/100 km and compare fuel and charging costs over the same distance using km/kWh.
+
+Use one currency for both prices. A positive difference means electricity costs less on this trip.
+
+1. Choose the fuel unit and enter your observed economy.
+2. Set the distance, fuel price, EV efficiency and power tariff.
+
+Q: Which gallon is used?
+A: One US gallon is about 3.785 litres. Divide 100 by the km/L reading for L/100 km.
+
+Q: Are charging losses included?
+A: Only if your km/kWh uses energy billed at the charger. Fixed fees are excluded.
+
+#### Korean: 연비 변환과 전기차 주행 비용 계산기
+
+미국 MPG, km/L, L/100km를 변환하고 같은 거리에서 연료비와 전기차 충전비를 전비 기준으로 비교해요.
+
+두 단가는 같은 통화로 입력하세요. 차액이 양수이면 이 구간은 전기차 충전비가 더 저렴해요.
+
+1. 연비 단위와 실측값을 입력하세요.
+2. 거리, 기름값, 전비와 전기 요금을 입력하세요.
+
+Q: 어떤 갤런 기준인가요?
+A: 미국 갤런은 약 3.785L예요. 100을 연비(km/L)로 나누면 L/100km가 됩니다.
+
+Q: 충전 손실도 반영하나요?
+A: 충전기 청구 전력량으로 구한 전비라면 포함돼요. 기본료는 제외합니다.
+
+#### Japanese: 燃費換算と電気自動車の走行費計算機
+
+米国MPG、km/L、L/100kmを換算し、同じ距離の燃料代と電費に基づく充電代を比較します。
+
+単価の通貨は統一してください。差額が正ならこの区間では充電代の方が安くなります。
+
+1. 燃費の単位を選び実測値を入力します。
+2. 距離、燃料単価、電費と電力単価を入力します。
+
+Q: ガロンの基準は？
+A: 米ガロンは約3.785 Lです。100をkm/Lで割るとL/100kmになります。
+
+Q: 充電ロスは含まれますか？
+A: 充電器の請求電力量で電費を求めた場合のみ含みます。基本料金は除きます。
+
+### Habit savings
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/quit-habit-savings-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/quit-habit-savings-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/quit-habit-savings-calculator/
+Related SANDA app: StreakGrid (https://sanda-kr.github.io/homepage/en/apps/streakgrid/, status: Pre-release · not yet in app stores)
+
+#### English: Quit smoking, alcohol or coffee savings and compound growth calculator
+
+Compare cash saved by skipping cigarettes, alcohol, coffee or delivery with a hypothetical daily investment over any number of days up to 100 years.
+
+Count only purchases you plan to skip. Use your own prices throughout.
+
+1. Enter the cost per purchase and how many you skip each week.
+2. Choose a period and vary the annual return to compare outcomes.
+
+Q: How is interest applied?
+A: Weekly savings are spread evenly over seven days and deposited at day-end. The effective yearly rate uses a 365-day year.
+
+Q: Can the balance fall below cash saved?
+A: Yes. Try a negative rate. This illustration excludes fees and tax and makes no forecast.
+
+#### Korean: 금연·금주·커피·배달 절약액과 복리 계산기
+
+담배·술·커피·배달을 줄여 모은 현금과 매일 복리로 투자했다고 가정한 금액을 기간별로 비교해요.
+
+실제로 줄일 횟수만 세고 평소 지출액을 넣어 보세요.
+
+1. 한 번 쓰는 금액과 매주 줄일 횟수를 정하세요.
+2. 기간과 가정 수익률을 바꾸며 결과를 비교하세요.
+
+Q: 복리는 어떻게 계산하나요?
+A: 주간 절약액을 7로 나눠 매일 하루가 끝날 때 넣고 연 실효수익률을 365일 기준 일 수익률로 바꿔요.
+
+Q: 원금보다 줄어들 수도 있나요?
+A: 음수 수익률을 넣어 보세요. 세금·수수료를 뺀 가정이며 실제 수익을 예측하지 않아요.
+
+#### Japanese: 禁煙・禁酒・コーヒーの節約額と複利計算機
+
+たばこ、お酒、コーヒー、宅配を減らした節約額と、毎日積み立てた場合の複利運用額を期間別に比べます。
+
+減らす予定の回数と普段の金額を入力してください。
+
+1. 1回の金額と週に減らす回数を決めます。
+2. 期間と想定年利を変えて比較します。
+
+Q: 複利の計算方法は？
+A: 週の節約額を7等分し、毎日の終わりに積み立てます。実効年利を365日基準の日利に換算します。
+
+Q: 元本を下回る場合は？
+A: マイナスの年利を試せます。税と手数料を除いた試算で、予測ではありません。
+
+### Barcode and QR generator
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/barcode-qr-generator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/barcode-qr-generator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/barcode-qr-generator/
+Related SANDA app: PassDeck (https://sanda-kr.github.io/homepage/en/apps/passdeck/, status: Pre-release · not yet in app stores)
+
+#### English: Offline Code 128, EAN-13 and QR generator with SVG download
+
+Create vector barcodes and QR codes locally, calculate or validate an EAN-13 check digit and save a scalable SVG.
+
+After loading, the encoder works offline. The SVG contains the data you enter.
+
+1. Choose the original format and preserve leading zeros.
+2. Save the SVG with its white border and test it on your scanner.
+
+Q: Why enter only 12 digits?
+A: EAN-13 uses alternating weights of 1 and 3. The last digit brings the sum to a multiple of ten. A full 13-digit input is checked.
+
+Q: Which format accepts Korean and Japanese?
+A: Choose QR for Unicode. Code 128 here accepts printable ASCII. A generated code does not issue a membership or register a product.
+
+#### Korean: 오프라인 Code 128·EAN-13 바코드와 QR 생성기
+
+브라우저에서 벡터 바코드와 QR을 만들고 EAN-13 검증 숫자를 계산하거나 확인한 뒤 SVG로 저장해요.
+
+페이지를 불러온 뒤에는 오프라인으로 생성합니다. SVG에는 입력 정보가 담겨요.
+
+1. 원본 형식을 선택하고 맨 앞의 0도 입력하세요.
+2. 흰 여백을 유지한 채 저장하고 스캐너로 확인하세요.
+
+Q: 왜 12자리만 넣어도 되나요?
+A: EAN-13은 1과 3을 번갈아 곱한 합이 10의 배수가 되도록 끝자리를 붙여요. 13자리는 검증합니다.
+
+Q: 한글과 일본어는 어떤 형식으로 만드나요?
+A: 유니코드는 QR을 쓰세요. 여기서 Code 128은 인쇄 가능한 ASCII만 받아요. 코드 생성으로 회원권 발급이나 상품 등록이 되지는 않아요.
+
+#### Japanese: オフラインのCode 128・EAN-13・QR生成とSVG保存
+
+ブラウザでバーコードとQRを生成し、EAN-13の検査数字を計算・確認してSVGで保存できます。
+
+読み込み後はオフラインで生成できます。SVGには入力内容が含まれます。
+
+1. 元の形式を選び、先頭の0も入力します。
+2. 白い余白ごと保存して読み取りを試します。
+
+Q: 12桁でよい理由は？
+A: EAN-13は1と3を交互に掛けた合計が10の倍数になる末尾を付けます。13桁なら検証します。
+
+Q: 日本語や韓国語に使える形式は？
+A: UnicodeにはQRを選びます。ここでのCode 128は印字可能なASCII用です。会員証発行や商品登録は行いません。
+
+### Tabata and HIIT timer
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/tabata-hiit-timer/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/tabata-hiit-timer/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/tabata-hiit-timer/
+Related SANDA app: TempoHIIT (https://sanda-kr.github.io/homepage/en/apps/tempohiit/, status: Pre-release · not yet in app stores)
+
+#### English: Tabata 20/10 × 8, HIIT and boxing interval timer with sound
+
+Run timed work and rest rounds with start and finish bells, a three-second countdown and adjustable boxing and HIIT presets.
+
+Start with a preset or enter seconds and rounds. The final rest counts toward total time.
+
+1. Set the volume on your device and press Start.
+2. Pause between efforts or reset to edit the routine.
+
+Q: How long is the Tabata preset?
+A: Eight rounds of 20 seconds on and 10 seconds off total four minutes.
+
+Q: Why did I miss a beep?
+A: Background tabs can be throttled. Keep the screen awake and check site sound permissions.
+
+#### Korean: 타바타 20초·10초 8세트와 HIIT·복싱 인터벌 타이머
+
+운동·휴식 시간을 바꾸고 시작·종료 벨과 3초 카운트다운으로 타바타·복싱·HIIT 라운드를 진행하세요.
+
+프리셋을 고르거나 초와 횟수를 입력하세요. 마지막 휴식도 전체 시간에 들어가요.
+
+1. 기기 음량을 확인하고 시작을 누르세요.
+2. 잠시 멈췄다 재개하거나 초기화 후 설정을 바꾸세요.
+
+Q: 기본 타바타는 몇 분인가요?
+A: 운동 20초와 휴식 10초를 8회 반복해 4분입니다.
+
+Q: 소리가 빠지는 이유는 뭔가요?
+A: 백그라운드에서는 브라우저가 동작을 제한할 수 있어요. 화면을 켜고 사이트 소리 권한을 확인하세요.
+
+#### Japanese: タバタ20秒・10秒×8回とHIIT・ボクシングの音声タイマー
+
+運動と休憩の時間を調整し、開始・終了ベルと3秒のカウント音でタバタ、ボクシング、HIITを進めます。
+
+プリセットを選ぶか秒数と回数を入力します。最後の休憩も総時間に含みます。
+
+1. 端末の音量を確認して開始します。
+2. 一時停止と再開ができます。変更するにはリセットします。
+
+Q: タバタの初期設定は何分？
+A: 運動20秒と休憩10秒を8回繰り返し、合計4分です。
+
+Q: 音が抜ける理由は？
+A: 裏のタブは処理が制限される場合があります。画面を点灯し、音声の許可を確認してください。
+
+### Subscription costs
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/subscription-burn-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/subscription-burn-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/subscription-burn-calculator/
+Related SANDA app: SubRadar (https://sanda-kr.github.io/homepage/en/apps/subradar/, status: Pre-release · not yet in app stores)
+
+#### English: Subscription burn calculator for monthly, annual and five-year costs
+
+Convert recurring bills into one currency and see how much cancelling selected plans would save each month and year.
+
+Compare recurring costs at fixed prices and exchange rates. Annual bills are spread over 12 months.
+
+1. Add each plan and enter the amount charged per billing period.
+2. Mark plans to simulate cancelling them. Remove the examples first.
+
+Q: Where do rates come from?
+A: Enter the value of one billed currency unit in your report currency. Rates are never fetched.
+
+Q: Does this cancel my plan?
+A: No. This estimates future savings only. Check renewal dates and refund terms with each provider.
+
+#### Korean: 월·연·5년 구독료와 해지 절약액 계산기
+
+여러 통화의 정기 결제를 한 통화로 합산하고 선택한 구독 해지 시 월·연 절약액을 확인해요.
+
+요금과 환율이 일정하다고 가정해요. 연간 결제는 12개월로 나눕니다.
+
+1. 구독별 결제 주기와 한 번에 청구되는 금액을 입력하세요.
+2. 예시를 지우고 해지할 항목에 표시하세요.
+
+Q: 어떤 환율을 쓰나요?
+A: 결제 통화 1단위에 해당하는 합산 통화 금액을 직접 입력하세요. 환율을 조회하지 않아요.
+
+Q: 실제로 해지되나요?
+A: 아니요. 향후 절약액만 추산해요. 갱신일과 환불 조건은 각 서비스에서 확인하세요.
+
+#### Japanese: 月額・年額・5年分のサブスク費用と解約効果の計算機
+
+複数通貨の定期支払いを一つの通貨に換算し、選んだ契約の解約による月間・年間節約額を確認します。
+
+料金とレートを固定し、年払いは12か月に分けて比較します。
+
+1. 各契約の支払い周期と1回の請求額を入力します。
+2. 例を削除し、解約を検討する項目に印を付けます。
+
+Q: どのレートを使いますか？
+A: 支払通貨1単位に対する集計通貨の額を入力します。自動取得はしません。
+
+Q: 実際に解約されますか？
+A: いいえ。将来の節約額の試算です。更新日や返金条件は各サービスでご確認ください。
+
+### Shoe and clothing sizes
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/shoe-clothing-size-converter/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/shoe-clothing-size-converter/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/shoe-clothing-size-converter/
+Related SANDA app: UnitCraft (https://sanda-kr.github.io/homepage/en/apps/unitcraft/, status: Pre-release · not yet in app stores)
+
+#### English: International shoe and clothing size converter with tip and VAT calculator
+
+Compare US, UK, EU, JP, KR and cm sizes for shoes, tops and bottoms, then check a travel bill with VAT and tip.
+
+Choose an item before converting. The separate bill calculator accepts tax-inclusive or tax-exclusive prices.
+
+1. Select the size system and a label from your item.
+2. Compare all matching rows and check the brand chart.
+
+Q: Why are there several matches?
+A: One label can cover two measurement ranges. Shoe cm is a nominal size and may differ from measured foot length.
+
+Q: What is the tip based on?
+A: Both tip and VAT use the pre-tax amount. For an inclusive price, divide by one plus the VAT rate first.
+
+#### Korean: 해외 신발·의류 사이즈 변환과 여행 팁·부가세 계산기
+
+신발과 상·하의의 미국·영국·유럽·일본·한국 사이즈와 cm를 비교하고 여행 중 팁과 부가세를 계산해요.
+
+품목부터 고르세요. 별도 경비 계산에는 세금 포함 또는 별도 가격을 넣을 수 있어요.
+
+1. 제품에 적힌 국가와 사이즈를 고르세요.
+2. 일치하는 행을 모두 보고 브랜드 표와 대조하세요.
+
+Q: 결과가 여러 개인 이유는요?
+A: 한 표기가 여러 실측 구간에 걸칠 수 있어요. 신발 cm는 표기 치수라 실제 발 길이와 다를 수 있어요.
+
+Q: 팁은 어떤 금액 기준인가요?
+A: 팁과 부가세 모두 세전 금액 기준입니다. 세금 포함가는 먼저 1에 세율을 더한 값으로 나눠요.
+
+#### Japanese: 海外の靴・服サイズ換算とチップ・消費税計算機
+
+靴・トップス・ボトムスの米英欧日韓サイズとcmを比較し、旅行中のチップとVATも計算します。
+
+まず種類を選びます。別の会計欄では税込と税抜の両方に対応します。
+
+1. 商品の規格と表記を選びます。
+2. 該当するすべての行をブランド表と照合します。
+
+Q: 候補が複数ある理由は？
+A: 一つの表記が複数の範囲に当たる場合があります。靴のcm表示は実際の足長と異なることがあります。
+
+Q: チップの基準は？
+A: どちらも税抜金額が基準です。税込なら最初に1に税率を加えた値で割ります。
+
+### Slope and roof pitch
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/slope-pitch-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/slope-pitch-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/slope-pitch-calculator/
+Related SANDA app: LevelKit (https://sanda-kr.github.io/homepage/en/apps/levelkit/, status: Pre-release · not yet in app stores)
+
+#### English: Slope calculator for degrees, percent grade, 1:N ramps and roof pitch
+
+Convert degrees, percent slope, 1:N and rise per 12. Find the height and inclined length from a horizontal run.
+
+Enter the horizontal distance in metres. Use the magnitude of the slope for either direction.
+
+1. For 1:12 choose 1:N and enter 12. For a 6:12 roof choose x:12 and enter 6.
+2. Use angles from zero up to but excluding 90 degrees.
+
+Q: Is a 100% grade vertical?
+A: No. Equal rise and run give 45°. A flat surface has no finite 1:N ratio.
+
+Q: Does this verify a ramp design?
+A: This is geometry only. Check local requirements and site measurements with a qualified professional.
+
+#### Korean: 경사도·경사율·경사비와 지붕·램프 계산기
+
+각도·경사율·1:N·지붕 12단위당 높이를 바꾸고 수평 거리로 높이 차와 빗면 길이를 구해요.
+
+수평 거리는 미터로, 오르막과 내리막 모두 기울기의 크기를 입력하세요.
+
+1. 1:12는 1:N에서 12, 지붕 6:12는 x:12에서 6을 넣으세요.
+2. 각도는 0도 이상 90도 미만으로 입력하세요.
+
+Q: 경사율 100%는 수직인가요?
+A: 아니요. 높이와 수평 거리가 같아 45도예요. 평지에서는 유한한 N이 없어요.
+
+Q: 램프 설계 기준도 확인되나요?
+A: 기하 계산만 제공합니다. 현장 실측과 지역별 설계 기준은 전문가에게 확인하세요.
+
+#### Japanese: 角度・勾配率・1対Nと屋根・スロープの計算機
+
+角度、勾配率、1対N、水平12に対する高さを換算し、水平距離から高低差と斜面長を求めます。
+
+水平距離はメートル、上り下りともに傾きの大きさを入力します。
+
+1. 1対12なら1:Nで12、屋根6対12ならx:12で6を入力します。
+2. 角度は0度以上90度未満で入力します。
+
+Q: 100%勾配は垂直ですか？
+A: いいえ。高さと水平距離が等しく45度です。水平面ではNは有限になりません。
+
+Q: スロープの適合性も判定できますか？
+A: 幾何計算のみです。現場の測定値や地域の規定は専門家にご確認ください。
+
+### Shift and night pay
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/shift-night-pay-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/shift-night-pay-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/shift-night-pay-calculator/
+Related SANDA app: ShiftFlow (https://sanda-kr.github.io/homepage/en/apps/shiftflow/, status: Pre-release · not yet in app stores)
+
+#### English: Korean night shift, overtime and weekly rest pay calculator
+
+Estimate Korean gross shift pay with a timed unpaid break, 22:00–06:00 night hours, overtime and separate weekly rest pay.
+
+Estimate one ordinary shift in KRW. An earlier end is the following day. Keep the weekly amount separate from daily pay.
+
+1. Enter start, finish and one unpaid break, or zero break minutes.
+2. Set regular hours before overtime. Adjust for a shorter contract or weekly limit.
+
+Q: How do overlapping hours work?
+A: When enabled, each adds 50% of ordinary hourly pay for eligible hours. A break reduces night hours only where it overlaps 22:00–06:00.
+
+Q: How is weekly rest pay estimated?
+A: Assuming a five-day full-time schedule, divide average contracted weekly hours by five and multiply by hourly pay. Requires at least 15 hours on average over four weeks and full attendance while employed for the week.
+
+Note: Estimate only. Holiday work, flexible schedules and deductions are excluded. Confirm eligibility and actual pay with your employer or the labour ministry.
+
+#### Korean: 교대·알바 야간수당·연장수당·주휴수당 계산기
+
+한국 근무 기준으로 무급 휴게 시간을 빼고 22~06시 야간·연장 가산액과 별도 주휴수당을 추산해요.
+
+일반 근무일 1회의 원화 세전액입니다. 퇴근이 더 이르면 다음 날로 봅니다. 주휴수당은 따로 표시해요.
+
+1. 출퇴근과 무급 휴게 한 구간을 넣으세요. 휴게가 없으면 0분입니다.
+2. 연장 전 기본시간을 정하세요. 단시간 계약이나 주간 한도에 따라 조정하세요.
+
+Q: 야간과 연장이 겹치면요?
+A: 가산 적용 시 해당 시간에 통상시급의 50%씩 각각 더해요. 휴게 중 22~06시와 겹친 구간만 야간에서 빼요.
+
+Q: 주휴수당은 어떻게 추산하나요?
+A: 통상근로자 주 5일 기준으로 4주 평균 주 소정시간을 5로 나눠 시급을 곱합니다. 평균 15시간 이상이고 한 주 재직·개근한 경우로 가정해요.
+
+Note: 참고용 추산입니다. 휴일근로·유연근무·공제는 제외합니다. 적용 여부와 실제 급여는 사업장 또는 고용노동부에 확인하세요.
+
+#### Japanese: 韓国の深夜勤務・残業・週休手当計算機
+
+韓国の勤務を想定し、無給休憩を除いた22〜6時の深夜・残業割増と週休手当を別々に試算します。
+
+通常勤務1回の税引前額をウォンで試算します。終了が早い場合は翌日扱いです。週休手当は別枠です。
+
+1. 始業、終業、無給休憩1回を入力します。休憩なしなら0分です。
+2. 残業までの時間を短時間契約や週の上限に応じて調整します。
+
+Q: 深夜と残業が重なったら？
+A: 適用時は各対象時間に通常時給の50%ずつ加算。休憩は22〜6時に重なる分だけ深夜時間から引きます。
+
+Q: 週休手当の試算方法は？
+A: 通常労働者が週5日と仮定し、4週平均の週所定時間を5で割り時給を掛けます。平均15時間以上で1週間在籍・皆勤が前提です。
+
+Note: 試算です。休日労働、変形労働時間、控除は対象外です。適用条件と実際の給与は勤務先や韓国雇用労働部にご確認ください。
+
+## Offline app comparison guides (12)
 
 ### Offline Alternative to Zero Fasting Tracker: No Account, No Subscription
 
 URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/zero-fasting-offline-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/zero-fasting-offline-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/zero-fasting-offline-alternative/
 
+#### English: Offline Alternative to Zero Fasting Tracker: No Account, No Subscription
+
 Many people search for a fasting timer that works without signing up. FastWell is built around that: protocols from 14:10 to OMAD, editable past start times and a drink log with hydration factors, all stored on the phone.
 
-- Account: FastWell has no sign-up or login. (Check in other apps: Does the app require an email or social login before you can start?)
-- Where records live: Stored only on your device; FastWell does not send them to SANDA servers. (Check in other apps: Are records synced to a company cloud by default? Can you export and delete them?)
-- Editing past fasts: Start and end times can be edited after the fact at no cost. (Check in other apps: Is editing history or custom fasts part of a paid plan?)
-- Hydration: Per-drink hydration factors, with milk, juice and soda flagged as breaking the fast. (Check in other apps: Do you need a separate water-tracking app?)
-- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Check in other apps: Which features need a monthly or yearly subscription, and what does the free tier include?)
-- Availability: FastWell is in pre-release and not yet in app stores. The free web tool on this site works today. (Check in other apps: Available now on iOS and Android.)
+- Account: FastWell has no sign-up or login. (Does the app require an email or social login before you can start?)
+- Where records live: Stored only on your device; FastWell does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Editing past fasts: Start and end times can be edited after the fact at no cost. (Is editing history or custom fasts part of a paid plan?)
+- Hydration: Per-drink hydration factors, with milk, juice and soda flagged as breaking the fast. (Do you need a separate water-tracking app?)
+- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Which features need a monthly or yearly subscription, and what does the free tier include?)
+- Availability: FastWell is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Why offline matters for a fasting log**
+Fasting times, weight and drinks are personal health habits. Keeping them on the device means nothing to leak from a server, no account to delete later, and the timer works on a plane.
+
+**Try it without installing anything**
+The free fasting calculator on this site uses the same protocol and hydration rules as FastWell. It runs in your browser and saves nothing.
 
 Q: Is there a fasting app that works without an account?
 A: FastWell is designed to work with no sign-up and stores everything on the device. It is in pre-release; the web calculator here works now.
@@ -670,19 +1084,73 @@ A: FastWell is designed to work with no sign-up and stores everything on the dev
 Q: Is FastWell affiliated with Zero?
 A: No. Zero is a trademark of its owner. SANDA is an independent developer.
 
+#### Korean: 제로(Zero) 단식 앱 대안 — 계정·구독 없는 오프라인 단식 타이머
+
+가입 없이 쓰는 단식 타이머를 찾는 사람이 많아요. FastWell은 14:10부터 OMAD까지의 방식, 지난 시작 시각 수정, 수분 환산 음료 기록을 모두 휴대폰 안에 저장하도록 만들었어요.
+
+- 계정: 회원가입·로그인 없이 바로 써요. (시작하기 전에 이메일·소셜 로그인을 요구하나요?)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 지난 단식 수정: 시작·종료 시각을 나중에 무료로 수정할 수 있어요. (기록 수정이나 맞춤 단식이 유료 기능인가요?)
+- 수분 기록: 음료별 수분 환산 계수를 쓰고, 우유·주스·탄산음료는 단식 해제로 표시해요. (물 마시기 기록을 위해 앱을 따로 써야 하나요?)
+- 가격 구조: 핵심 기능은 무료이고, 스토어 버전에서는 한 번 구매로 광고를 없앨 수 있어요. 구독이 없어요. (어떤 기능이 월·연 구독이 필요하고, 무료로 쓸 수 있는 범위는 어디까지인가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**단식 기록이 오프라인이어야 하는 이유**
+단식 시간, 체중, 음료 기록은 개인 건강 습관이에요. 기기에만 두면 서버에서 유출될 일도, 나중에 계정을 지울 일도 없고 비행기 안에서도 타이머가 동작해요.
+
+**설치 없이 먼저 써 보기**
+이 사이트의 무료 단식 계산기는 FastWell과 같은 단식 방식·수분 규칙을 써요. 브라우저에서만 동작하고 아무것도 저장하지 않아요.
+
+Q: 계정 없이 쓰는 단식 앱이 있나요?
+A: FastWell은 가입 없이 쓰고 모든 기록을 기기에 저장하도록 만들었어요. 출시 준비 중이며, 이 사이트의 웹 계산기는 지금 쓸 수 있어요.
+
+Q: FastWell은 Zero와 관련이 있나요?
+A: 아니요. Zero는 해당 소유자의 상표이며 SANDA는 독립 개발사예요.
+
+#### Japanese: Zero断食アプリの代替 — アカウント・サブスク不要のオフライン断食タイマー
+
+登録なしで使える断食タイマーを探す人は多いです。FastWellは14:10からOMADまでの方式、過去の開始時刻の修正、水分換算付きの飲み物記録をすべてスマホ内に保存します。
+
+- アカウント: FastWellは登録・ログイン不要です。 (使い始める前にメールやSNSログインが必要ですか？)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 過去の断食の修正: 開始・終了時刻を後から無料で修正できます。 (履歴の修正やカスタム断食は有料プランですか？)
+- 水分記録: 飲み物別の水分換算係数を使い、牛乳・ジュース・炭酸飲料は断食終了として表示します。 (水分記録に別のアプリが必要ですか？)
+- 料金体系: 主要機能は無料。ストア版では1回の購入で広告を削除できます。サブスクなし。 (どの機能に月額・年額のサブスクが必要で、無料版でどこまで使えますか？)
+- 提供状況: FastWellはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**断食記録がオフラインであるべき理由**
+断食時間、体重、飲み物の記録は個人的な健康習慣です。端末内に置けばサーバーから漏れる心配も、後でアカウントを削除する手間もなく、機内でもタイマーが動きます。
+
+**インストールせずに試す**
+このサイトの無料断食計算機はFastWellと同じ方式・水分ルールを使います。ブラウザ内で動作し、何も保存しません。
+
+Q: アカウントなしで使える断食アプリはありますか？
+A: FastWellは登録不要で、すべて端末に保存する設計です。リリース準備中ですが、このサイトのWeb計算機は今すぐ使えます。
+
+Q: FastWellはZeroと関係がありますか？
+A: いいえ。Zeroは各所有者の商標であり、SANDAは独立した開発者です。
+
 ### Medisafe Alternative: Offline Pill Reminder with Unlimited Medications
 
 URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/medisafe-offline-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/medisafe-offline-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/medisafe-offline-alternative/
 
+#### English: Medisafe Alternative: Offline Pill Reminder with Unlimited Medications
+
 A pill reminder should not limit how many medicines you can add or show drug names on a locked screen. DoseDock lets you add unlimited prescriptions and supplements, counts down stock as you log doses and warns before you run out.
 
-- Account: DoseDock has no sign-up or login. (Check in other apps: Does the app require an email or social login before you can start?)
-- Where records live: Stored only on your device; DoseDock does not send them to SANDA servers. (Check in other apps: Are records synced to a company cloud by default? Can you export and delete them?)
-- Number of medications: Unlimited prescriptions, vitamins and as-needed medicines. (Check in other apps: Is the free plan limited to a few medications?)
-- Lock-screen privacy: Discreet reminders that hide medication names are on by default. (Check in other apps: Do notifications show the drug name to anyone who sees your phone?)
-- Ads and health data: Medication names, doses and logs are never sent to ad or analytics SDKs. Ads, if enabled, are non-personalized and only on the settings screen. (Check in other apps: Is medication data used for marketing or shared with partners?)
-- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Check in other apps: Which features need a monthly or yearly subscription, and what does the free tier include?)
-- Availability: DoseDock is in pre-release and not yet in app stores. The free web tool on this site works today. (Check in other apps: Available now on iOS and Android.)
+- Account: DoseDock has no sign-up or login. (Does the app require an email or social login before you can start?)
+- Where records live: Stored only on your device; DoseDock does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Number of medications: Unlimited prescriptions, vitamins and as-needed medicines. (Is the free plan limited to a few medications?)
+- Lock-screen privacy: Discreet reminders that hide medication names are on by default. (Do notifications show the drug name to anyone who sees your phone?)
+- Ads and health data: Medication names, doses and logs are never sent to ad or analytics SDKs. Ads, if enabled, are non-personalized and only on the settings screen. (Is medication data used for marketing or shared with partners?)
+- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Which features need a monthly or yearly subscription, and what does the free tier include?)
+- Availability: DoseDock is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Refill tracking that does the maths**
+Each logged dose subtracts from stock, undo restores it, and a warning card appears when the days left drop below your threshold. The free refill calculator here shows the same run-out maths.
+
+**Reports for your doctor without a cloud account**
+7- and 30-day adherence summaries export as CSV or printable text, so you choose exactly who receives them.
 
 Q: Is there a pill reminder with no medication limit and no subscription?
 A: DoseDock is designed that way: unlimited medications, no account, and an optional one-time purchase to remove ads. It is in pre-release.
@@ -690,18 +1158,71 @@ A: DoseDock is designed that way: unlimited medications, no account, and an opti
 Q: Does DoseDock replace medical advice?
 A: No. It is a dose-logging aid. Follow your doctor's and pharmacist's instructions. Medisafe is a trademark of its owner; SANDA is not affiliated.
 
+#### Korean: 메디세이프(Medisafe) 대안 — 약 개수 제한 없는 오프라인 복약 알림
+
+복약 알림 앱이 약 개수를 제한하거나 잠금화면에 약 이름을 드러내면 곤란하죠. DoseDock은 처방약·영양제를 개수 제한 없이 등록하고, 복용을 기록하면 재고를 줄여 떨어지기 전에 알려 줘요.
+
+- 계정: 회원가입·로그인 없이 바로 써요. (시작하기 전에 이메일·소셜 로그인을 요구하나요?)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 등록 가능한 약 개수: 처방약·비타민·필요 시 복용약을 개수 제한 없이 등록해요. (무료로는 몇 개까지만 등록할 수 있나요?)
+- 잠금화면 프라이버시: 약 이름을 숨긴 알림이 기본으로 켜져 있어요. (알림에 약 이름이 그대로 보이나요?)
+- 광고와 건강 정보: 약 이름·용량·복용 기록은 광고·분석 SDK로 보내지 않아요. 광고는 비개인화 광고로 설정 화면에만 표시돼요. (복약 정보가 마케팅이나 제휴사 공유에 쓰이나요?)
+- 가격 구조: 핵심 기능은 무료이고, 스토어 버전에서는 한 번 구매로 광고를 없앨 수 있어요. 구독이 없어요. (어떤 기능이 월·연 구독이 필요하고, 무료로 쓸 수 있는 범위는 어디까지인가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**계산까지 해 주는 리필 관리**
+복용을 기록하면 재고가 줄고, 되돌리면 복원되며, 남은 일수가 기준보다 적어지면 경고 카드가 떠요. 이 사이트의 리필 계산기로 같은 계산을 해 볼 수 있어요.
+
+**클라우드 계정 없이 의사에게 보여 줄 리포트**
+7일·30일 복용 순응도 요약을 CSV나 인쇄용 텍스트로 내보내, 누구에게 줄지 직접 정해요.
+
+Q: 약 개수 제한과 구독이 없는 복약 알림 앱이 있나요?
+A: DoseDock이 그렇게 설계됐어요. 약 개수 제한과 계정이 없고, 광고 제거는 선택형 1회 구매예요. 현재 출시 준비 중이에요.
+
+Q: DoseDock이 의학적 조언을 대신하나요?
+A: 아니요. 복용 기록 보조 도구예요. 의사·약사의 안내를 따르세요. Medisafe는 해당 소유자의 상표이며 SANDA와 관련이 없어요.
+
+#### Japanese: Medisafeの代替 — 薬の数に制限のないオフライン服薬リマインダー
+
+服薬リマインダーが薬の数を制限したり、ロック画面に薬名を表示したりするのは困ります。DoseDockは処方薬・サプリを無制限に登録でき、服用を記録すると在庫が減り、なくなる前に知らせます。
+
+- アカウント: DoseDockは登録・ログイン不要です。 (使い始める前にメールやSNSログインが必要ですか？)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 登録できる薬の数: 処方薬・ビタミン・頓服薬を無制限に登録できます。 (無料プランでは数個までしか登録できませんか？)
+- ロック画面のプライバシー: 薬名を隠した通知が標準でオンです。 (通知に薬名がそのまま表示されますか？)
+- 広告と健康情報: 薬名・用量・服用記録は広告や分析SDKに送信しません。広告は非パーソナライズで設定画面のみに表示されます。 (服薬データがマーケティングや提携先との共有に使われますか？)
+- 料金体系: 主要機能は無料。ストア版では1回の購入で広告を削除できます。サブスクなし。 (どの機能に月額・年額のサブスクが必要で、無料版でどこまで使えますか？)
+- 提供状況: DoseDockはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**計算までしてくれる補充管理**
+服用を記録すると在庫が減り、取り消すと戻り、残り日数が基準を下回ると警告カードが表示されます。このサイトの補充日計算機で同じ計算を試せます。
+
+**クラウドなしで医師に見せるレポート**
+7日・30日の服薬順守率のまとめをCSVや印刷用テキストで書き出し、誰に渡すかを自分で決められます。
+
+Q: 薬の数の制限もサブスクもない服薬アプリはありますか？
+A: DoseDockはそのように設計されています。登録数無制限、アカウント不要、広告削除は任意の1回購入です。現在リリース準備中です。
+
+Q: DoseDockは医学的助言の代わりになりますか？
+A: いいえ。服用記録の補助ツールです。医師・薬剤師の指示に従ってください。Medisafeは各所有者の商標で、SANDAとは無関係です。
+
 ### GuitarTuna Alternative: Offline Tuner with Every Tuning Unlocked + Metronome
 
 URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/guitartuna-offline-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/guitartuna-offline-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/guitartuna-offline-alternative/
 
+#### English: GuitarTuna Alternative: Offline Tuner with Every Tuning Unlocked + Metronome
+
 TuneBeat combines a chromatic tuner, instrument presets, reference tones and a metronome with tap tempo and a setlist. Alternate tunings such as Drop D, DADGAD and Open G are not locked behind a subscription.
 
-- Account: TuneBeat has no sign-up or login. (Check in other apps: Does the app require an email or social login before you can start?)
-- Tunings: Guitar standard, Drop D, DADGAD, half-step down, Open G/D, Drop C, 7-string, bass, ukulele, violin and chromatic, all included. (Check in other apps: Which tunings or instruments need a paid plan?)
-- A4 calibration: Adjustable from 415 to 466 Hz. (Check in other apps: Can you set 442 Hz or baroque pitch?)
-- Microphone not available: Reference tones and the metronome work without microphone permission. (Check in other apps: Does the app stop working if you deny the microphone?)
-- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Check in other apps: Which features need a monthly or yearly subscription, and what does the free tier include?)
-- Availability: TuneBeat is in pre-release and not yet in app stores. The free web tool on this site works today. (Check in other apps: Available now on iOS and Android.)
+- Account: TuneBeat has no sign-up or login. (Does the app require an email or social login before you can start?)
+- Tunings: Guitar standard, Drop D, DADGAD, half-step down, Open G/D, Drop C, 7-string, bass, ukulele, violin and chromatic, all included. (Which tunings or instruments need a paid plan?)
+- A4 calibration: Adjustable from 415 to 466 Hz. (Can you set 442 Hz or baroque pitch?)
+- Microphone not available: Reference tones and the metronome work without microphone permission. (Does the app stop working if you deny the microphone?)
+- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Which features need a monthly or yearly subscription, and what does the free tier include?)
+- Availability: TuneBeat is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Tuning by ear in the browser**
+The free tool on this site plays each string's exact pitch with WebAudio and includes a tap-tempo metronome. It is a quick way to tune when you do not have an app installed.
 
 Q: Is there a free guitar tuner with all tunings unlocked?
 A: TuneBeat includes every preset without a subscription; an optional one-time purchase only removes ads. It is in pre-release.
@@ -709,18 +1230,63 @@ A: TuneBeat includes every preset without a subscription; an optional one-time p
 Q: Is TuneBeat affiliated with GuitarTuna?
 A: No. GuitarTuna is a trademark of its owner. SANDA is an independent developer.
 
+#### Korean: 기타투나(GuitarTuna) 대안 — 모든 튜닝을 여는 오프라인 튜너·메트로놈
+
+TuneBeat은 크로매틱 튜너, 악기 프리셋, 기준음, 탭 템포 메트로놈과 세트리스트를 한 앱에 담았어요. Drop D, DADGAD, Open G 같은 변칙 튜닝을 구독으로 잠그지 않아요.
+
+- 계정: 회원가입·로그인 없이 바로 써요. (시작하기 전에 이메일·소셜 로그인을 요구하나요?)
+- 튜닝 프리셋: 기타 표준, Drop D, DADGAD, 반음 다운, Open G/D, Drop C, 7현, 베이스, 우쿨렐레, 바이올린, 크로매틱 모두 포함이에요. (어떤 튜닝·악기가 유료인가요?)
+- A4 보정: 415~466Hz로 조정할 수 있어요. (442Hz나 바로크 피치로 바꿀 수 있나요?)
+- 마이크를 쓸 수 없을 때: 마이크 권한 없이도 기준음과 메트로놈이 동작해요. (마이크를 거부하면 앱을 쓸 수 없나요?)
+- 가격 구조: 핵심 기능은 무료이고, 스토어 버전에서는 한 번 구매로 광고를 없앨 수 있어요. 구독이 없어요. (어떤 기능이 월·연 구독이 필요하고, 무료로 쓸 수 있는 범위는 어디까지인가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**브라우저에서 귀로 튜닝하기**
+이 사이트의 무료 도구는 WebAudio로 각 현의 정확한 음을 들려주고 탭 템포 메트로놈도 있어요. 앱이 없을 때 빠르게 튜닝할 수 있어요.
+
+Q: 모든 튜닝이 열려 있는 무료 기타 튜너가 있나요?
+A: TuneBeat은 구독 없이 모든 프리셋을 제공하고, 선택형 1회 구매는 광고만 없애요. 현재 출시 준비 중이에요.
+
+Q: TuneBeat은 GuitarTuna와 관련이 있나요?
+A: 아니요. GuitarTuna는 해당 소유자의 상표이며 SANDA는 독립 개발사예요.
+
+#### Japanese: GuitarTunaの代替 — 全チューニング開放のオフラインチューナー＋メトロノーム
+
+TuneBeatはクロマチックチューナー、楽器プリセット、基準音、タップテンポ付きメトロノームとセットリストを1つにまとめました。Drop D、DADGAD、Open Gなどの変則チューニングをサブスクでロックしません。
+
+- アカウント: TuneBeatは登録・ログイン不要です。 (使い始める前にメールやSNSログインが必要ですか？)
+- チューニング: ギター標準、Drop D、DADGAD、半音下げ、Open G/D、Drop C、7弦、ベース、ウクレレ、バイオリン、クロマチックをすべて搭載。 (どのチューニングや楽器が有料ですか？)
+- A4較正: 415〜466Hzで調整できます。 (442Hzやバロックピッチに設定できますか？)
+- マイクが使えないとき: マイク権限がなくても基準音とメトロノームが動作します。 (マイクを拒否すると使えなくなりますか？)
+- 料金体系: 主要機能は無料。ストア版では1回の購入で広告を削除できます。サブスクなし。 (どの機能に月額・年額のサブスクが必要で、無料版でどこまで使えますか？)
+- 提供状況: TuneBeatはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**ブラウザで耳を使ってチューニング**
+このサイトの無料ツールはWebAudioで各弦の正確な音を鳴らし、タップテンポ付きメトロノームもあります。アプリがないときに手早くチューニングできます。
+
+Q: 全チューニングが使える無料ギターチューナーはありますか？
+A: TuneBeatはサブスクなしで全プリセットを提供し、任意の1回購入は広告を消すだけです。現在リリース準備中です。
+
+Q: TuneBeatはGuitarTunaと関係がありますか？
+A: いいえ。GuitarTunaは各所有者の商標であり、SANDAは独立した開発者です。
+
 ### Private Flo Alternative: Offline Period Tracker with No Account
 
 URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/flo-privacy-offline-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/flo-privacy-offline-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/flo-privacy-offline-alternative/
 
+#### English: Private Flo Alternative: Offline Period Tracker with No Account
+
 Cycle data is among the most sensitive information on a phone. Rosemoon stores periods, symptoms and temperature only on the device, has no account, and can be locked with a PIN or biometrics.
 
-- Account: Rosemoon has no sign-up or login. (Check in other apps: Does the app require an email or social login before you can start?)
-- Where records live: Stored only on your device; Rosemoon does not send them to SANDA servers. (Check in other apps: Are records synced to a company cloud by default? Can you export and delete them?)
-- App lock: Optional PIN or biometric lock checked every time the app opens. (Check in other apps: Can you lock the app separately from the phone?)
-- Ads and health data: Health data and notes are never used for ad targeting; ads are non-personalized and never on logging, calendar, lock or backup screens. (Check in other apps: Does the privacy policy allow sharing health data with advertising or analytics partners?)
-- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Check in other apps: Which features need a monthly or yearly subscription, and what does the free tier include?)
-- Availability: Rosemoon is in pre-release and not yet in app stores. The free web tool on this site works today. (Check in other apps: Available now on iOS and Android.)
+- Account: Rosemoon has no sign-up or login. (Does the app require an email or social login before you can start?)
+- Where records live: Stored only on your device; Rosemoon does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- App lock: Optional PIN or biometric lock checked every time the app opens. (Can you lock the app separately from the phone?)
+- Ads and health data: Health data and notes are never used for ad targeting; ads are non-personalized and never on logging, calendar, lock or backup screens. (Does the privacy policy allow sharing health data with advertising or analytics partners?)
+- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Which features need a monthly or yearly subscription, and what does the free tier include?)
+- Availability: Rosemoon is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Predictions are estimates**
+Rosemoon and the calculator on this site estimate dates from your own entries. They are not contraception and not a diagnosis; irregular cycles make estimates less reliable.
 
 Q: Which period tracker doesn't need an account?
 A: Rosemoon is designed with no account and on-device storage. It is in pre-release; the browser calculator here sends nothing anywhere.
@@ -728,18 +1294,63 @@ A: Rosemoon is designed with no account and on-device storage. It is in pre-rele
 Q: Is Rosemoon affiliated with Flo?
 A: No. Flo is a trademark of its owner. SANDA is an independent developer.
 
+#### Korean: 플로(Flo) 대안 — 계정 없는 오프라인 생리 주기 앱
+
+생리 주기 정보는 휴대폰 속 가장 민감한 정보 중 하나예요. 로즈문은 생리·증상·기초체온을 기기 안에만 저장하고, 계정이 없으며, PIN이나 생체 인증으로 잠글 수 있어요.
+
+- 계정: 회원가입·로그인 없이 바로 써요. (시작하기 전에 이메일·소셜 로그인을 요구하나요?)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 앱 잠금: PIN·생체 인증 잠금을 켜면 앱을 열 때마다 확인해요. (휴대폰과 별도로 앱을 잠글 수 있나요?)
+- 광고와 건강 정보: 건강 정보와 메모는 광고 타기팅에 쓰지 않아요. 광고는 비개인화이며 기록·달력·잠금·백업 화면에는 나오지 않아요. (개인정보 처리방침상 건강 정보를 광고·분석 업체와 공유할 수 있나요?)
+- 가격 구조: 핵심 기능은 무료이고, 스토어 버전에서는 한 번 구매로 광고를 없앨 수 있어요. 구독이 없어요. (어떤 기능이 월·연 구독이 필요하고, 무료로 쓸 수 있는 범위는 어디까지인가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**예측은 참고값이에요**
+로즈문과 이 사이트의 계산기는 입력한 기록으로 날짜를 추정해요. 피임이나 진단 수단이 아니며, 주기가 불규칙하면 정확도가 떨어져요.
+
+Q: 계정이 필요 없는 생리 주기 앱은?
+A: 로즈문은 계정 없이 기기 안에 저장하도록 설계됐어요. 출시 준비 중이며, 이 사이트의 브라우저 계산기는 아무것도 전송하지 않아요.
+
+Q: 로즈문은 Flo와 관련이 있나요?
+A: 아니요. Flo는 해당 소유자의 상표이며 SANDA는 독립 개발사예요.
+
+#### Japanese: Floの代替 — アカウント不要のオフライン生理管理アプリ
+
+生理周期の情報はスマホの中でも特に機微な情報です。Rosemoonは生理・症状・基礎体温を端末内にのみ保存し、アカウントがなく、PINや生体認証でロックできます。
+
+- アカウント: Rosemoonは登録・ログイン不要です。 (使い始める前にメールやSNSログインが必要ですか？)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- アプリロック: PIN・生体認証ロックをオンにすると、起動のたびに確認します。 (スマホとは別にアプリをロックできますか？)
+- 広告と健康情報: 健康情報とメモを広告ターゲティングに使いません。広告は非パーソナライズで、記録・カレンダー・ロック・バックアップ画面には表示しません。 (プライバシーポリシーで健康情報を広告・分析企業と共有できますか？)
+- 料金体系: 主要機能は無料。ストア版では1回の購入で広告を削除できます。サブスクなし。 (どの機能に月額・年額のサブスクが必要で、無料版でどこまで使えますか？)
+- 提供状況: Rosemoonはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**予測は参考値です**
+Rosemoonとこのサイトの計算機は入力した記録から日付を推定します。避妊や診断の手段ではなく、周期が不規則だと精度が下がります。
+
+Q: アカウント不要の生理管理アプリは？
+A: Rosemoonはアカウント不要・端末内保存の設計です。リリース準備中で、このサイトのブラウザ計算機は何も送信しません。
+
+Q: RosemoonはFloと関係がありますか？
+A: いいえ。Floは各所有者の商標であり、SANDAは独立した開発者です。
+
 ### Calm Alternative for Sleep Sounds & Alarm: Offline, No Subscription
 
 URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/calm-offline-sleep-alarm-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/calm-offline-sleep-alarm-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/calm-offline-sleep-alarm-alternative/
 
+#### English: Calm Alternative for Sleep Sounds & Alarm: Offline, No Subscription
+
 Somnilo focuses on two things: mixing sleep sounds that are synthesized on the phone, and a wake-up alarm registered with the operating system so it rings even if playback has stopped.
 
-- Account: Somnilo has no sign-up or login. (Check in other apps: Does the app require an email or social login before you can start?)
-- Sounds: Synthesized on the device, so they play offline with no downloads. (Check in other apps: Do sounds need streaming or a download, and are most behind a paywall?)
-- Alarm: Registered separately with the OS; alarms that fail to schedule are never shown as scheduled. (Check in other apps: Does the alarm depend on the app staying open?)
-- Ads: Only on the sound list and settings screens, never during playback or on alarm screens. (Check in other apps: Can ads or upsells interrupt you at bedtime?)
-- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Check in other apps: Which features need a monthly or yearly subscription, and what does the free tier include?)
-- Availability: Somnilo is in pre-release and not yet in app stores. The free web tool on this site works today. (Check in other apps: Available now on iOS and Android.)
+- Account: Somnilo has no sign-up or login. (Does the app require an email or social login before you can start?)
+- Sounds: Synthesized on the device, so they play offline with no downloads. (Do sounds need streaming or a download, and are most behind a paywall?)
+- Alarm: Registered separately with the OS; alarms that fail to schedule are never shown as scheduled. (Does the alarm depend on the app staying open?)
+- Ads: Only on the sound list and settings screens, never during playback or on alarm screens. (Can ads or upsells interrupt you at bedtime?)
+- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Which features need a monthly or yearly subscription, and what does the free tier include?)
+- Availability: Somnilo is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**What Somnilo is not**
+Somnilo does not measure or score your sleep and is not a medical device. If you want to plan bedtimes around 90-minute cycles, use the free sleep cycle calculator on this site.
 
 Q: Is there a sleep sound app that works offline without a subscription?
 A: Somnilo synthesizes sounds on the device and has no subscription; an optional one-time purchase removes ads. It is in pre-release.
@@ -747,18 +1358,63 @@ A: Somnilo synthesizes sounds on the device and has no subscription; an optional
 Q: Is Somnilo affiliated with Calm?
 A: No. Calm is a trademark of its owner. SANDA is an independent developer.
 
+#### Korean: 캄(Calm) 대안 — 구독 없는 오프라인 수면 사운드·알람
+
+Somnilo는 두 가지에 집중해요. 휴대폰에서 합성한 수면 사운드를 섞어 트는 것, 그리고 재생이 멈춰도 울리도록 운영체제에 등록하는 기상 알람이에요.
+
+- 계정: 회원가입·로그인 없이 바로 써요. (시작하기 전에 이메일·소셜 로그인을 요구하나요?)
+- 사운드: 기기에서 합성하므로 다운로드 없이 오프라인으로 재생돼요. (사운드가 스트리밍·다운로드가 필요하거나 대부분 유료인가요?)
+- 알람: 운영체제 알람으로 따로 등록하고, 예약에 실패한 알람은 ‘예약됨’으로 표시하지 않아요. (앱이 켜져 있어야 알람이 울리나요?)
+- 광고: 사운드 목록과 설정 화면에만 표시하고, 재생 중·알람 화면에는 표시하지 않아요. (잠들기 전에 광고나 결제 유도가 끼어드나요?)
+- 가격 구조: 핵심 기능은 무료이고, 스토어 버전에서는 한 번 구매로 광고를 없앨 수 있어요. 구독이 없어요. (어떤 기능이 월·연 구독이 필요하고, 무료로 쓸 수 있는 범위는 어디까지인가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**Somnilo가 하지 않는 것**
+Somnilo는 수면을 측정하거나 점수를 매기지 않으며 의료기기가 아니에요. 90분 주기에 맞춰 취침 시각을 정하고 싶다면 이 사이트의 무료 수면 사이클 계산기를 쓰세요.
+
+Q: 구독 없이 오프라인으로 쓰는 수면 사운드 앱이 있나요?
+A: Somnilo는 기기에서 소리를 합성하고 구독이 없어요. 선택형 1회 구매로 광고를 없앨 수 있어요. 현재 출시 준비 중이에요.
+
+Q: Somnilo는 Calm과 관련이 있나요?
+A: 아니요. Calm은 해당 소유자의 상표이며 SANDA는 독립 개발사예요.
+
+#### Japanese: Calmの代替 — サブスク不要のオフライン睡眠サウンド・アラーム
+
+Somniloは2つに集中しています。スマホで合成した睡眠サウンドのミックス再生と、再生が止まっても鳴るようOSに登録する起床アラームです。
+
+- アカウント: Somniloは登録・ログイン不要です。 (使い始める前にメールやSNSログインが必要ですか？)
+- サウンド: 端末で合成するため、ダウンロードなしでオフライン再生できます。 (サウンドはストリーミングやダウンロードが必要ですか？多くが有料ですか？)
+- アラーム: OSのアラームとして別に登録し、予約に失敗したアラームは「予約済み」と表示しません。 (アプリを開いたままでないとアラームが鳴りませんか？)
+- 広告: サウンド一覧と設定画面のみ。再生中やアラーム画面には表示しません。 (就寝前に広告や課金案内が割り込みますか？)
+- 料金体系: 主要機能は無料。ストア版では1回の購入で広告を削除できます。サブスクなし。 (どの機能に月額・年額のサブスクが必要で、無料版でどこまで使えますか？)
+- 提供状況: Somniloはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**Somniloがしないこと**
+Somniloは睡眠を測定・採点せず、医療機器ではありません。90分周期で就寝時刻を決めたいなら、このサイトの無料睡眠サイクル計算機を使ってください。
+
+Q: サブスクなしでオフラインで使える睡眠サウンドアプリは？
+A: Somniloは端末で音を合成し、サブスクはありません。任意の1回購入で広告を消せます。現在リリース準備中です。
+
+Q: SomniloはCalmと関係がありますか？
+A: いいえ。Calmは各所有者の商標であり、SANDAは独立した開発者です。
+
 ### Offline Korean Bible & Devotional Journal App (Korean Revised Version)
 
 URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/offline-korean-bible-journal/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/offline-korean-bible-journal/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/offline-korean-bible-journal/
 
+#### English: Offline Korean Bible & Devotional Journal App (Korean Revised Version)
+
 Malsseum Yeobaek bundles the Korean Revised Version (1961, Korean Bible Society) so Scripture opens without a connection, and keeps journal entries, prayers and answers in an encrypted SQLite database on the phone.
 
-- Account: Malsseum Yeobaek has no sign-up or login. (Check in other apps: Does the app require an email or social login before you can start?)
-- Bible text: Korean Revised Version, bundled for offline reading and used unaltered with attribution. (Check in other apps: Does reading require a connection or streaming?)
-- Journal security: Encrypted database (SQLCipher) with the key in the device's secure storage; optional biometric lock; password-encrypted backups. (Check in other apps: Are prayers and notes stored in plain text or on a server?)
-- Ads: Non-personalized, only in the guide area of the Today screen, at most twice a day; never while reading or writing. (Check in other apps: Do ads appear while you read or pray?)
-- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Check in other apps: Which features need a monthly or yearly subscription, and what does the free tier include?)
-- Availability: Malsseum Yeobaek is in pre-release and not yet in app stores. (Check in other apps: Available now on iOS and Android.)
+- Account: Malsseum Yeobaek has no sign-up or login. (Does the app require an email or social login before you can start?)
+- Bible text: Korean Revised Version, bundled for offline reading and used unaltered with attribution. (Does reading require a connection or streaming?)
+- Journal security: Encrypted database (SQLCipher) with the key in the device's secure storage; optional biometric lock; password-encrypted backups. (Are prayers and notes stored in plain text or on a server?)
+- Ads: Non-personalized, only in the guide area of the Today screen, at most twice a day; never while reading or writing. (Do ads appear while you read or pray?)
+- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Which features need a monthly or yearly subscription, and what does the free tier include?)
+- Availability: Malsseum Yeobaek is in pre-release and not yet in app stores. (Is it available for your device and region?)
+
+**Who it is for**
+Korean-speaking Christians, including those abroad, who want a quiet daily devotional routine without social features, accounts or a cloud copy of their prayers.
 
 Q: Which Bible translation does it use?
 A: The Korean Revised Version (성경전서 개역한글판), Korean Bible Society, 1961.
@@ -766,9 +1422,415 @@ A: The Korean Revised Version (성경전서 개역한글판), Korean Bible Socie
 Q: Can SANDA read my journal?
 A: No. There is no account or server for journal data. If you forget your backup password, SANDA cannot recover it.
 
+#### Korean: 오프라인 성경 묵상 일기 앱 — 개역한글 성경과 암호화된 기도 노트
+
+말씀여백은 개역한글판(1961, 대한성서공회) 본문을 앱에 담아 인터넷 없이 성경을 열고, 묵상 일기·기도·응답 기록을 휴대폰 안 암호화된 SQLite 데이터베이스에 보관해요.
+
+- 계정: 회원가입·로그인 없이 바로 써요. (시작하기 전에 이메일·소셜 로그인을 요구하나요?)
+- 성경 본문: 개역한글판을 앱에 담아 오프라인으로 읽고, 출처를 밝혀 변경 없이 사용해요. (성경을 읽으려면 인터넷이 필요한가요?)
+- 일기 보안: 암호화된 데이터베이스(SQLCipher)에 저장하고 키는 기기 보안 저장소에 둬요. 생체 인증 잠금과 비밀번호 암호화 백업을 지원해요. (기도와 메모가 평문이나 서버에 저장되나요?)
+- 광고: 비개인화 광고를 ‘오늘’ 화면 하단 안내 영역에만 하루 최대 2회 요청하고, 읽기·쓰기 중에는 표시하지 않아요. (읽거나 기도하는 중에 광고가 나오나요?)
+- 가격 구조: 핵심 기능은 무료이고, 스토어 버전에서는 한 번 구매로 광고를 없앨 수 있어요. 구독이 없어요. (어떤 기능이 월·연 구독이 필요하고, 무료로 쓸 수 있는 범위는 어디까지인가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**이런 분께 맞아요**
+SNS 기능·계정·기도 내용의 클라우드 사본 없이 조용히 매일 묵상하고 싶은 한국어 사용 그리스도인(해외 거주자 포함)에게 맞아요.
+
+Q: 어떤 성경 번역본을 쓰나요?
+A: 성경전서 개역한글판(대한성서공회, 1961)이에요.
+
+Q: SANDA가 내 일기를 볼 수 있나요?
+A: 아니요. 일기를 위한 계정이나 서버가 없어요. 백업 비밀번호를 잊으면 SANDA도 복구할 수 없어요.
+
+#### Japanese: オフラインで読める韓国語聖書とディボーション日記アプリ
+
+Malsseum Yeobaekは開訳ハングル版(1961年、大韓聖書公会)を収録し、オフラインで聖書を開けます。日記・祈り・応答の記録はスマホ内の暗号化SQLiteデータベースに保存します。
+
+- アカウント: Malsseum Yeobaekは登録・ログイン不要です。 (使い始める前にメールやSNSログインが必要ですか？)
+- 聖書本文: 開訳ハングル版を収録し、オフラインで読めます。出典を明記し改変せずに使用しています。 (聖書を読むのにネット接続が必要ですか？)
+- 日記のセキュリティ: 暗号化データベース(SQLCipher)に保存し、鍵は端末の安全な領域に保管。生体認証ロックとパスワード暗号化バックアップに対応。 (祈りやメモは平文やサーバーに保存されますか？)
+- 広告: 非パーソナライズ広告を「今日」画面の案内エリアのみに1日最大2回。閲読・執筆中は表示しません。 (読書や祈りの最中に広告が出ますか？)
+- 料金体系: 主要機能は無料。ストア版では1回の購入で広告を削除できます。サブスクなし。 (どの機能に月額・年額のサブスクが必要で、無料版でどこまで使えますか？)
+- 提供状況: Malsseum Yeobaekはリリース準備中で、まだストアにありません。 (お使いの端末と地域で入手できますか？)
+
+**こんな方に**
+SNS機能やアカウント、祈りのクラウド保存なしに、静かに毎日のディボーションを続けたい韓国語話者のクリスチャン(海外在住者を含む)に向いています。
+
+Q: どの聖書翻訳を使っていますか？
+A: 開訳ハングル版(성경전서 개역한글판、大韓聖書公会、1961年)です。
+
+Q: SANDAは日記を読めますか？
+A: いいえ。日記用のアカウントやサーバーはありません。バックアップのパスワードを忘れるとSANDAも復元できません。
+
+### After Stocard, an offline barcode wallet alternative with PassDeck
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/stocard-offline-barcode-wallet-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/stocard-offline-barcode-wallet-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/stocard-offline-barcode-wallet-alternative/
+
+#### English: After Stocard, an offline barcode wallet alternative with PassDeck
+
+If you only need to show a loyalty card at checkout, start by checking whether the issuer uses a fixed barcode or a rotating code.
+
+- At the register: Store membership barcodes and QR cards offline and present them on an ad-free scan screen. (Can you open the right card in airplane mode without an ad covering the code?)
+- Account: PassDeck has no sign-up or login. (Does the app require an email or social login before you can start?)
+- Where records live: Stored only on your device; PassDeck does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Which features need a monthly or yearly subscription, and what does the free tier include?)
+- Availability: PassDeck is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Test one card before moving the rest**
+Keep the original card. Match the barcode type, digits and leading zeros, then test at a store. Before changing phones, check the encrypted backup and restore process.
+
+Q: Can I recreate a rotating code?
+A: A fixed SVG cannot refresh issuer tokens. Use the issuer’s app for changing codes. The generator does not import a Stocard archive.
+
+Q: Can I install PassDeck today?
+A: PassDeck is in pre-release and not yet in app stores. The free web tool on this site works today.
+
+#### Korean: Stocard 종료 후 오프라인 바코드 지갑 대안 PassDeck
+
+계산대에서 회원증만 보여주면 된다면 발급처의 코드가 고정인지 주기적으로 바뀌는지 먼저 확인하세요.
+
+- 계산대에서: 멤버십 바코드와 QR 카드를 기기에 보관하고 광고 없는 화면에서 보여줘요. (비행기 모드에서 광고에 가리지 않고 카드를 바로 열 수 있나요?)
+- 계정: 회원가입·로그인 없이 바로 써요. (시작하기 전에 이메일·소셜 로그인을 요구하나요?)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 가격 구조: 핵심 기능은 무료이고, 스토어 버전에서는 한 번 구매로 광고를 없앨 수 있어요. 구독이 없어요. (어떤 기능이 월·연 구독이 필요하고, 무료로 쓸 수 있는 범위는 어디까지인가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**카드 한 장부터 옮겨 보세요**
+원본을 보관하고 형식과 앞자리 0까지 대조한 뒤 매장에서 시험하세요. 휴대폰을 바꾸기 전에는 암호화 백업과 복원 절차를 확인하세요.
+
+Q: 바뀌는 코드도 복원되나요?
+A: 고정 SVG는 발급처 토큰을 갱신하지 못합니다. 변동 코드는 발급처 앱을 쓰세요. 생성기는 Stocard 자료를 가져오지 않아요.
+
+Q: PassDeck을 지금 설치할 수 있나요?
+A: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요.
+
+#### Japanese: Stocard終了後のオフライン会員証ウォレット候補 PassDeck
+
+レジで会員証を見せたいなら、発行元のコードが固定か定期的に変わるかをまず確認します。
+
+- レジで: 会員証のバーコードとQRを端末に保存し、広告のない画面で提示します。 (機内モードでも広告に隠れずカードを表示できますか？)
+- アカウント: PassDeckは登録・ログイン不要です。 (使い始める前にメールやSNSログインが必要ですか？)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 料金体系: 主要機能は無料。ストア版では1回の購入で広告を削除できます。サブスクなし。 (どの機能に月額・年額のサブスクが必要で、無料版でどこまで使えますか？)
+- 提供状況: PassDeckはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**まず1枚で確認**
+原本を残し、形式と先頭の0を含む番号を照合して店舗で試します。機種変更前に暗号化バックアップと復元手順を確認してください。
+
+Q: 更新されるコードも再現できますか？
+A: 固定SVGはトークンを更新できません。変動コードは発行元アプリを使います。生成ツールにStocardの一括取込機能はありません。
+
+Q: PassDeckは今インストールできますか？
+A: PassDeckはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。
+
+### MileVault as a subscription-free offline alternative to Fuelio and Drivvo
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/fuelio-drivvo-offline-car-log-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/fuelio-drivvo-offline-car-log-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/fuelio-drivvo-offline-car-log-alternative/
+
+#### English: MileVault as a subscription-free offline alternative to Fuelio and Drivvo
+
+A useful car log keeps litres and kilowatt-hours distinct. Compare energy cost per kilometre across vehicles, then review service costs separately.
+
+- Vehicle history: Keep fuel stops, EV charges and service intervals together on your device. (Can you distinguish partial fills, billed energy and service intervals on each vehicle?)
+- Account: MileVault has no sign-up or login. (Does the app require an email or social login before you can start?)
+- Where records live: Stored only on your device; MileVault does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Which features need a monthly or yearly subscription, and what does the free tier include?)
+- Availability: MileVault is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Reconcile one full tank**
+Keep your export before switching. Between two full tanks, divide distance by all litres added after the first fill, including the final fill. Check that partial fills are counted once.
+
+Q: Can I compare a petrol car with an EV?
+A: Yes. Use the same route and currency in the web calculator. Compare the energy bills separately from taxes and maintenance.
+
+Q: Can I install MileVault today?
+A: MileVault is in pre-release and not yet in app stores. The free web tool on this site works today.
+
+#### Korean: Fuelio·Drivvo 대안, 구독 없는 오프라인 차계부 MileVault
+
+차계부는 리터와 kWh를 구분해야 합니다. 차량별 km당 에너지 비용을 비교하고 정비비는 따로 보세요.
+
+- 차량 이력: 주유·전기차 충전 내역과 정비 주기를 기기에 기록해요. (차량별 부분 주유·청구 전력량·정비 주기를 구분할 수 있나요?)
+- 계정: 회원가입·로그인 없이 바로 써요. (시작하기 전에 이메일·소셜 로그인을 요구하나요?)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 가격 구조: 핵심 기능은 무료이고, 스토어 버전에서는 한 번 구매로 광고를 없앨 수 있어요. 구독이 없어요. (어떤 기능이 월·연 구독이 필요하고, 무료로 쓸 수 있는 범위는 어디까지인가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**가득 주유한 구간 대조하기**
+이전 전 내보낸 파일을 보관하세요. 두 번 가득 주유한 시점 사이의 주행 거리를 그동안 넣은 총 연료량으로 나눠요. 첫 주유량은 제외하고 마지막은 포함하세요. 중간 주유는 한 번씩만 셉니다.
+
+Q: 내연차와 전기차 비교가 되나요?
+A: 같은 거리와 통화로 웹 계산기를 써 보세요. 세금과 정비비는 에너지 비용과 분리해 보세요.
+
+Q: MileVault를 지금 설치할 수 있나요?
+A: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요.
+
+#### Japanese: Fuelio・Drivvoの代替候補、サブスク不要のオフライン車両記録 MileVault
+
+リットルとkWhを分けて記録し、車ごとの1km当たりの費用を比較してから整備費を別に確認します。
+
+- 車両履歴: 給油、EV充電、整備の間隔を端末にまとめて記録します。 (車ごとに継ぎ足し給油、請求電力量、整備間隔を区別できますか？)
+- アカウント: MileVaultは登録・ログイン不要です。 (使い始める前にメールやSNSログインが必要ですか？)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 料金体系: 主要機能は無料。ストア版では1回の購入で広告を削除できます。サブスクなし。 (どの機能に月額・年額のサブスクが必要で、無料版でどこまで使えますか？)
+- 提供状況: MileVaultはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**満タン区間を照合**
+移行前に出力ファイルを残します。満タン間の距離を、初回を除き最後を含めた総給油量で割ります。途中の給油は一度ずつ数えます。
+
+Q: ガソリン車とEVを比べられますか？
+A: Web計算機で同じ距離と通貨を使います。税金と整備費はエネルギー代と分けて比べます。
+
+Q: MileVaultは今インストールできますか？
+A: MileVaultはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。
+
+### StreakGrid as a private offline alternative to HabitKit and I Am Sober
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/habitkit-i-am-sober-offline-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/habitkit-i-am-sober-offline-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/habitkit-i-am-sober-offline-alternative/
+
+#### English: StreakGrid as a private offline alternative to HabitKit and I Am Sober
+
+A streak counts consecutive days. A yearly grid also shows scattered successes. Choose which view helps you return after a missed day.
+
+- Privacy and motivation: Track habits across a 52-week grid and count days and money saved privately. (Can you log privately, and would you miss a shared group?)
+- Account: StreakGrid has no sign-up or login. (Does the app require an email or social login before you can start?)
+- Where records live: Stored only on your device; StreakGrid does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Which features need a monthly or yearly subscription, and what does the free tier include?)
+- Availability: StreakGrid is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Define a single check-in**
+For coffee, mark a tile when you skip a planned purchase. If you still buy a cheaper drink, enter only the difference in the calculator.
+
+Q: Does StreakGrid offer a public recovery group?
+A: No. It is a personal log. If peer support is essential, keep that channel available separately.
+
+Q: Can I install StreakGrid today?
+A: StreakGrid is in pre-release and not yet in app stores. The free web tool on this site works today.
+
+#### Korean: HabitKit·I Am Sober 대안, 오프라인 습관 타일과 절약 기록 StreakGrid
+
+연속 일수는 이어온 기간을, 연간 타일은 띄엄띄엄 성공한 날도 보여 줍니다. 하루 빠진 뒤 돌아오기 쉬운 쪽을 고르세요.
+
+- 공개 범위와 동기: 52주 타일에 습관을 표시하고 중단한 기간과 절약액을 혼자 확인해요. (비공개 기록이 가능한가요? 함께하는 모임도 필요한가요?)
+- 계정: 회원가입·로그인 없이 바로 써요. (시작하기 전에 이메일·소셜 로그인을 요구하나요?)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 가격 구조: 핵심 기능은 무료이고, 스토어 버전에서는 한 번 구매로 광고를 없앨 수 있어요. 구독이 없어요. (어떤 기능이 월·연 구독이 필요하고, 무료로 쓸 수 있는 범위는 어디까지인가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**체크 기준 하나 정하기**
+커피를 사려다 건너뛴 날만 표시해 보세요. 더 싼 음료를 샀다면 계산기에는 가격 차이만 넣으세요.
+
+Q: 공개 커뮤니티도 있나요?
+A: 개인 기록용으로 공개 모임은 없어요. 동료 지원이 필요하면 기존 창구도 유지하세요.
+
+Q: StreakGrid를 지금 설치할 수 있나요?
+A: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요.
+
+#### Japanese: HabitKit・I Am Soberの代替候補、習慣と節約を記録するStreakGrid
+
+連続日数は継続期間を、年間のマスは飛び飛びの達成日も示します。休んだ翌日に戻りやすい表示を選びましょう。
+
+- 公開範囲と動機: 52週のマスで習慣を振り返り、やめてからの日数と節約額を手元で確認します。 (非公開で記録できますか。共有グループも必要ですか？)
+- アカウント: StreakGridは登録・ログイン不要です。 (使い始める前にメールやSNSログインが必要ですか？)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 料金体系: 主要機能は無料。ストア版では1回の購入で広告を削除できます。サブスクなし。 (どの機能に月額・年額のサブスクが必要で、無料版でどこまで使えますか？)
+- 提供状況: StreakGridはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**記録の条件を決める**
+買う予定だったコーヒーを見送った日に印を付けます。安い飲み物に替えたなら差額だけを入力します。
+
+Q: 公開の支援グループはありますか？
+A: 個人用の記録で公開グループはありません。仲間の支援が必要なら別の窓口も残してください。
+
+Q: StreakGridは今インストールできますか？
+A: StreakGridはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。
+
+### TempoHIIT as an offline, subscription-free alternative to Seconds and Intervals Pro
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/seconds-intervals-pro-offline-hiit-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/seconds-intervals-pro-offline-hiit-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/seconds-intervals-pro-offline-hiit-alternative/
+
+#### English: TempoHIIT as an offline, subscription-free alternative to Seconds and Intervals Pro
+
+Start with the same short routine in each timer. Listen for a clear change between effort and rest without looking at your phone.
+
+- Audio and rounds: Run Tabata, HIIT and boxing rounds offline with synthesized audio cues. (Do cues work with your headphones and screen settings? Can you save a routine without a subscription?)
+- Account: TempoHIIT has no sign-up or login. (Does the app require an email or social login before you can start?)
+- Where records live: Stored only on your device; TempoHIIT does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Which features need a monthly or yearly subscription, and what does the free tier include?)
+- Availability: TempoHIIT is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Check two rounds first**
+Use five seconds of work and four seconds of rest twice. Expect 18 seconds including the last rest. Pause in the second round and check that resume keeps your place.
+
+Q: Will the browser timer sound when locked?
+A: Playback may be suspended. Keep the browser visible and test sound before starting.
+
+Q: Can I install TempoHIIT today?
+A: TempoHIIT is in pre-release and not yet in app stores. The free web tool on this site works today.
+
+#### Korean: Seconds·Intervals Pro 대안, 구독 없는 오프라인 타바타 타이머 TempoHIIT
+
+각 타이머에 같은 짧은 루틴을 넣고 휴대폰을 보지 않아도 운동과 휴식 전환이 들리는지 확인하세요.
+
+- 소리와 라운드: 합성음으로 운동과 휴식을 구분하며 타바타·HIIT·복싱을 오프라인으로 진행해요. (이어폰과 화면 설정에 맞게 들리나요? 구독 없이 루틴을 저장할 수 있나요?)
+- 계정: 회원가입·로그인 없이 바로 써요. (시작하기 전에 이메일·소셜 로그인을 요구하나요?)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 가격 구조: 핵심 기능은 무료이고, 스토어 버전에서는 한 번 구매로 광고를 없앨 수 있어요. 구독이 없어요. (어떤 기능이 월·연 구독이 필요하고, 무료로 쓸 수 있는 범위는 어디까지인가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**두 라운드로 시험하기**
+운동 5초와 휴식 4초를 두 번 반복하면 마지막 휴식 포함 18초입니다. 두 번째 라운드에서 멈췄다 이어 보세요.
+
+Q: 화면을 잠가도 웹 타이머가 울리나요?
+A: 재생이 멈출 수 있어요. 브라우저를 화면에 띄우고 소리를 미리 확인하세요.
+
+Q: TempoHIIT를 지금 설치할 수 있나요?
+A: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요.
+
+#### Japanese: Seconds・Intervals Proの代替候補、サブスク不要のTempoHIIT
+
+同じ短いメニューで、画面を見なくても運動と休憩の切り替えが聞き取れるか試します。
+
+- 音とラウンド: 合成音を合図にタバタ、HIIT、ボクシングをオフラインで進めます。 (イヤホンや画面設定に合いますか。サブスクなしでメニューを保存できますか？)
+- アカウント: TempoHIITは登録・ログイン不要です。 (使い始める前にメールやSNSログインが必要ですか？)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 料金体系: 主要機能は無料。ストア版では1回の購入で広告を削除できます。サブスクなし。 (どの機能に月額・年額のサブスクが必要で、無料版でどこまで使えますか？)
+- 提供状況: TempoHIITはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**まず2回で確認**
+運動5秒と休憩4秒を2回なら最後の休憩込みで18秒です。2回目で一時停止し、同じ位置から再開できるか確認します。
+
+Q: 画面ロック中もWeb版は鳴りますか？
+A: 再生が中断する場合があります。ブラウザを表示して事前に音を確認します。
+
+Q: TempoHIITは今インストールできますか？
+A: TempoHIITはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。
+
+### SubRadar as an offline alternative to Bobby and Orbit without bank access
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/bobby-orbit-offline-subscription-tracker-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/bobby-orbit-offline-subscription-tracker-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/bobby-orbit-offline-subscription-tracker-alternative/
+
+#### English: SubRadar as an offline alternative to Bobby and Orbit without bank access
+
+Manual tracking works best when you can check each renewal against a receipt. Keep the billing date separate from any cancellation deadline.
+
+- Renewals: Track recurring costs and trial renewals on your device without linking a bank account. (Can you enter a trial deadline without granting bank access and test the reminder?)
+- Account: SubRadar has no sign-up or login. (Does the app require an email or social login before you can start?)
+- Where records live: Stored only on your device; SubRadar does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Which features need a monthly or yearly subscription, and what does the free tier include?)
+- Availability: SubRadar is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Compare cash flow with monthly cost**
+An annual charge of 120 averages 10 per month, but the full 120 falls due at renewal. Check both numbers before dropping a plan.
+
+Q: Does a reminder stop a charge?
+A: No. Cancel with the provider and retain its confirmation before removing your tracking entry.
+
+Q: Can I install SubRadar today?
+A: SubRadar is in pre-release and not yet in app stores. The free web tool on this site works today.
+
+#### Korean: Bobby·Orbit 대안, 은행 연결 없는 구독 갱신 관리 SubRadar
+
+수동 기록은 갱신 때마다 영수증과 대조할 수 있을 때 유용합니다. 청구일과 해지 마감일을 구분하세요.
+
+- 갱신 관리: 은행 연결 없이 구독 고정비와 무료 체험 갱신일을 기기에서 관리해요. (은행 연결 없이 체험 종료일을 넣고 알림을 시험할 수 있나요?)
+- 계정: 회원가입·로그인 없이 바로 써요. (시작하기 전에 이메일·소셜 로그인을 요구하나요?)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 가격 구조: 핵심 기능은 무료이고, 스토어 버전에서는 한 번 구매로 광고를 없앨 수 있어요. 구독이 없어요. (어떤 기능이 월·연 구독이 필요하고, 무료로 쓸 수 있는 범위는 어디까지인가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**청구액과 월평균 구분하기**
+연 120을 내면 월평균은 10이지만 갱신일에는 120 전액이 청구됩니다. 해지를 결정하기 전 둘 다 확인하세요.
+
+Q: 알림으로 청구가 멈추나요?
+A: 서비스에서 직접 해지하고 확인서를 보관한 뒤 기록을 지우세요.
+
+Q: SubRadar를 지금 설치할 수 있나요?
+A: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요.
+
+#### Japanese: Bobby・Orbitの代替候補、銀行連携不要のSubRadar
+
+手入力では更新ごとに領収書と照合すると便利です。請求日と解約期限を分けます。
+
+- 更新管理: 銀行と連携せず、固定費や無料体験の更新日を端末で管理します。 (銀行連携なしで体験期限を登録し通知を試せますか？)
+- アカウント: SubRadarは登録・ログイン不要です。 (使い始める前にメールやSNSログインが必要ですか？)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 料金体系: 主要機能は無料。ストア版では1回の購入で広告を削除できます。サブスクなし。 (どの機能に月額・年額のサブスクが必要で、無料版でどこまで使えますか？)
+- 提供状況: SubRadarはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**請求額と月平均の違い**
+年120なら月平均は10でも、更新日には120全額が請求されます。解約前に両方確認します。
+
+Q: 通知で請求は止まりますか？
+A: 提供元で解約し、確認書を残してから記録を削除してください。
+
+Q: SubRadarは今インストールできますか？
+A: SubRadarはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。
+
+### ShiftFlow as a subscription-free alternative to Supershift and MyShiftPlanner
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/supershift-myshiftplanner-offline-shift-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/supershift-myshiftplanner-offline-shift-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/supershift-myshiftplanner-offline-shift-alternative/
+
+#### English: ShiftFlow as a subscription-free alternative to Supershift and MyShiftPlanner
+
+Try a day, evening and night rotation that crosses a month boundary. Check which day owns the overnight shift before sharing a calendar.
+
+- Calendar portability: Plan rotating shifts, estimate night and weekly rest pay and export a calendar as ICS. (Does an exported overnight event retain both dates and the intended time zone?)
+- Account: ShiftFlow has no sign-up or login. (Does the app require an email or social login before you can start?)
+- Where records live: Stored only on your device; ShiftFlow does not send them to SANDA servers. (Are records synced to a company cloud by default? Can you export and delete them?)
+- Pricing model: Core features free; a single one-time purchase removes ads in store builds. No subscription. (Which features need a monthly or yearly subscription, and what does the free tier include?)
+- Availability: ShiftFlow is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Check a midnight break**
+For 22:00 to 06:00 with an unpaid break from 01:00 to 02:00, the estimator counts seven paid night hours. Compare with the roster before applying premiums.
+
+Q: Can I add weekly rest pay to every shift?
+A: No. The Korean estimator shows it separately for the week. Confirm eligibility and adjustments with payroll.
+
+Q: Can I install ShiftFlow today?
+A: ShiftFlow is in pre-release and not yet in app stores. The free web tool on this site works today.
+
+#### Korean: Supershift·MyShiftPlanner 대안, 구독 없는 3교대·수당 관리 ShiftFlow
+
+월말에 걸친 주간·오후·야간 근무를 넣고 야간 근무가 어느 날짜에 표시되는지 확인한 뒤 공유하세요.
+
+- 일정 이전: 교대 일정을 짜고 야간·주휴수당을 추산해요. 근무표는 ICS로 내보낼 수 있어요. (내보낸 야간 일정의 시작일·종료일과 시간대가 유지되나요?)
+- 계정: 회원가입·로그인 없이 바로 써요. (시작하기 전에 이메일·소셜 로그인을 요구하나요?)
+- 기록 저장 위치: 기기 안에만 저장하고 SANDA 서버로 보내지 않아요. (기록이 기본으로 회사 클라우드에 동기화되나요? 내보내기·삭제가 쉬운가요?)
+- 가격 구조: 핵심 기능은 무료이고, 스토어 버전에서는 한 번 구매로 광고를 없앨 수 있어요. 구독이 없어요. (어떤 기능이 월·연 구독이 필요하고, 무료로 쓸 수 있는 범위는 어디까지인가요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**자정 휴게 대조하기**
+22시부터 다음 날 6시까지 일하며 1~2시에 무급으로 쉬면 야간 유급 시간은 7시간입니다. 가산 전 근무표와 대조하세요.
+
+Q: 매 근무에 주휴수당을 더하나요?
+A: 아니요. 한국 기준 주휴수당은 주 단위로 따로 보여줘요. 지급 요건과 조정액은 급여 담당자에게 확인하세요.
+
+Q: ShiftFlow를 지금 설치할 수 있나요?
+A: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요.
+
+#### Japanese: Supershift・MyShiftPlannerの代替候補、3交替と手当のShiftFlow
+
+月末をまたぐ日勤・準夜勤・夜勤を入力し、夜勤がどの日に表示されるか確認してから共有します。
+
+- 予定の移行: 交替勤務を計画し、深夜・週休手当を試算。予定をICSで出力できます。 (出力した夜勤の開始日、終了日、タイムゾーンは保たれますか？)
+- アカウント: ShiftFlowは登録・ログイン不要です。 (使い始める前にメールやSNSログインが必要ですか？)
+- 記録の保存先: 端末内にのみ保存し、SANDAのサーバーには送信しません。 (記録は標準で企業のクラウドに同期されますか？エクスポートや削除は簡単ですか？)
+- 料金体系: 主要機能は無料。ストア版では1回の購入で広告を削除できます。サブスクなし。 (どの機能に月額・年額のサブスクが必要で、無料版でどこまで使えますか？)
+- 提供状況: ShiftFlowはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**深夜休憩を確認**
+22時から翌6時までで1〜2時が無給休憩なら深夜の実働は7時間です。割増前に勤務表と照合します。
+
+Q: 毎勤務に週休手当を足しますか？
+A: いいえ。韓国基準の週休手当は週単位で別に表示します。適用条件と調整額は給与担当者に確認してください。
+
+Q: ShiftFlowは今インストールできますか？
+A: ShiftFlowはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。
+
 Product names of other apps are trademarks of their respective owners; SANDA is not affiliated with them.
 
-## SANDA app directory
+## SANDA app directory (26)
 
 ### FastWell
 
@@ -885,3 +1947,88 @@ Product names of other apps are trademarks of their respective owners; SANDA is 
 - Summary: Pick a frame, shoot or import four photos and swap only the shots you want to retake.
 - Status: Pre-release · not yet in app stores
 - Official page: EN https://sanda-kr.github.io/homepage/en/apps/posecut/ · KO https://sanda-kr.github.io/homepage/apps/posecut/ · JA https://sanda-kr.github.io/homepage/ja/apps/posecut/
+
+### MileVault
+
+- Category: Vehicle log
+- Summary: Keep fuel stops, EV charges and service intervals together on your device.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/milevault/ · KO https://sanda-kr.github.io/homepage/apps/milevault/ · JA https://sanda-kr.github.io/homepage/ja/apps/milevault/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/fuel-ev-cost-calculator/
+
+### StreakGrid
+
+- Category: Habit tracker
+- Summary: Track habits across a 52-week grid and count days and money saved privately.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/streakgrid/ · KO https://sanda-kr.github.io/homepage/apps/streakgrid/ · JA https://sanda-kr.github.io/homepage/ja/apps/streakgrid/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/quit-habit-savings-calculator/
+
+### PassDeck
+
+- Category: Loyalty card wallet
+- Summary: Store membership barcodes and QR cards offline and present them on an ad-free scan screen.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/passdeck/ · KO https://sanda-kr.github.io/homepage/apps/passdeck/ · JA https://sanda-kr.github.io/homepage/ja/apps/passdeck/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/barcode-qr-generator/
+
+### TempoHIIT
+
+- Category: Interval workouts
+- Summary: Run Tabata, HIIT and boxing rounds offline with synthesized audio cues.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/tempohiit/ · KO https://sanda-kr.github.io/homepage/apps/tempohiit/ · JA https://sanda-kr.github.io/homepage/ja/apps/tempohiit/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/tabata-hiit-timer/
+
+### SubRadar
+
+- Category: Renewal reminders
+- Summary: Track recurring costs and trial renewals on your device without linking a bank account.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/subradar/ · KO https://sanda-kr.github.io/homepage/apps/subradar/ · JA https://sanda-kr.github.io/homepage/ja/apps/subradar/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/subscription-burn-calculator/
+
+### UnitCraft
+
+- Category: Travel conversions
+- Summary: Convert shoe and clothing sizes, currencies and units and calculate tips and tax offline.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/unitcraft/ · KO https://sanda-kr.github.io/homepage/apps/unitcraft/ · JA https://sanda-kr.github.io/homepage/ja/apps/unitcraft/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/shoe-clothing-size-converter/
+
+### LevelKit
+
+- Category: Measuring tools
+- Summary: Use a bubble level, protractor, compass and ruler with local sensor processing.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/levelkit/ · KO https://sanda-kr.github.io/homepage/apps/levelkit/ · JA https://sanda-kr.github.io/homepage/ja/apps/levelkit/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/slope-pitch-calculator/
+
+### ShiftFlow
+
+- Category: Shift calendar
+- Summary: Plan rotating shifts, estimate night and weekly rest pay and export a calendar as ICS.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/shiftflow/ · KO https://sanda-kr.github.io/homepage/apps/shiftflow/ · JA https://sanda-kr.github.io/homepage/ja/apps/shiftflow/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/shift-night-pay-calculator/
+
+### SocialLens
+
+- Category: Social follow insights
+- Summary: Compare follows on device using official social network exports without sharing passwords.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/sociallens/ · KO https://sanda-kr.github.io/homepage/apps/sociallens/ · JA https://sanda-kr.github.io/homepage/ja/apps/sociallens/
+
+### Rowdoro
+
+- Category: Database browser
+- Summary: Browse PostgreSQL, MariaDB and SQLite directly without a SANDA relay.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/rowdoro/ · KO https://sanda-kr.github.io/homepage/apps/rowdoro/ · JA https://sanda-kr.github.io/homepage/ja/apps/rowdoro/
+
+### Nuvipet
+
+- Category: Digital plant companion
+- Summary: Care for a sprout and record moods and notes offline without ads or purchases.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/nuvipet/ · KO https://sanda-kr.github.io/homepage/apps/nuvipet/ · JA https://sanda-kr.github.io/homepage/ja/apps/nuvipet/

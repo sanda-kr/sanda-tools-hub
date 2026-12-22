@@ -14,6 +14,7 @@ export type SandaApp = {
   tool?: string;
 };
 
+const t = (en: string, ko: string, ja: string): L => ({ en, ko, ja });
 const PRE: L = {
   en: "Pre-release · not yet in app stores",
   ko: "출시 준비 중 · 아직 앱스토어 미출시",
@@ -189,6 +190,83 @@ export const APPS: SandaApp[] = [
       ko: "프레임을 골라 네 컷을 찍거나 불러오고, 마음에 들지 않는 컷만 바꿔 한 장으로 남겨요.",
       ja: "フレームを選んで4枚を撮影または読み込み、撮り直したいカットだけ差し替えられます。",
     },
+    status: PRE,
+  },
+  {
+    slug: "milevault", tool: "fuel-ev-cost-calculator",
+    name: t("MileVault", "MileVault", "MileVault"),
+    category: t("Vehicle log", "차량 관리", "車両記録"),
+    summary: t("Keep fuel stops, EV charges and service intervals together on your device.", "주유·전기차 충전 내역과 정비 주기를 기기에 기록해요.", "給油、EV充電、整備の間隔を端末にまとめて記録します。"),
+    status: PRE,
+  },
+  {
+    slug: "streakgrid", tool: "quit-habit-savings-calculator",
+    name: t("StreakGrid", "StreakGrid", "StreakGrid"),
+    category: t("Habit tracker", "습관 기록", "習慣記録"),
+    summary: t("Track habits across a 52-week grid and count days and money saved privately.", "52주 타일에 습관을 표시하고 중단한 기간과 절약액을 혼자 확인해요.", "52週のマスで習慣を振り返り、やめてからの日数と節約額を手元で確認します。"),
+    status: PRE,
+  },
+  {
+    slug: "passdeck", tool: "barcode-qr-generator",
+    name: t("PassDeck", "PassDeck", "PassDeck"),
+    category: t("Loyalty card wallet", "멤버십 지갑", "会員証ウォレット"),
+    summary: t("Store membership barcodes and QR cards offline and present them on an ad-free scan screen.", "멤버십 바코드와 QR 카드를 기기에 보관하고 광고 없는 화면에서 보여줘요.", "会員証のバーコードとQRを端末に保存し、広告のない画面で提示します。"),
+    status: PRE,
+  },
+  {
+    slug: "tempohiit", tool: "tabata-hiit-timer",
+    name: t("TempoHIIT", "TempoHIIT", "TempoHIIT"),
+    category: t("Interval workouts", "인터벌 운동", "インターバル運動"),
+    summary: t("Run Tabata, HIIT and boxing rounds offline with synthesized audio cues.", "합성음으로 운동과 휴식을 구분하며 타바타·HIIT·복싱을 오프라인으로 진행해요.", "合成音を合図にタバタ、HIIT、ボクシングをオフラインで進めます。"),
+    status: PRE,
+  },
+  {
+    slug: "subradar", tool: "subscription-burn-calculator",
+    name: t("SubRadar", "SubRadar", "SubRadar"),
+    category: t("Renewal reminders", "구독 갱신 알림", "更新通知"),
+    summary: t("Track recurring costs and trial renewals on your device without linking a bank account.", "은행 연결 없이 구독 고정비와 무료 체험 갱신일을 기기에서 관리해요.", "銀行と連携せず、固定費や無料体験の更新日を端末で管理します。"),
+    status: PRE,
+  },
+  {
+    slug: "unitcraft", tool: "shoe-clothing-size-converter",
+    name: t("UnitCraft", "UnitCraft", "UnitCraft"),
+    category: t("Travel conversions", "여행 단위 변환", "旅行の換算"),
+    summary: t("Convert shoe and clothing sizes, currencies and units and calculate tips and tax offline.", "신발·의류 사이즈, 통화와 단위를 바꾸고 팁과 세금을 오프라인에서 계산해요.", "靴や服のサイズ、通貨、単位を換算し、チップと税をオフラインで計算します。"),
+    status: PRE,
+  },
+  {
+    slug: "levelkit", tool: "slope-pitch-calculator",
+    name: t("LevelKit", "LevelKit", "LevelKit"),
+    category: t("Measuring tools", "측정 도구", "計測ツール"),
+    summary: t("Use a bubble level, protractor, compass and ruler with local sensor processing.", "기기에서 센서 값을 처리하는 수평계·각도기·나침반·눈금자예요.", "端末でセンサー値を処理する水準器、分度器、コンパス、定規です。"),
+    status: PRE,
+  },
+  {
+    slug: "shiftflow", tool: "shift-night-pay-calculator",
+    name: t("ShiftFlow", "ShiftFlow", "ShiftFlow"),
+    category: t("Shift calendar", "교대 근무표", "シフト表"),
+    summary: t("Plan rotating shifts, estimate night and weekly rest pay and export a calendar as ICS.", "교대 일정을 짜고 야간·주휴수당을 추산해요. 근무표는 ICS로 내보낼 수 있어요.", "交替勤務を計画し、深夜・週休手当を試算。予定をICSで出力できます。"),
+    status: PRE,
+  },
+  {
+    slug: "sociallens",
+    name: t("SocialLens", "SocialLens", "SocialLens"),
+    category: t("Social follow insights", "SNS 팔로우 분석", "SNSフォロー分析"),
+    summary: t("Compare follows on device using official social network exports without sharing passwords.", "비밀번호를 입력하지 않고 SNS 공식 내보내기 파일로 팔로우 변화를 비교해요.", "パスワードを入力せず、公式のエクスポートからフォローの変化を端末で比較します。"),
+    status: PRE,
+  },
+  {
+    slug: "rowdoro",
+    name: t("Rowdoro", "Rowdoro", "Rowdoro"),
+    category: t("Database browser", "데이터베이스 탐색", "データベース閲覧"),
+    summary: t("Browse PostgreSQL, MariaDB and SQLite directly without a SANDA relay.", "중계 서버 없이 PostgreSQL·MariaDB·SQLite를 직접 살펴봐요.", "中継サーバーなしでPostgreSQL、MariaDB、SQLiteを閲覧します。"),
+    status: PRE,
+  },
+  {
+    slug: "nuvipet",
+    name: t("Nuvipet", "Nuvipet", "Nuvipet"),
+    category: t("Digital plant companion", "디지털 반려 식물", "デジタル植物"),
+    summary: t("Care for a sprout and record moods and notes offline without ads or purchases.", "광고와 결제 없이 새싹을 돌보고 기분과 메모를 오프라인으로 남겨요.", "広告や課金なしで芽を育て、気分とメモをオフラインで記録します。"),
     status: PRE,
   },
 ];
