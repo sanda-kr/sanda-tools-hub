@@ -1,4 +1,4 @@
-import { ArrowUpRight, Smartphone } from "lucide-react";
+import { ArrowUpRight, Monitor, Smartphone } from "lucide-react";
 import { appBySlug } from "@/lib/apps";
 import { appPageUrl, type Locale } from "@/lib/site";
 import { UI } from "@/lib/ui";
@@ -8,9 +8,10 @@ export function AppCta({ slugs, locale }: { slugs: string[]; locale: Locale }) {
     <>
       {slugs.map(slug => {
         const app = appBySlug(slug);
+        const Device = slug === "disksweep" ? Monitor : Smartphone;
         return (
           <aside className="cta" key={slug} aria-label={app.name[locale]}>
-            <span className="kicker"><Smartphone size={15} aria-hidden="true" />{UI.ctaKicker[locale]}</span>
+            <span className="kicker"><Device size={15} aria-hidden="true" />{slug === "disksweep" ? "macOS" : UI.ctaKicker[locale]}</span>
             <h2>{app.name[locale]} <span style={{ fontWeight: 500, color: "#aeb6ff" }}>· {app.category[locale]}</span></h2>
             <p>{app.summary[locale]}</p>
             <a className="btn" href={appPageUrl(locale, slug)}>

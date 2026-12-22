@@ -259,3 +259,10 @@ tbody th[scope="row"] { min-width: 92px; width: 20%; }
   .table-wrap th, .table-wrap td { padding: 10px 6px; font-size: 14px; }
   .table-wrap th:first-child { width: 24%; }
 }
+
+.entries { display: grid; gap: 16px; margin-top: 16px; }
+.entries fieldset { border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 14px; margin: 0; }
+.entries legend { font-weight: 700; padding: 0 4px; color: var(--indigo-strong); }
+.entries fieldset .btn, .breakdown .btn, .panel > svg { margin-top: 14px; }
+.panel textarea { resize: vertical; overflow-wrap: anywhere; }
+.panel .field, .answers, .answers div, .tool-aside, .page-head { min-width: 0; overflow-wrap: anywhere; }

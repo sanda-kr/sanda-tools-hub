@@ -6,6 +6,14 @@ type W = ComponentType<{ locale: Locale }>;
 
 /** Each widget is its own chunk, so a tool page only ships the JavaScript it uses. Still server-rendered. */
 const WIDGETS: Record<string, W> = {
+  "caffeine-halflife-hydration-calculator": dynamic(() => import("./Caffeine")),
+  "coffee-brew-ratio-calculator": dynamic(() => import("./Brew")),
+  "ultralight-pack-weight-calculator": dynamic(() => import("./Pack")),
+  "debt-snowball-avalanche-calculator": dynamic(() => import("./Debt")),
+  "billable-hours-rounding-calculator": dynamic(() => import("./Billing")),
+  "bakers-percentage-recipe-scaler": dynamic(() => import("./Baking")),
+  "url-phishing-tracker-cleaner": dynamic(() => import("./Links")),
+  "game-edpi-cm360-converter": dynamic(() => import("./Sensitivity")),
   "baby-wake-window-calculator": dynamic(() => import("./Wake")),
   "pet-food-rer-calculator": dynamic(() => import("./Pet")),
   "box-breathing-pacer": dynamic(() => import("./Breath")),
