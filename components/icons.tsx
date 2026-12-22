@@ -1,6 +1,14 @@
-import { Baby, PawPrint, Wind, Utensils, Dumbbell, Brain, Receipt, HeartPulse, Sprout, BookOpen, Fuel, Grid3X3, ScanBarcode, TimerReset, Radar, Shirt, TriangleRight, CalendarClock, AudioLines, CalendarHeart, Luggage, Medal, Moon, PiggyBank, Pill, Timer, Users, Volume2, type LucideIcon } from "lucide-react";
+import { GlassWater, Coffee, Backpack, Coins, Clock, Wheat, Link2, Crosshair, Baby, PawPrint, Wind, Utensils, Dumbbell, Brain, Receipt, HeartPulse, Sprout, BookOpen, Fuel, Grid3X3, ScanBarcode, TimerReset, Radar, Shirt, TriangleRight, CalendarClock, AudioLines, CalendarHeart, Luggage, Medal, Moon, PiggyBank, Pill, Timer, Users, Volume2, type LucideIcon } from "lucide-react";
 
 export const TOOL_ICONS: Record<string, LucideIcon> = {
+  "caffeine-halflife-hydration-calculator": GlassWater,
+  "coffee-brew-ratio-calculator": Coffee,
+  "ultralight-pack-weight-calculator": Backpack,
+  "debt-snowball-avalanche-calculator": Coins,
+  "billable-hours-rounding-calculator": Clock,
+  "bakers-percentage-recipe-scaler": Wheat,
+  "url-phishing-tracker-cleaner": Link2,
+  "game-edpi-cm360-converter": Crosshair,
   "baby-wake-window-calculator": Baby,
   "pet-food-rer-calculator": PawPrint,
   "box-breathing-pacer": Wind,

@@ -24,9 +24,9 @@ export async function guideMetadata(locale: Locale, { params }: SlugProps) {
 export async function GuidePage({ locale, params }: SlugProps & { locale: Locale }) {
   const guide = guideBySlug((await params).slug);
   if (!guide) notFound();
-  const apps = [appBySlug(guide.app), ...(guide.companion ? [appBySlug(guide.companion.app)] : [])];
+  const apps = [guide, ...(guide.companions ?? [])].map(g => appBySlug(g.app));
   const appNames = apps.map(a=>a.name[locale]).join(" & ");
-  const tools = [guide.tool, guide.companion?.tool].flatMap(slug=>slug ? toolBySlug(slug) ?? [] : []);
+  const tools = [guide.tool, ...(guide.companions ?? []).map(g => g.tool)].flatMap(slug=>slug ? toolBySlug(slug) ?? [] : []);
   const path = `/alternatives/${guide.slug}/`;
   const url = absoluteUrl(localePath(locale, path));
   const faq = guide.faq.map(f => ({ q: f.q[locale], a: f.a[locale] }));
@@ -54,7 +54,7 @@ export async function GuidePage({ locale, params }: SlugProps & { locale: Locale
         name: app.name[locale],
         url: appPageUrl(locale, app.slug),
         description: app.summary[locale],
-        operatingSystem: "Android, iOS",
+        operatingSystem: app.slug === "disksweep" ? "macOS" : "Android, iOS",
         publisher: ORG,
       })),
       ...tools.map(tool=>({

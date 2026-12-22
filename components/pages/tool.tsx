@@ -34,7 +34,7 @@ export async function ToolPage({ locale, params }: SlugProps & { locale: Locale 
   const path = `/tools/${tool.slug}/`;
   const url = absoluteUrl(localePath(locale, path));
   const faq = tool.faq.map(f => ({ q: f.q[locale], a: f.a[locale] }));
-  const guide = GUIDES.find(g => g.tool === tool.slug || g.companion?.tool === tool.slug);
+  const guide = GUIDES.find(g => g.tool === tool.slug || g.companions?.some(c => c.tool === tool.slug));
   const related = TOOLS.filter(t => t.slug !== tool.slug && (t.category === tool.category || t.apps.some(a => tool.apps.includes(a)))).slice(0, 3);
   const extra = TOOLS.filter(t => t.slug !== tool.slug && !related.includes(t)).slice(0, 3 - Math.min(3, related.length));
   const data = {

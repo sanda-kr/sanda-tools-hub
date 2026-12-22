@@ -29,9 +29,9 @@ export const UI = {
   ),
   appsHeading: t("SANDA apps", "SANDA 앱", "SANDA アプリ"),
   appsLead: t(
-    "Small single-purpose apps that keep records on your phone. No account required. Status is shown honestly for each app.",
-    "기록을 휴대폰 안에 두는 작은 단일 목적 앱이에요. 계정이 필요 없고, 앱마다 출시 상태를 그대로 표시해요.",
-    "記録をスマホ内に保つ小さな単機能アプリです。アカウント不要。各アプリの提供状況をそのまま表示しています。",
+    "Compare SANDA apps, check release status and open the official page for device support.",
+    "SANDA 앱의 기능과 출시 상태를 비교하고 공식 페이지에서 지원 기기를 확인하세요.",
+    "SANDAアプリの機能と提供状況を比べ、公式ページで対応端末を確認できます。",
   ),
   allApps: t("See all SANDA apps", "SANDA 앱 전체 보기", "SANDAアプリ一覧"),
   howHeading: t("How it works", "이렇게 쓰세요", "使い方"),

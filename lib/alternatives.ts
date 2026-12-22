@@ -10,7 +10,7 @@ export type Guide = {
   slug: string;
   app: string;
   tool?: string;
-  companion?: { app: string; tool: string };
+  companions?: { app: string; tool: string }[];
   sources?: Record<string, string>;
   /** Name of the well-known app people search for. */
   reference: string;
@@ -712,7 +712,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "planta-bookly-offline-lifestyle-alternatives", app: "leafkeep", reference: "Planta / Bookly",
     tool: "plant-watering-schedule-calculator",
-    companion: {app: "pagepace", tool: "book-reading-speed-eta-calculator"},
+    companions: [{app: "pagepace", tool: "book-reading-speed-eta-calculator"}],
     sources: {"Planta · Bahrain":"https://apps.apple.com/bh/app/planta-plant-garden-care/id1410126781","Bookly · App Store":"https://apps.apple.com/us/app/bookly-book-tracker/id1085047737?platform=mac&see-all=reviews"},
     title: t("Planta & Bookly alternatives · LeafKeep and PagePace", "Planta·Bookly 대안, LeafKeep과 PagePace", "Planta・Booklyの代替候補、LeafKeepとPagePace"),
     description: t("Compare Planta with LeafKeep for watering reminders and Bookly with PagePace for reading time, shelf limits and offline notes.", "Planta와 LeafKeep의 물주기 관리, Bookly와 PagePace의 독서 시간·서재 한도·오프라인 노트를 비교하세요.", "PlantaとLeafKeepの水やり管理、BooklyとPagePaceの読書時間、蔵書上限、オフラインメモを比べます。"),
@@ -728,6 +728,169 @@ export const GUIDES: Guide[] = [
     faq: [{q: t("Which timer should I try first?", "무엇부터 시험해 볼까요?", "どちらから試せますか？"),
       a: t("For a plant, enter the last watering date and check the soil on the suggested day. For a book, time ten pages and use the reading calculator to plan the rest.", "식물은 마지막 물주기 날짜를 넣고 안내일에 흙을 확인하세요. 책은 10쪽을 읽는 시간을 재고 독서 계산기로 남은 시간을 알아보세요.", "植物は前回の水やり日を入力し、目安の日に土を確認します。本は10ページを計測して読書計算機で残り時間を求めます。")},
       {q: t("Are these prices universal?", "모든 지역에서 같은 가격인가요?", "どの地域でも同じ価格ですか？"), a: PLAN_NOTE}],
+  },
+  {
+    slug: "waterllama-waterminder-offline-hydration-caffeine-alternative",
+    app: "hydrocup", tool: "caffeine-halflife-hydration-calculator",
+    reference: "Waterllama / WaterMinder",
+    sources: {
+      "Waterllama": "https://waterllama.com/",
+      "WaterMinder": "https://waterminder.com/",
+      "CDC / NIOSH": "https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/caffeine.html/caffeine.html"
+    },
+    title: t("Waterllama and WaterMinder alternatives for offline caffeine tracking", "Waterllama·WaterMinder 대안, HydroCup의 오프라인 수분·카페인 기록", "Waterllama・WaterMinderの代替とHydroCupのオフライン記録"),
+    description: t("Compare Waterllama challenges and WaterMinder reminders with HydroCup’s offline drink log and bedtime caffeine estimate.", "Waterllama의 챌린지와 WaterMinder의 알림을 HydroCup의 오프라인 음료 기록 및 취침 시 카페인 추정과 비교해요.", "Waterllamaのチャレンジ、WaterMinderの通知とHydroCupのオフライン記録・就寝時のカフェイン推定を比べます。"),
+    lead: t("Do you want a reminder on your wrist or an estimate of what is left from your afternoon coffee? Test the second question in the web calculator before choosing a tracker.", "손목 알림이 필요한지, 오후에 마신 커피가 밤에 얼마나 남는지 궁금한지 생각해 보세요. 후자는 웹 계산기로 바로 확인할 수 있어요.", "手首での通知と午後のコーヒーが夜にどれほど残るかのどちらを重視しますか。後者はWebで試算できます。"),
+    rows: [
+      { label: t("Daily log", "하루 기록", "日々の記録"),
+        sanda: t("HydroCup keeps drink and electrolyte entries offline.", "HydroCup은 음료와 전해질을 기기에 기록해요.", "HydroCupは飲み物と電解質を端末に記録します。"),
+        check: t("Waterllama offers challenges and Apple Health sync.", "Waterllama는 챌린지와 Apple 건강 동기화를 제공해요.", "WaterllamaにはチャレンジとAppleヘルスケア同期があります。") },
+      { label: t("Timing", "시간", "時間"),
+        sanda: t("HydroCup estimates residual caffeine across drinks.", "여러 음료의 카페인 잔량을 합산해요.", "複数の飲み物のカフェイン残量を合計します。"),
+        check: t("WaterMinder offers reminders on Apple Watch.", "WaterMinder는 Apple Watch 알림을 지원해요.", "WaterMinderはApple Watchで通知できます。") },
+      ROW_STATUS("HydroCup", true),
+    ],
+    sections: [{ h: t("Try changing just one time", "시각 하나만 바꿔 보기", "時刻を一つだけ変更"),
+      p: t("Keep the dose and bedtime fixed. Move the last drink earlier by 5 hours 42 minutes. Its contribution halves in this model, while the other drinks stay unchanged.", "함량과 취침 시각을 고정하고 마지막 음료만 5시간 42분 앞당겨 보세요. 이 모델에서는 그 음료의 잔량만 절반으로 줄어요.", "量と就寝時刻を固定し、最後の1杯だけ5時間42分早めます。このモデルではその1杯の残量だけが半分になります。") }],
+    faq: [{ q: t("Does this predict sleep quality?", "수면의 질도 예측하나요?", "睡眠の質も予測しますか？"),
+      a: t("No. The 5.7-hour half-life is a modeling choice. Metabolism varies.", "아니요. 반감기 5.7시간은 계산 가정이고 대사 속도는 개인마다 달라요.", "いいえ。半減期5.7時間は計算上の仮定で、代謝には個人差があります。") },
+    ],
+  },
+  {
+    slug: "migraine-buddy-offline-low-glare-alternative",
+    app: "achemap",
+    reference: "Migraine Buddy",
+    sources: {
+      "Migraine Buddy · US App Store": "https://apps.apple.com/us/app/migraine-buddy-track-headache/id975074413"
+    },
+    title: t("Migraine Buddy alternative for a low-glare diary — AcheMap", "Migraine Buddy 대안, 저조도 원탭 두통 일지 AcheMap", "Migraine Buddyの代替に暗い画面で記録できるAcheMap"),
+    description: t("Compare Migraine Buddy reports and annual plans with AcheMap’s offline one-tap start, six pain regions and settings-only ad policy.", "Migraine Buddy의 리포트와 연간 요금제를 AcheMap의 저조도 시작, 통증 6구역 기록, 설정 전용 광고 정책과 비교해요.", "Migraine Buddyのレポートと年額プランをAcheMapの暗い画面、6部位の記録、設定限定広告と比べます。"),
+    lead: t("AcheMap is designed to mark the start with one tap and let you fill in details later. Migraine Buddy also offers reports and a community.", "AcheMap은 한 번 눌러 시작 시각부터 남기고 상세 내용을 나중에 적도록 설계했어요. Migraine Buddy는 리포트와 커뮤니티도 제공해요.", "AcheMapはワンタップで開始を記録し、後から詳細を加える設計です。Migraine Buddyにはレポートや交流機能もあります。"),
+    rows: [
+      { label: t("During an episode", "통증이 있을 때", "痛みがある時"),
+        sanda: t("Low-glare entry and six pain regions.", "저조도 기록 화면과 통증 위치 6구역을 써요.", "暗い画面で痛みの位置を6部位から記録します。"),
+        check: t("Can optional questions wait until later?", "선택 질문을 나중에 작성할 수 있나요?", "任意項目は後から入力できますか？") },
+      { label: t("Ads", "광고", "広告"),
+        sanda: t("Only non-personalized ads in Settings are planned. The diary stays ad-free.", "설정에서만 비개인화 광고를 허용하며 일지에는 광고가 없어요.", "非パーソナライズ広告は設定のみの予定です。日記に広告は出ません。"),
+        check: t("Check what appears when starting an entry.", "기록 시작 시 어떤 화면이 나타나는지 보세요.", "記録開始時に表示される内容を確認します。") },
+      ROW_STATUS("AcheMap", false),
+    ],
+    sections: [{ h: t("Annual plan example", "연간 요금 예시", "年額の例"),
+      p: t("The US App Store lists a US$89.99 Migraine Buddy annual option alongside other prices. Check which reports your plan includes.", "미국 App Store의 Migraine Buddy 연간 옵션 중 하나는 US$89.99예요. 요금제별 리포트 범위를 확인하세요.", "米国App StoreにはMigraine Buddyの年額US$89.99の選択肢もあります。対象のレポートを確認してください。") }],
+    faq: [{ q: t("Does AcheMap diagnose migraine?", "편두통을 진단하나요?", "片頭痛を診断しますか？"),
+      a: t("No. It organizes observations for a clinician. Patterns cannot establish a cause.", "아니요. 진료 때 보여 줄 기록을 정리해요. 기록 패턴으로 원인을 단정할 수 없어요.", "いいえ。受診用の記録を整理します。傾向だけで原因は特定できません。") },
+      { q: t("Do prices vary?", "가격은 달라질 수 있나요?", "料金は変わりますか？"), a: PLAN_NOTE },
+    ],
+  },
+  {
+    slug: "cleanup-phone-storage-cleaner-no-weekly-subscription-alternative",
+    app: "cleanswipe",
+    reference: "Cleanup",
+    sources: {
+      "Cleanup · US App Store": "https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943"
+    },
+    title: t("Cleanup alternative without weekly billing — CleanSwipe", "Cleanup 대안, 주간 구독 없는 사진 정리 CleanSwipe", "Cleanupの代替に週額課金のないCleanSwipe"),
+    description: t("Compare Cleanup’s weekly option with CleanSwipe’s on-device duplicate review, swipe undo and system trash confirmation.", "Cleanup의 주간 구독 옵션과 CleanSwipe의 기기 내 중복 검사, 스와이프 실행 취소, 휴지통 확인 절차를 비교해요.", "Cleanupの週額プランとCleanSwipeの端末内での重複確認、操作の取り消し、ゴミ箱への移動手順を比べます。"),
+    lead: t("CleanSwipe is designed for an occasional photo cleanup. You can review the queue before any selected media moves to the system trash.", "CleanSwipe는 가끔 사진을 정리할 때 쓰도록 설계했어요. 선택한 사진과 영상을 시스템 휴지통으로 옮기기 전에 목록을 확인해요.", "CleanSwipeは時々写真を整理するための設計です。選んだ写真や動画をシステムのゴミ箱に移す前に一覧で確認できます。"),
+    rows: [
+      { label: t("Media", "미디어", "メディア"),
+        sanda: t("Photo and video matching runs entirely on device without uploads.", "사진과 영상 비교는 업로드 없이 기기 안에서만 해요.", "写真や動画の比較はアップロードせず端末内で完結します。"),
+        check: t("Check photo permissions and processing location.", "사진 접근 권한과 처리 위치를 확인하세요.", "写真への権限と処理場所を確認します。") },
+      { label: t("Consent", "동의", "同意"),
+        sanda: t("Undo a swipe or leave the queue without deleting. No forced trial or weekly renewal.", "스와이프를 취소하거나 삭제 없이 나갈 수 있어요. 강제 체험이나 주간 갱신은 없어요.", "スワイプを取り消し、削除せずに終了できます。体験の強制や毎週の更新はありません。"),
+        check: t("Does dismissal start a trial or confirm a removal?", "닫을 때 체험 시작이나 삭제가 확정되나요?", "閉じると体験開始や削除が確定しますか？") },
+      ROW_STATUS("CleanSwipe", false),
+    ],
+    sections: [{ h: t("Check the renewal interval", "갱신 주기 확인", "更新周期の確認"),
+      p: t("Cleanup lists a US$9.99 one-week Pro option in the US App Store. Other offers coexist. Check the renewal date on the purchase sheet.", "미국 App Store에서 Cleanup Pro 1주 US$9.99 옵션을 볼 수 있어요. 다른 옵션도 있으니 결제 화면에서 갱신일을 확인하세요.", "米国App StoreにはCleanup Proの1週間US$9.99の選択肢があります。他の料金もあるため購入画面で更新日を確認してください。") }],
+    faq: [{ q: t("Will space be freed immediately?", "바로 공간이 생기나요?", "すぐ空き容量が増えますか？"),
+      a: t("Items in Recently Deleted may still use space. Check your backups and system trash before permanently deleting anything.", "최근 삭제 항목도 공간을 차지할 수 있어요. 영구 삭제 전 백업과 휴지통을 확인하세요.", "最近削除した項目が容量を使う場合があります。完全削除の前にバックアップとゴミ箱を確認してください。") },
+      { q: t("Do prices vary?", "가격은 달라질 수 있나요?", "料金は変わりますか？"), a: PLAN_NOTE },
+    ],
+  },
+  {
+    slug: "cleanmymac-daisydisk-local-macos-cleaner-alternative",
+    app: "disksweep",
+    reference: "CleanMyMac / DaisyDisk",
+    sources: {
+      "CleanMyMac": "https://macpaw.com/store/cleanmymac",
+      "DaisyDisk": "https://daisydiskapp.com/"
+    },
+    title: t("CleanMyMac and DaisyDisk alternatives for macOS — DiskSweep", "CleanMyMac·DaisyDisk 대안, macOS 로컬 정리 DiskSweep", "CleanMyMac・DaisyDiskの代替とMac用DiskSweep"),
+    description: t("Compare CleanMyMac annual plans and DaisyDisk disk maps with DiskSweep’s local Rust scan, developer cache preview and Trash workflow.", "CleanMyMac 연간 옵션과 DaisyDisk 시각화를 DiskSweep의 Rust 로컬 스캔, 개발 캐시 미리보기 및 휴지통 이동과 비교해요.", "CleanMyMacの年額プランとDaisyDiskの可視化をDiskSweepのRustによるローカル走査、開発キャッシュの確認と比べます。"),
+    lead: t("DiskSweep is a macOS app in development. Its Rust scanner builds a local treemap to help you inspect large directories without sending file data off the Mac.", "개발 중인 macOS 앱 DiskSweep은 Rust로 디스크를 읽고 기기 안에서 트리맵을 만들어요. 파일 데이터를 외부로 보내지 않고 큰 폴더를 살펴봅니다.", "開発中のmacOS用DiskSweepはRustで走査し、Macからファイル情報を送信せずにツリーマップで大きなフォルダを確認できます。"),
+    rows: [
+      { label: t("Disk map", "사용량 지도", "容量マップ"),
+        sanda: t("Inspect a treemap and developer cache paths.", "트리맵과 개발 도구 캐시 경로를 확인해요.", "ツリーマップと開発ツールのキャッシュの場所を確認します。"),
+        check: t("DaisyDisk visualizes disk usage. Check how it counts shared data.", "DaisyDisk는 디스크 사용량을 시각화해요. 공유 데이터 집계 방식을 보세요.", "DaisyDiskは容量を可視化します。共有データの集計方法を確認します。") },
+      { label: t("License", "라이선스", "ライセンス"),
+        sanda: t("A one-time license without ads is planned.", "광고 없는 일회성 구매를 계획하고 있어요.", "広告なしの買い切りを予定しています。"),
+        check: t("CleanMyMac offers annual and monthly plans.", "CleanMyMac은 연간·월간 요금제를 제공해요.", "CleanMyMacには年額と月額のプランがあります。") },
+      ROW_STATUS("DiskSweep", false),
+    ],
+    sections: [{ h: t("Preview a developer cache", "개발 캐시 확인하기", "開発キャッシュの確認"),
+      p: t("DiskSweep defaults to a dry run. Check the full path, close the related tool and select only rebuildable files. Confirmed items go to macOS Trash.", "기본 동작은 미리보기예요. 전체 경로를 확인하고 관련 도구를 닫은 뒤 다시 만들 수 있는 파일만 고르세요. 확정한 항목은 macOS 휴지통으로 옮겨요.", "初期動作はプレビューです。パスを確認し、関連ツールを閉じて再作成可能なものだけを選びます。確定分はmacOSのゴミ箱に移します。") }],
+    faq: [{ q: t("Is a large directory disposable?", "큰 폴더는 지워도 되나요?", "大きなフォルダは削除できますか？"),
+      a: t("Size alone cannot tell you. Inspect source files and backups before clearing Trash.", "크기만으로 판단할 수 없어요. 휴지통을 비우기 전 원본과 백업을 확인하세요.", "容量だけでは判断できません。ゴミ箱を空にする前に原本とバックアップを確認してください。") },
+      { q: t("Do prices vary?", "가격은 달라질 수 있나요?", "料金は変わりますか？"), a: PLAN_NOTE },
+    ],
+  },
+  {
+    slug: "centriq-under-my-roof-offline-home-inventory-alternative",
+    app: "keepsafe",
+    reference: "Centriq / Under My Roof",
+    sources: {
+      "Centriq · Dib": "https://dib.io/blog/centriq-shutting-down-alternative",
+      "Under My Roof FAQ": "https://binaryformations.com/support/under-my-roof-faq/"
+    },
+    title: t("After Centriq — Under My Roof and offline inventory with KeepSafe", "Centriq 종료 후 Under My Roof와 오프라인 자산 관리 KeepSafe 비교", "Centriq終了後の家財管理にUnder My RoofとKeepSafeを比較"),
+    description: t("Compare the Under My Roof trial limit and KeepSafe’s local appliance records, warranty dates and filter schedules after Centriq’s closure.", "Centriq 종료 후 Under My Roof 체험판 한도와 KeepSafe의 기기 내 가전 기록·보증 만료일·필터 일정을 비교해요.", "Centriq終了後の選択肢としてUnder My Roofの試用制限とKeepSafeの家電記録・保証期限・フィルター予定を比べます。"),
+    lead: t("Start with a receipt and the serial number on one appliance. Check whether you can find both when you need a repair and whether you can keep a separate copy.", "영수증과 가전 한 대의 일련번호로 시작하세요. 수리할 때 둘 다 찾을 수 있는지, 별도 사본을 보관할 수 있는지 확인하세요.", "領収書と家電1台の製造番号から始めます。修理時に両方が見つかるか、別のコピーを保管できるかを確認します。"),
+    rows: [
+      { label: t("Appliances", "가전", "家電"),
+        sanda: t("KeepSafe stores serial numbers and warranty dates offline.", "KeepSafe는 일련번호와 보증 만료일을 기기에 저장해요.", "KeepSafeは製造番号と保証期限を端末に保存します。"),
+        check: t("Under My Roof allows 10 items in its free trial.", "Under My Roof는 무료 체험에서 항목 10개를 허용해요.", "Under My Roofの無料試用は10件までです。") },
+      { label: t("Maintenance", "관리", "手入れ"),
+        sanda: t("Keep filter replacement dates with each appliance.", "가전별 필터 교체일을 함께 관리해요.", "家電ごとにフィルター交換日を管理します。"),
+        check: t("Can you retrieve records offline after changing devices?", "기기를 바꿔도 오프라인 기록을 복원할 수 있나요?", "機種変更後にオフライン記録を復元できますか？") },
+      ROW_STATUS("KeepSafe", false),
+    ],
+    sections: [{ h: t("Preserve the originals", "원본 보관", "原本の保管"),
+      p: t("Following Centriq’s shutdown, start from copies you already have. Keep original receipts and exports in a separate, backed-up location.", "Centriq 종료 후에는 이미 보관한 사본부터 확인하세요. 영수증과 내보낸 원본은 별도로 백업해 두세요.", "Centriq終了後は手元のコピーから確認します。領収書や書き出した原本は別の場所にもバックアップしてください。") }],
+    faq: [{ q: t("Can KeepSafe recover a closed account?", "종료된 계정을 복구할 수 있나요?", "終了したアカウントを復元できますか？"),
+      a: t("No. The local inventory cannot retrieve missing Centriq records. Verify any migration format before switching.", "아니요. 누락된 Centriq 기록을 가져올 수 없어요. 전환 전에 이전 가능한 형식을 확인하세요.", "いいえ。失われたCentriqの記録は取得できません。移行前に対応形式を確認してください。") },
+    ],
+  },
+  {
+    slug: "debt-payoff-toggl-paprika-offline-utility-alternatives",
+    app: "debtsnow", tool: "debt-snowball-avalanche-calculator",
+    companions: [{ app: "timebill", tool: "billable-hours-rounding-calculator" }, { app: "bakescale", tool: "bakers-percentage-recipe-scaler" }],
+    reference: "Debt Payoff Planner / Toggl / Paprika 4",
+    sources: {
+      "Debt Payoff Planner": "https://www.debtpayoffplanner.com/about-us/",
+      "Toggl Track": "https://community.toggl.com/t/overview-of-reports-in-the-track-webapp/51",
+      "Paprika 4": "https://paprikaapp.com/news/2026/11/06/paprika-4-is-now-available-for-all-users/"
+    },
+    title: t("Offline alternatives to Debt Payoff Planner, Toggl and Paprika 4", "Debt Payoff Planner·Toggl·Paprika 4 오프라인 대안 3종", "Debt Payoff Planner・Toggl・Paprika 4のオフライン代替3選"),
+    description: t("Try DebtSnow payoff comparisons, TimeBill session rounding and BakeScale dough math with three free browser calculators.", "DebtSnow의 부채 상환 비교, TimeBill의 건별 청구 올림, BakeScale의 반죽 계산을 무료 웹 도구 3종으로 체험하세요.", "DebtSnowの返済比較、TimeBillの請求時間切り上げ、BakeScaleの生地計算を無料Webツール3種で試せます。"),
+    lead: t("Choose by the result you need today. The three calculators work independently and require no account. The corresponding offline apps are in development.", "오늘 필요한 결과부터 고르세요. 세 계산기는 각각 가입 없이 이용할 수 있어요. 연결된 오프라인 앱은 출시 준비 중입니다.", "今日必要な結果から選んでください。計算機はそれぞれ登録不要です。対応するオフラインアプリは開発中です。"),
+    rows: [
+      { label: t("Debt Payoff Planner", "Debt Payoff Planner", "Debt Payoff Planner"),
+        sanda: t("DebtSnow compares two payoff orders with no bank login.", "DebtSnow는 은행 로그인 없이 두 상환 순서를 비교해요.", "DebtSnowは銀行ログインなしで返済順を比較します。"),
+        check: t("Compare payoff dates using identical minimums.", "같은 최소 납입액으로 완납월을 비교하세요.", "最低返済額をそろえて完済月を比べます。") },
+      { label: t("Toggl Track", "Toggl Track", "Toggl Track"),
+        sanda: t("TimeBill focuses on individual time entries and billable rounding.", "TimeBill은 개인별 작업 시간과 청구 올림에 집중해요.", "TimeBillは個人の作業記録と請求単位の切り上げに特化します。"),
+        check: t("Check Toggl plan terms for team reporting.", "팀 리포트가 필요하면 Toggl 요금제를 확인하세요.", "チーム集計にはTogglのプランを確認します。") },
+      { label: t("Paprika 4", "Paprika 4", "Paprika 4"),
+        sanda: t("BakeScale rescales dough from available flour.", "BakeScale은 보유한 밀가루로 반죽량을 역산해요.", "BakeScaleは手元の粉量から生地を換算します。"),
+        check: t("Check Paprika 4 if you need cross-platform recipe management.", "여러 기기에서 레시피를 관리한다면 Paprika 4를 확인하세요.", "複数の環境でレシピを管理するならPaprika 4を確認します。") },
+      { ...ROW_STATUS("DebtSnow"), sanda: t("All three apps are in development. The three web tools are available now.", "세 앱은 출시 준비 중이며 웹 도구 세 가지는 지금 이용할 수 있어요.", "3アプリは開発中です。Webツールは3種類とも今すぐ利用できます。") },
+    ],
+    sections: [{ h: t("Three checks you can repeat", "직접 비교할 세 가지", "試せる三つの計算"),
+      p: t("Try a fixed monthly debt budget, a 7-minute session rounded to 6-minute blocks, or a 500 g flour recipe with 350 g available. The last two yield 12 minutes and a 0.7 multiplier.", "고정 월 예산으로 상환 방식을 비교해 보세요. 7분 작업은 6분 단위 올림 시 12분, 밀가루 500g 레시피에 350g만 있으면 배율은 0.7이에요.", "月予算を固定して返済方法を比べます。7分の作業は6分単位なら12分、粉500gのレシピで350gしかなければ倍率は0.7です。") }],
+    faq: [{ q: t("Do the calculators send payments or invoices?", "결제나 청구서 발송도 하나요?", "支払いや請求書送付もできますか？"),
+      a: t("No. They return estimates only. Save your results separately before leaving.", "아니요. 계산 결과만 보여 줍니다. 나가기 전에 결과를 따로 보관하세요.", "いいえ。試算のみです。閉じる前に結果を別途保存してください。") },
+    ],
   },
 ];
 

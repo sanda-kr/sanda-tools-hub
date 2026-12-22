@@ -9,7 +9,7 @@ Facts to cite accurately:
 - Health tools including blood pressure and baby sleep estimates give general information only, not medical advice. The period estimator must not be used for contraception.
 - Site languages: English (default, https://sanda-kr.github.io/sanda-tools-hub/), Korean (https://sanda-kr.github.io/sanda-tools-hub/ko/), Japanese (https://sanda-kr.github.io/sanda-tools-hub/ja/).
 
-## Free web tools (28)
+## Free web tools (36)
 
 ### Fasting window & hydration calculator
 
@@ -1627,7 +1627,437 @@ A: 残りページ数に1ページの時間を掛けて分単位で切り上げ�
 Q: 入力内容は保存されますか？
 A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
 
-## Offline app comparison guides (20)
+### Caffeine half-life & hydration
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/caffeine-halflife-hydration-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/caffeine-halflife-hydration-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/caffeine-halflife-hydration-calculator/
+Related SANDA app: HydroCup (https://sanda-kr.github.io/homepage/en/apps/hydrocup/, status: Pre-release · not yet in app stores)
+
+#### English: Bedtime caffeine calculator with 24-hour curve and fluid goal
+
+Estimate how much caffeine remains from several drinks using a 5.7-hour half-life. Compare logged volume with a daily fluid goal.
+
+Every drink falls in the 24 hours ending at bedtime. For a 1 am bedtime, an 8 pm coffee was five hours earlier.
+
+1. Set bedtime and weight. The illustrative goal is 30 ml/kg plus your two adjustments.
+2. Enter the label dose per drink, or zero for water. Volume counts in full.
+
+Q: How does the curve work?
+A: Each dose starts immediately and halves every 5 hours 42 minutes. We sum the remaining doses and omit earlier days.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/caffeine.html/caffeine.html
+
+Note: Illustrative model only. Individual clearance and fluid needs vary. Follow any prescribed fluid limits.
+
+#### Korean: 취침 시 카페인 잔량 계산기와 24시간 곡선·수분 목표
+
+여러 음료의 카페인 잔량을 반감기 5.7시간으로 계산하고 마신 양과 하루 수분 목표를 비교해요.
+
+취침 직전 24시간의 음료를 계산해요. 새벽 1시에 잔다면 저녁 8시 커피는 5시간 전으로 봅니다.
+
+1. 취침 시각과 체중을 입력하세요. 예시 목표는 체중 1kg당 30ml에 두 보정값을 더해요.
+2. 음료 한 잔당 카페인 함량을 넣고 물은 0으로 두세요. 용량은 전량 합산해요.
+
+Q: 곡선은 어떻게 그리나요?
+A: 마시자마자 전량 반영하고 5시간 42분마다 절반이 되는 양을 합쳐요. 이전 날의 잔량은 제외해요.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/caffeine.html/caffeine.html
+
+Note: 개인별 대사와 수분 필요량은 달라요. 참고용이며 의료진이 정한 수분 제한을 우선하세요.
+
+#### Japanese: 就寝時のカフェイン残量計算と24時間グラフ・水分目標
+
+複数の飲み物から半減期5.7時間でカフェイン残量を推定し、飲んだ量を1日の水分目標と比べます。
+
+就寝までの24時間が対象です。午前1時に寝る場合、午後8時のコーヒーは5時間前として計算します。
+
+1. 就寝時刻と体重を入力します。目安は体重1kgあたり30mlに二つの補正値を足した量です。
+2. 1杯分のカフェイン量を入れ、水は0にします。体積はそのまま加算します。
+
+Q: グラフの計算方法は？
+A: 飲んだ時点で全量を加え、5時間42分ごとに半分になる量を合計します。対象時間より前の分は含みません。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/caffeine.html/caffeine.html
+
+Note: 代謝と必要な水分量には個人差があります。目安として使い、医師の水分制限を優先してください。
+
+### Coffee brew ratio
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/coffee-brew-ratio-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/coffee-brew-ratio-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/coffee-brew-ratio-calculator/
+Related SANDA app: BrewRatio (https://sanda-kr.github.io/homepage/en/apps/brewratio/, status: Pre-release · not yet in app stores)
+
+#### English: V60, AeroPress and espresso ratio calculator with pour targets
+
+Convert coffee grams to water or shot weight and back. See how much to add and where the scale should stop at each step.
+
+Use the default recipe as a starting point. With 18 g at 1 to 16, the last V60 pour should bring the scale to 288 g.
+
+1. Select a method, then choose which ingredient you weighed.
+2. Adjust the ratio and follow the cumulative targets without resetting the scale.
+
+Q: What does espresso yield mean?
+A: It is the drink in the cup. For an 18 g dose at 1 to 2, stop at 36 g in the cup.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+#### Korean: V60·에어로프레스·에스프레소 원두와 물 비율 계산기
+
+원두량과 물 또는 에스프레소 추출량을 양방향으로 환산하고 단계별로 부을 양과 누적 무게를 봅니다.
+
+기본 레시피에서 시작해 보세요. 원두 18g에 16배의 물을 쓰면 V60 마지막 푸어의 누적값은 288g이에요.
+
+1. 추출 방법과 무게를 잰 재료를 선택하세요.
+2. 비율을 조절하고 저울을 초기화하지 않은 채 누적값을 맞추세요.
+
+Q: 에스프레소 추출량은 무엇인가요?
+A: 잔에 담긴 음료 무게예요. 원두 18g에 2배 비율이면 잔에 36g이 담길 때 멈춰요.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+#### Japanese: V60・エアロプレス・エスプレッソの比率と注湯量計算
+
+粉量から湯量やエスプレッソの抽出量を逆算し、注ぐ量と各段階での累計重量を確認します。
+
+初期設定を出発点にします。粉18gに16倍のお湯を使うとV60の最後の累計は288gです。
+
+1. 抽出方法と計量したものを選びます。
+2. 比率を変え、はかりをリセットせず累計値に合わせます。
+
+Q: エスプレッソの抽出量とは？
+A: カップ内の飲料の重さです。粉18gの2倍なら36gで止めます。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+### Ultralight pack weight
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/ultralight-pack-weight-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/ultralight-pack-weight-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/ultralight-pack-weight-calculator/
+Related SANDA app: PackGram (https://sanda-kr.github.io/homepage/en/apps/packgram/, status: Pre-release · not yet in app stores)
+
+#### English: Backpacking base weight and UL calculator in g, oz and lb
+
+Add gear in grams, ounces or pounds. Separate base, worn and consumable weights to see your loaded pack and total carried weight.
+
+The base includes the backpack itself. Food, water and fuel add to the loaded pack. Worn items count only in the final total.
+
+1. Enter the weight of one item and its quantity.
+2. Classify each item and compare the three unit conversions.
+
+Q: What qualifies as ultralight?
+A: PackGram uses base weight under 2.3 kg for SUL, under 4.5 kg for UL and under 9 kg for lightweight. These are labels for comparison.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+#### Korean: 백패킹 베이스웨이트·UL 등급 계산기 (g·oz·lb)
+
+장비별 g·oz·lb를 합산하고 기본 장비, 착용품, 소모품을 구분해 배낭 무게와 전체 중량을 확인하세요.
+
+배낭 자체도 기본 장비에 넣으세요. 식량·물·연료는 배낭 총중량에, 착용품은 전체 합계에만 더합니다.
+
+1. 한 개 무게와 수량을 넣으세요.
+2. 품목을 분류하고 세 단위 환산값을 비교하세요.
+
+Q: UL 등급 기준은 무엇인가요?
+A: PackGram은 기본 중량 2.3kg 미만을 SUL, 그다음 4.5kg 미만을 UL, 9kg 미만을 경량으로 구분해요. 비교용 기준이에요.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+#### Japanese: バックパックのベース重量とUL判定 (g・oz・lb)
+
+g・oz・lbで装備を登録し、基本装備・着用品・消耗品を分けてザックと全体の重さを求めます。
+
+ザック自体も基本装備に含めます。食料・水・燃料はザックに、着用品は全体の合計だけに加わります。
+
+1. 1個の重さと数量を入れます。
+2. 各項目を分類して3単位の換算結果を比べます。
+
+Q: ULの判定基準は？
+A: PackGramでは基本重量2.3kg未満をSUL、次に4.5kg未満をUL、9kg未満を軽量とする比較用の分類です。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+### Debt snowball vs avalanche
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/debt-snowball-avalanche-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/debt-snowball-avalanche-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/debt-snowball-avalanche-calculator/
+Related SANDA app: DebtSnow (https://sanda-kr.github.io/homepage/en/apps/debtsnow/, status: Pre-release · not yet in app stores)
+
+#### English: Debt snowball vs avalanche calculator for payoff dates and interest
+
+Compare total interest, the month each loan ends and potential savings under the same monthly repayment budget.
+
+Snowball prioritizes the smallest balance. Avalanche prioritizes the highest APR. Each month starts with interest and minimum payments.
+
+1. Enter balances, fixed APRs and monthly minimums in one currency.
+2. Add your extra budget and optionally set the first payment month.
+
+Q: Where does a freed payment go?
+A: The monthly budget stays fixed. Unused funds go to the next priority immediately, including in the payoff month.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+https://files.consumerfinance.gov/f/documents/cfpb_ymyg-toolkit_reducing-debt-worksheet.pdf
+
+Note: Estimate only. APR divided by 12, rounded to two decimals in currency each month. No fees, daily accrual or new borrowing.
+
+#### Korean: 눈덩이와 눈사태 상환 방식별 완납월·이자 절감 계산기
+
+같은 월 상환 예산에서 잔액 순과 금리 순의 총이자, 대출별 완납월, 예상 이자 절감액을 비교해요.
+
+눈덩이는 잔액이 작은 순, 눈사태는 금리가 높은 순이에요. 매달 이자를 더하고 최소 금액부터 갚습니다.
+
+1. 같은 통화로 잔액과 월 최소 납입액을 넣고 고정 연이율을 입력하세요.
+2. 월 추가 예산을 넣고 필요하면 첫 납입월을 지정하세요.
+
+Q: 완납 후 남는 돈은 어떻게 되나요?
+A: 월 예산은 유지해요. 완납한 달부터 남는 돈을 바로 다음 우선순위 대출에 써요.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+https://files.consumerfinance.gov/f/documents/cfpb_ymyg-toolkit_reducing-debt-worksheet.pdf
+
+Note: 참고용입니다. 연이율을 12로 나눈 월이율로 이자를 계산해 소수 둘째 자리까지 반올림해요. 수수료·일할 계산·추가 대출은 제외해요.
+
+#### Japanese: スノーボールとアバランチの完済月・利息比較計算機
+
+同じ月間予算で残高順と金利順の総利息、ローンごとの完済月、利息の差を比較します。
+
+スノーボールは少額順、アバランチは高金利順です。毎月利息を加えて最低返済額から支払います。
+
+1. 通貨を統一し、残高と固定年利、毎月の最低返済額を入力します。
+2. 追加予算を入力し、必要なら初回の返済月を選びます。
+
+Q: 完済して浮いた分は？
+A: 月の予算は固定です。完済した月から余りを次の優先先に回します。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+https://files.consumerfinance.gov/f/documents/cfpb_ymyg-toolkit_reducing-debt-worksheet.pdf
+
+Note: 試算です。年利を12で割り毎月の利息を小数第2位に丸めます。手数料・日割り・追加借入は含みません。
+
+### Billable hours calculator
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/billable-hours-rounding-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/billable-hours-rounding-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/billable-hours-rounding-calculator/
+Related SANDA app: TimeBill (https://sanda-kr.github.io/homepage/en/apps/timebill/, status: Pre-release · not yet in app stores)
+
+#### English: Freelance billable hours with rounding and overtime
+
+Deduct breaks, round up to 1, 5, 6 or 15 minutes and total fees at different rates.
+
+Use your agreed interval. Create separate entries for regular work and overtime.
+
+1. Enter elapsed minutes including breaks, then break time.
+2. Set rates and multipliers. Currency affects rounding and display only.
+
+Q: Why round each session?
+A: Two 7-minute entries rounded up to 6-minute blocks bill 24 minutes. Combined first, they bill 18. Check the contract.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+#### Korean: 프리랜서 청구 시간 올림·초과 배율·시급 계산기
+
+작업별로 휴식을 빼고 1·5·6·15분 단위로 올려 시급과 할증 배율에 따른 청구액을 합산해요.
+
+계약한 단위를 쓰고 일반 근무와 초과 근무를 나눠 입력하세요.
+
+1. 휴식 포함 작업 시간과 휴식 시간을 입력하세요.
+2. 시급과 배율을 정하세요. 통화는 반올림과 표시에만 쓰여요.
+
+Q: 왜 건별로 올리나요?
+A: 7분씩 두 건을 6분 단위로 올리면 24분, 먼저 합치면 18분이에요. 계약 조건을 확인하세요.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+#### Japanese: 請求時間の切り上げ・割増料金計算
+
+休憩を引き1・5・6・15分単位で切り上げ、時給と割増倍率から請求額を合計します。
+
+契約の単位を使い、通常作業と時間外作業を分けます。
+
+1. 休憩込みの経過時間と休憩を入力します。
+2. 時給と倍率を設定します。通貨は丸めと表示のみに使います。
+
+Q: 個別に切り上げる違いは？
+A: 7分の作業2件を6分単位で切り上げると24分、合算してからなら18分です。契約を確認してください。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+### Baker’s percentage & recipe scaler
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/bakers-percentage-recipe-scaler/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/bakers-percentage-recipe-scaler/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/bakers-percentage-recipe-scaler/
+Related SANDA app: BakeScale (https://sanda-kr.github.io/homepage/en/apps/bakescale/, status: Pre-release · not yet in app stores)
+
+#### English: Sourdough hydration and baker’s percentage recipe scaler
+
+Scale ingredients by a multiplier or a target weight and calculate hydration including starter.
+
+Enter flour and water outside the starter in grams. Extras like salt only add mass.
+
+1. Set starter mass to zero for straight dough.
+2. Pick a multiplier or set a new ingredient weight.
+
+Q: What counts as 100%?
+A: Total flour is 100%. A 100 g starter at 100% hydration adds 50 g each of flour and water. Divide total water by total flour.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+#### Korean: 사워도우 진수화율·베이커스 퍼센트·재료 역산 계산기
+
+배율이나 한 재료의 목표 무게로 레시피를 바꾸고 발효종을 포함한 진수화율과 베이커스 퍼센트를 구해요.
+
+발효종 외의 밀가루와 물을 g으로 입력하세요. 소금 등 추가 재료는 무게에만 더해요.
+
+1. 발효종이 없으면 0g을 입력하세요.
+2. 배율을 고르거나 재료 하나의 새 무게를 지정하세요.
+
+Q: 100% 기준은 무엇인가요?
+A: 총 밀가루가 100%예요. 수화율 100%인 발효종 100g은 밀가루와 물 각 50g이에요. 총 물을 총 밀가루로 나누면 진수화율입니다.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+#### Japanese: サワードウの実質加水率・ベーカーズ％と材料の逆算
+
+倍率や一つの材料の重量から全量を換算し、発酵種を含む実質加水率とベーカーズ％を求めます。
+
+発酵種以外の粉と水をgで入力します。塩などの追加材料は重量のみに加えます。
+
+1. 発酵種なしなら0gにします。
+2. 倍率か材料の新しい重量を指定します。
+
+Q: 100％の基準は？
+A: 総粉量が100％です。加水率100％の発酵種100gには粉と水が各50g含まれます。総水量を総粉量で割ると実質加水率です。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+### URL check & tracker removal
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/url-phishing-tracker-cleaner/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/url-phishing-tracker-cleaner/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/url-phishing-tracker-cleaner/
+Related SANDA app: LinkGuard (https://sanda-kr.github.io/homepage/en/apps/linkguard/, status: Pre-release · not yet in app stores)
+
+#### English: Local URL phishing check, Punycode viewer and tracker cleaner
+
+Compare ASCII and Unicode hosts without visiting them. Check mixed scripts and strip utm_*, fbclid and over 60 tracking keys.
+
+A Punycode label can represent a legitimate name. Check for unexpected letters and verify the actual host.
+
+1. Paste a public link without private tokens.
+2. Review removed keys before copying. Signed links can break.
+
+Q: Does cleaning make it safe?
+A: No. Static rules miss some lookalikes and cannot check redirects or site content.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/lookalikes/lookalike-domains.md
+
+#### Korean: 로컬 URL 피싱·동형문자 점검과 추적 파라미터 제거
+
+접속 없이 ASCII와 유니코드 호스트를 비교하고 혼합 문자를 확인해 utm_*, fbclid 등 60종 이상의 추적 항목을 제거해요.
+
+Punycode는 정상적인 다국어 주소에도 쓰여요. 낯선 문자와 실제 호스트를 확인하세요.
+
+1. 비밀 토큰이 없는 공개 링크를 붙여 넣으세요.
+2. 복사 전에 제거 항목을 확인하세요. 서명된 링크는 작동하지 않을 수 있어요.
+
+Q: 정리하면 안전한가요?
+A: 아니요. 정적 규칙은 일부 동형문자를 놓치며 리디렉션이나 사이트 내용을 검사하지 않아요.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/lookalikes/lookalike-domains.md
+
+#### Japanese: ローカルURLフィッシング確認と追跡パラメータ削除
+
+接続せずにASCIIとUnicodeのホストを比較し、文字種の混在を調べてutm_*、fbclidなど60種類以上の追跡項目を除去します。
+
+Punycodeは正当な国際化ドメインにも使われます。意図しない文字やホストを確認してください。
+
+1. 秘密のトークンを含まない公開リンクを貼ります。
+2. コピー前に削除項目を確認します。署名付きリンクは動かなくなる場合があります。
+
+Q: 削除すれば安全ですか？
+A: いいえ。類似文字の見落としがあり、転送先やサイト内容も検査できません。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/lookalikes/lookalike-domains.md
+
+### FPS eDPI & cm/360°
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/game-edpi-cm360-converter/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/game-edpi-cm360-converter/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/game-edpi-cm360-converter/
+Related SANDA app: FrameLab (https://sanda-kr.github.io/homepage/en/apps/framelab/, status: Pre-release · not yet in app stores)
+
+#### English: Mouse sensitivity converter for 10 FPS games in eDPI and cm/360°
+
+Match turn distance across Valorant, CS2, Apex Legends, Overwatch 2, Fortnite, PUBG PC and more.
+
+Match hip-fire turns at one DPI with default horizontal yaw and no acceleration. Scopes may differ.
+
+1. Select two games and DPI. Enter PUBG PC FOV if shown.
+2. Enter sensitivity, eDPI or cm/360°. Use 8 for 8% in Fortnite.
+
+Q: Why does eDPI change?
+A: eDPI multiplies DPI by displayed sensitivity. Rotation factors differ. PUBG PC uses a nonlinear FOV model. Verify with a measured turn.
+
+Q: Are my entries saved?
+A: Everything is calculated in your browser. Nothing you type is sent to a server or stored.
+
+#### Korean: FPS 게임 10종 eDPI·cm/360° 마우스 감도 변환기
+
+Valorant, CS2, Apex, 오버워치 2, 포트나이트, PUBG PC 등에서 같은 회전 거리를 갖는 감도를 환산해요.
+
+같은 DPI에서 기본 수평 회전 계수와 가속 없는 비조준 감도를 비교해요. 조준경 설정은 다를 수 있어요.
+
+1. 두 게임과 DPI를 고르고 PUBG PC는 시야각도 넣으세요.
+2. 감도, eDPI 또는 cm/360°를 입력하세요. 포트나이트는 8%라면 8을 넣어요.
+
+Q: eDPI가 왜 바뀌나요?
+A: eDPI는 DPI와 표시 감도의 곱이에요. 게임마다 회전 계수가 다르고 PUBG PC는 시야각을 반영한 비선형 모델을 써요. 직접 한 바퀴 돌려 확인하세요.
+
+Q: 입력값은 저장되나요?
+A: 모든 계산은 브라우저 안에서만 이뤄져요. 입력한 값은 서버로 전송되거나 저장되지 않아요.
+
+#### Japanese: FPSゲーム10種のeDPI・cm/360°マウス感度変換
+
+Valorant、CS2、Apex、Overwatch 2、Fortnite、PUBG PCなどで同じ回転距離になる感度を換算します。
+
+同じDPIで標準の水平回転係数、加速なしの腰撃ちを想定します。スコープ使用時は異なる場合があります。
+
+1. ゲームを二つとDPIを選び、PUBG PCでは視野角も入れます。
+2. 感度、eDPIまたはcm/360°を入力します。Fortniteの8％は8と入力します。
+
+Q: eDPIが変わる理由は？
+A: eDPIはDPIと表示感度の積です。回転係数は異なり、PUBG PCは視野角を用いた非線形モデルです。実際の一回転で確かめてください。
+
+Q: 入力内容は保存されますか？
+A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
+
+## Offline app comparison guides (26)
 
 ### Offline Alternative to Zero Fasting Tracker: No Account, No Subscription
 
@@ -2888,9 +3318,351 @@ A: 植物は前回の水やり日を入力し、目安の日に土を確認し�
 Q: どの地域でも同じ価格ですか？
 A: リンク先の掲載例です。購入前に国、端末、請求周期、更新料金を確認してください。
 
+### Waterllama and WaterMinder alternatives for offline caffeine tracking
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/waterllama-waterminder-offline-hydration-caffeine-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/waterllama-waterminder-offline-hydration-caffeine-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/waterllama-waterminder-offline-hydration-caffeine-alternative/
+
+#### English: Waterllama and WaterMinder alternatives for offline caffeine tracking
+
+Do you want a reminder on your wrist or an estimate of what is left from your afternoon coffee? Test the second question in the web calculator before choosing a tracker.
+
+- Daily log: HydroCup keeps drink and electrolyte entries offline. (Waterllama offers challenges and Apple Health sync.)
+- Timing: HydroCup estimates residual caffeine across drinks. (WaterMinder offers reminders on Apple Watch.)
+- Availability: HydroCup is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Try changing just one time**
+Keep the dose and bedtime fixed. Move the last drink earlier by 5 hours 42 minutes. Its contribution halves in this model, while the other drinks stay unchanged.
+
+https://waterllama.com/ · https://waterminder.com/ · https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/caffeine.html/caffeine.html
+
+Q: Does this predict sleep quality?
+A: No. The 5.7-hour half-life is a modeling choice. Metabolism varies.
+
+#### Korean: Waterllama·WaterMinder 대안, HydroCup의 오프라인 수분·카페인 기록
+
+손목 알림이 필요한지, 오후에 마신 커피가 밤에 얼마나 남는지 궁금한지 생각해 보세요. 후자는 웹 계산기로 바로 확인할 수 있어요.
+
+- 하루 기록: HydroCup은 음료와 전해질을 기기에 기록해요. (Waterllama는 챌린지와 Apple 건강 동기화를 제공해요.)
+- 시간: 여러 음료의 카페인 잔량을 합산해요. (WaterMinder는 Apple Watch 알림을 지원해요.)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**시각 하나만 바꿔 보기**
+함량과 취침 시각을 고정하고 마지막 음료만 5시간 42분 앞당겨 보세요. 이 모델에서는 그 음료의 잔량만 절반으로 줄어요.
+
+https://waterllama.com/ · https://waterminder.com/ · https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/caffeine.html/caffeine.html
+
+Q: 수면의 질도 예측하나요?
+A: 아니요. 반감기 5.7시간은 계산 가정이고 대사 속도는 개인마다 달라요.
+
+#### Japanese: Waterllama・WaterMinderの代替とHydroCupのオフライン記録
+
+手首での通知と午後のコーヒーが夜にどれほど残るかのどちらを重視しますか。後者はWebで試算できます。
+
+- 日々の記録: HydroCupは飲み物と電解質を端末に記録します。 (WaterllamaにはチャレンジとAppleヘルスケア同期があります。)
+- 時間: 複数の飲み物のカフェイン残量を合計します。 (WaterMinderはApple Watchで通知できます。)
+- 提供状況: HydroCupはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**時刻を一つだけ変更**
+量と就寝時刻を固定し、最後の1杯だけ5時間42分早めます。このモデルではその1杯の残量だけが半分になります。
+
+https://waterllama.com/ · https://waterminder.com/ · https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/caffeine.html/caffeine.html
+
+Q: 睡眠の質も予測しますか？
+A: いいえ。半減期5.7時間は計算上の仮定で、代謝には個人差があります。
+
+### Migraine Buddy alternative for a low-glare diary — AcheMap
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/migraine-buddy-offline-low-glare-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/migraine-buddy-offline-low-glare-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/migraine-buddy-offline-low-glare-alternative/
+
+#### English: Migraine Buddy alternative for a low-glare diary — AcheMap
+
+AcheMap is designed to mark the start with one tap and let you fill in details later. Migraine Buddy also offers reports and a community.
+
+- During an episode: Low-glare entry and six pain regions. (Can optional questions wait until later?)
+- Ads: Only non-personalized ads in Settings are planned. The diary stays ad-free. (Check what appears when starting an entry.)
+- Availability: AcheMap is in pre-release and not yet in app stores. (Is it available for your device and region?)
+
+**Annual plan example**
+The US App Store lists a US$89.99 Migraine Buddy annual option alongside other prices. Check which reports your plan includes.
+
+https://apps.apple.com/us/app/migraine-buddy-track-headache/id975074413
+
+Q: Does AcheMap diagnose migraine?
+A: No. It organizes observations for a clinician. Patterns cannot establish a cause.
+
+Q: Do prices vary?
+A: Prices are examples from the linked listings. Check your country, platform, billing period and renewal price before paying.
+
+#### Korean: Migraine Buddy 대안, 저조도 원탭 두통 일지 AcheMap
+
+AcheMap은 한 번 눌러 시작 시각부터 남기고 상세 내용을 나중에 적도록 설계했어요. Migraine Buddy는 리포트와 커뮤니티도 제공해요.
+
+- 통증이 있을 때: 저조도 기록 화면과 통증 위치 6구역을 써요. (선택 질문을 나중에 작성할 수 있나요?)
+- 광고: 설정에서만 비개인화 광고를 허용하며 일지에는 광고가 없어요. (기록 시작 시 어떤 화면이 나타나는지 보세요.)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**연간 요금 예시**
+미국 App Store의 Migraine Buddy 연간 옵션 중 하나는 US$89.99예요. 요금제별 리포트 범위를 확인하세요.
+
+https://apps.apple.com/us/app/migraine-buddy-track-headache/id975074413
+
+Q: 편두통을 진단하나요?
+A: 아니요. 진료 때 보여 줄 기록을 정리해요. 기록 패턴으로 원인을 단정할 수 없어요.
+
+Q: 가격은 달라질 수 있나요?
+A: 링크된 판매처의 예시입니다. 결제 전 국가, 기기, 청구 주기와 갱신 가격을 확인하세요.
+
+#### Japanese: Migraine Buddyの代替に暗い画面で記録できるAcheMap
+
+AcheMapはワンタップで開始を記録し、後から詳細を加える設計です。Migraine Buddyにはレポートや交流機能もあります。
+
+- 痛みがある時: 暗い画面で痛みの位置を6部位から記録します。 (任意項目は後から入力できますか？)
+- 広告: 非パーソナライズ広告は設定のみの予定です。日記に広告は出ません。 (記録開始時に表示される内容を確認します。)
+- 提供状況: AcheMapはリリース準備中で、まだストアにありません。 (お使いの端末と地域で入手できますか？)
+
+**年額の例**
+米国App StoreにはMigraine Buddyの年額US$89.99の選択肢もあります。対象のレポートを確認してください。
+
+https://apps.apple.com/us/app/migraine-buddy-track-headache/id975074413
+
+Q: 片頭痛を診断しますか？
+A: いいえ。受診用の記録を整理します。傾向だけで原因は特定できません。
+
+Q: 料金は変わりますか？
+A: リンク先の掲載例です。購入前に国、端末、請求周期、更新料金を確認してください。
+
+### Cleanup alternative without weekly billing — CleanSwipe
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/cleanup-phone-storage-cleaner-no-weekly-subscription-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/cleanup-phone-storage-cleaner-no-weekly-subscription-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/cleanup-phone-storage-cleaner-no-weekly-subscription-alternative/
+
+#### English: Cleanup alternative without weekly billing — CleanSwipe
+
+CleanSwipe is designed for an occasional photo cleanup. You can review the queue before any selected media moves to the system trash.
+
+- Media: Photo and video matching runs entirely on device without uploads. (Check photo permissions and processing location.)
+- Consent: Undo a swipe or leave the queue without deleting. No forced trial or weekly renewal. (Does dismissal start a trial or confirm a removal?)
+- Availability: CleanSwipe is in pre-release and not yet in app stores. (Is it available for your device and region?)
+
+**Check the renewal interval**
+Cleanup lists a US$9.99 one-week Pro option in the US App Store. Other offers coexist. Check the renewal date on the purchase sheet.
+
+https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943
+
+Q: Will space be freed immediately?
+A: Items in Recently Deleted may still use space. Check your backups and system trash before permanently deleting anything.
+
+Q: Do prices vary?
+A: Prices are examples from the linked listings. Check your country, platform, billing period and renewal price before paying.
+
+#### Korean: Cleanup 대안, 주간 구독 없는 사진 정리 CleanSwipe
+
+CleanSwipe는 가끔 사진을 정리할 때 쓰도록 설계했어요. 선택한 사진과 영상을 시스템 휴지통으로 옮기기 전에 목록을 확인해요.
+
+- 미디어: 사진과 영상 비교는 업로드 없이 기기 안에서만 해요. (사진 접근 권한과 처리 위치를 확인하세요.)
+- 동의: 스와이프를 취소하거나 삭제 없이 나갈 수 있어요. 강제 체험이나 주간 갱신은 없어요. (닫을 때 체험 시작이나 삭제가 확정되나요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**갱신 주기 확인**
+미국 App Store에서 Cleanup Pro 1주 US$9.99 옵션을 볼 수 있어요. 다른 옵션도 있으니 결제 화면에서 갱신일을 확인하세요.
+
+https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943
+
+Q: 바로 공간이 생기나요?
+A: 최근 삭제 항목도 공간을 차지할 수 있어요. 영구 삭제 전 백업과 휴지통을 확인하세요.
+
+Q: 가격은 달라질 수 있나요?
+A: 링크된 판매처의 예시입니다. 결제 전 국가, 기기, 청구 주기와 갱신 가격을 확인하세요.
+
+#### Japanese: Cleanupの代替に週額課金のないCleanSwipe
+
+CleanSwipeは時々写真を整理するための設計です。選んだ写真や動画をシステムのゴミ箱に移す前に一覧で確認できます。
+
+- メディア: 写真や動画の比較はアップロードせず端末内で完結します。 (写真への権限と処理場所を確認します。)
+- 同意: スワイプを取り消し、削除せずに終了できます。体験の強制や毎週の更新はありません。 (閉じると体験開始や削除が確定しますか？)
+- 提供状況: CleanSwipeはリリース準備中で、まだストアにありません。 (お使いの端末と地域で入手できますか？)
+
+**更新周期の確認**
+米国App StoreにはCleanup Proの1週間US$9.99の選択肢があります。他の料金もあるため購入画面で更新日を確認してください。
+
+https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943
+
+Q: すぐ空き容量が増えますか？
+A: 最近削除した項目が容量を使う場合があります。完全削除の前にバックアップとゴミ箱を確認してください。
+
+Q: 料金は変わりますか？
+A: リンク先の掲載例です。購入前に国、端末、請求周期、更新料金を確認してください。
+
+### CleanMyMac and DaisyDisk alternatives for macOS — DiskSweep
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/cleanmymac-daisydisk-local-macos-cleaner-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/cleanmymac-daisydisk-local-macos-cleaner-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/cleanmymac-daisydisk-local-macos-cleaner-alternative/
+
+#### English: CleanMyMac and DaisyDisk alternatives for macOS — DiskSweep
+
+DiskSweep is a macOS app in development. Its Rust scanner builds a local treemap to help you inspect large directories without sending file data off the Mac.
+
+- Disk map: Inspect a treemap and developer cache paths. (DaisyDisk visualizes disk usage. Check how it counts shared data.)
+- License: A one-time license without ads is planned. (CleanMyMac offers annual and monthly plans.)
+- Availability: DiskSweep is in pre-release and not yet in app stores. (Is it available for your device and region?)
+
+**Preview a developer cache**
+DiskSweep defaults to a dry run. Check the full path, close the related tool and select only rebuildable files. Confirmed items go to macOS Trash.
+
+https://macpaw.com/store/cleanmymac · https://daisydiskapp.com/
+
+Q: Is a large directory disposable?
+A: Size alone cannot tell you. Inspect source files and backups before clearing Trash.
+
+Q: Do prices vary?
+A: Prices are examples from the linked listings. Check your country, platform, billing period and renewal price before paying.
+
+#### Korean: CleanMyMac·DaisyDisk 대안, macOS 로컬 정리 DiskSweep
+
+개발 중인 macOS 앱 DiskSweep은 Rust로 디스크를 읽고 기기 안에서 트리맵을 만들어요. 파일 데이터를 외부로 보내지 않고 큰 폴더를 살펴봅니다.
+
+- 사용량 지도: 트리맵과 개발 도구 캐시 경로를 확인해요. (DaisyDisk는 디스크 사용량을 시각화해요. 공유 데이터 집계 방식을 보세요.)
+- 라이선스: 광고 없는 일회성 구매를 계획하고 있어요. (CleanMyMac은 연간·월간 요금제를 제공해요.)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**개발 캐시 확인하기**
+기본 동작은 미리보기예요. 전체 경로를 확인하고 관련 도구를 닫은 뒤 다시 만들 수 있는 파일만 고르세요. 확정한 항목은 macOS 휴지통으로 옮겨요.
+
+https://macpaw.com/store/cleanmymac · https://daisydiskapp.com/
+
+Q: 큰 폴더는 지워도 되나요?
+A: 크기만으로 판단할 수 없어요. 휴지통을 비우기 전 원본과 백업을 확인하세요.
+
+Q: 가격은 달라질 수 있나요?
+A: 링크된 판매처의 예시입니다. 결제 전 국가, 기기, 청구 주기와 갱신 가격을 확인하세요.
+
+#### Japanese: CleanMyMac・DaisyDiskの代替とMac用DiskSweep
+
+開発中のmacOS用DiskSweepはRustで走査し、Macからファイル情報を送信せずにツリーマップで大きなフォルダを確認できます。
+
+- 容量マップ: ツリーマップと開発ツールのキャッシュの場所を確認します。 (DaisyDiskは容量を可視化します。共有データの集計方法を確認します。)
+- ライセンス: 広告なしの買い切りを予定しています。 (CleanMyMacには年額と月額のプランがあります。)
+- 提供状況: DiskSweepはリリース準備中で、まだストアにありません。 (お使いの端末と地域で入手できますか？)
+
+**開発キャッシュの確認**
+初期動作はプレビューです。パスを確認し、関連ツールを閉じて再作成可能なものだけを選びます。確定分はmacOSのゴミ箱に移します。
+
+https://macpaw.com/store/cleanmymac · https://daisydiskapp.com/
+
+Q: 大きなフォルダは削除できますか？
+A: 容量だけでは判断できません。ゴミ箱を空にする前に原本とバックアップを確認してください。
+
+Q: 料金は変わりますか？
+A: リンク先の掲載例です。購入前に国、端末、請求周期、更新料金を確認してください。
+
+### After Centriq — Under My Roof and offline inventory with KeepSafe
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/centriq-under-my-roof-offline-home-inventory-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/centriq-under-my-roof-offline-home-inventory-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/centriq-under-my-roof-offline-home-inventory-alternative/
+
+#### English: After Centriq — Under My Roof and offline inventory with KeepSafe
+
+Start with a receipt and the serial number on one appliance. Check whether you can find both when you need a repair and whether you can keep a separate copy.
+
+- Appliances: KeepSafe stores serial numbers and warranty dates offline. (Under My Roof allows 10 items in its free trial.)
+- Maintenance: Keep filter replacement dates with each appliance. (Can you retrieve records offline after changing devices?)
+- Availability: KeepSafe is in pre-release and not yet in app stores. (Is it available for your device and region?)
+
+**Preserve the originals**
+Following Centriq’s shutdown, start from copies you already have. Keep original receipts and exports in a separate, backed-up location.
+
+https://dib.io/blog/centriq-shutting-down-alternative · https://binaryformations.com/support/under-my-roof-faq/
+
+Q: Can KeepSafe recover a closed account?
+A: No. The local inventory cannot retrieve missing Centriq records. Verify any migration format before switching.
+
+#### Korean: Centriq 종료 후 Under My Roof와 오프라인 자산 관리 KeepSafe 비교
+
+영수증과 가전 한 대의 일련번호로 시작하세요. 수리할 때 둘 다 찾을 수 있는지, 별도 사본을 보관할 수 있는지 확인하세요.
+
+- 가전: KeepSafe는 일련번호와 보증 만료일을 기기에 저장해요. (Under My Roof는 무료 체험에서 항목 10개를 허용해요.)
+- 관리: 가전별 필터 교체일을 함께 관리해요. (기기를 바꿔도 오프라인 기록을 복원할 수 있나요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**원본 보관**
+Centriq 종료 후에는 이미 보관한 사본부터 확인하세요. 영수증과 내보낸 원본은 별도로 백업해 두세요.
+
+https://dib.io/blog/centriq-shutting-down-alternative · https://binaryformations.com/support/under-my-roof-faq/
+
+Q: 종료된 계정을 복구할 수 있나요?
+A: 아니요. 누락된 Centriq 기록을 가져올 수 없어요. 전환 전에 이전 가능한 형식을 확인하세요.
+
+#### Japanese: Centriq終了後の家財管理にUnder My RoofとKeepSafeを比較
+
+領収書と家電1台の製造番号から始めます。修理時に両方が見つかるか、別のコピーを保管できるかを確認します。
+
+- 家電: KeepSafeは製造番号と保証期限を端末に保存します。 (Under My Roofの無料試用は10件までです。)
+- 手入れ: 家電ごとにフィルター交換日を管理します。 (機種変更後にオフライン記録を復元できますか？)
+- 提供状況: KeepSafeはリリース準備中で、まだストアにありません。 (お使いの端末と地域で入手できますか？)
+
+**原本の保管**
+Centriq終了後は手元のコピーから確認します。領収書や書き出した原本は別の場所にもバックアップしてください。
+
+https://dib.io/blog/centriq-shutting-down-alternative · https://binaryformations.com/support/under-my-roof-faq/
+
+Q: 終了したアカウントを復元できますか？
+A: いいえ。失われたCentriqの記録は取得できません。移行前に対応形式を確認してください。
+
+### Offline alternatives to Debt Payoff Planner, Toggl and Paprika 4
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/debt-payoff-toggl-paprika-offline-utility-alternatives/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/debt-payoff-toggl-paprika-offline-utility-alternatives/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/debt-payoff-toggl-paprika-offline-utility-alternatives/
+
+#### English: Offline alternatives to Debt Payoff Planner, Toggl and Paprika 4
+
+Choose by the result you need today. The three calculators work independently and require no account. The corresponding offline apps are in development.
+
+- Debt Payoff Planner: DebtSnow compares two payoff orders with no bank login. (Compare payoff dates using identical minimums.)
+- Toggl Track: TimeBill focuses on individual time entries and billable rounding. (Check Toggl plan terms for team reporting.)
+- Paprika 4: BakeScale rescales dough from available flour. (Check Paprika 4 if you need cross-platform recipe management.)
+- Availability: All three apps are in development. The three web tools are available now. (Is it available for your device and region?)
+
+**Three checks you can repeat**
+Try a fixed monthly debt budget, a 7-minute session rounded to 6-minute blocks, or a 500 g flour recipe with 350 g available. The last two yield 12 minutes and a 0.7 multiplier.
+
+https://www.debtpayoffplanner.com/about-us/ · https://community.toggl.com/t/overview-of-reports-in-the-track-webapp/51 · https://paprikaapp.com/news/2026/11/06/paprika-4-is-now-available-for-all-users/
+
+Q: Do the calculators send payments or invoices?
+A: No. They return estimates only. Save your results separately before leaving.
+
+#### Korean: Debt Payoff Planner·Toggl·Paprika 4 오프라인 대안 3종
+
+오늘 필요한 결과부터 고르세요. 세 계산기는 각각 가입 없이 이용할 수 있어요. 연결된 오프라인 앱은 출시 준비 중입니다.
+
+- Debt Payoff Planner: DebtSnow는 은행 로그인 없이 두 상환 순서를 비교해요. (같은 최소 납입액으로 완납월을 비교하세요.)
+- Toggl Track: TimeBill은 개인별 작업 시간과 청구 올림에 집중해요. (팀 리포트가 필요하면 Toggl 요금제를 확인하세요.)
+- Paprika 4: BakeScale은 보유한 밀가루로 반죽량을 역산해요. (여러 기기에서 레시피를 관리한다면 Paprika 4를 확인하세요.)
+- 이용 가능 여부: 세 앱은 출시 준비 중이며 웹 도구 세 가지는 지금 이용할 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**직접 비교할 세 가지**
+고정 월 예산으로 상환 방식을 비교해 보세요. 7분 작업은 6분 단위 올림 시 12분, 밀가루 500g 레시피에 350g만 있으면 배율은 0.7이에요.
+
+https://www.debtpayoffplanner.com/about-us/ · https://community.toggl.com/t/overview-of-reports-in-the-track-webapp/51 · https://paprikaapp.com/news/2026/11/06/paprika-4-is-now-available-for-all-users/
+
+Q: 결제나 청구서 발송도 하나요?
+A: 아니요. 계산 결과만 보여 줍니다. 나가기 전에 결과를 따로 보관하세요.
+
+#### Japanese: Debt Payoff Planner・Toggl・Paprika 4のオフライン代替3選
+
+今日必要な結果から選んでください。計算機はそれぞれ登録不要です。対応するオフラインアプリは開発中です。
+
+- Debt Payoff Planner: DebtSnowは銀行ログインなしで返済順を比較します。 (最低返済額をそろえて完済月を比べます。)
+- Toggl Track: TimeBillは個人の作業記録と請求単位の切り上げに特化します。 (チーム集計にはTogglのプランを確認します。)
+- Paprika 4: BakeScaleは手元の粉量から生地を換算します。 (複数の環境でレシピを管理するならPaprika 4を確認します。)
+- 提供状況: 3アプリは開発中です。Webツールは3種類とも今すぐ利用できます。 (お使いの端末と地域で入手できますか？)
+
+**試せる三つの計算**
+月予算を固定して返済方法を比べます。7分の作業は6分単位なら12分、粉500gのレシピで350gしかなければ倍率は0.7です。
+
+https://www.debtpayoffplanner.com/about-us/ · https://community.toggl.com/t/overview-of-reports-in-the-track-webapp/51 · https://paprikaapp.com/news/2026/11/06/paprika-4-is-now-available-for-all-users/
+
+Q: 支払いや請求書送付もできますか？
+A: いいえ。試算のみです。閉じる前に結果を別途保存してください。
+
 Product names of other apps are trademarks of their respective owners; SANDA is not affiliated with them.
 
-## SANDA app directory (38)
+## SANDA app directory (50)
 
 ### FastWell
 
@@ -3186,3 +3958,95 @@ Product names of other apps are trademarks of their respective owners; SANDA is 
 - Status: Pre-release · not yet in app stores
 - Official page: EN https://sanda-kr.github.io/homepage/en/apps/pagepace/ · KO https://sanda-kr.github.io/homepage/apps/pagepace/ · JA https://sanda-kr.github.io/homepage/ja/apps/pagepace/
 - Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/book-reading-speed-eta-calculator/
+
+### HydroCup
+
+- Category: Hydration & caffeine
+- Summary: Log drinks offline and see an estimate of caffeine remaining at bedtime.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/hydrocup/ · KO https://sanda-kr.github.io/homepage/apps/hydrocup/ · JA https://sanda-kr.github.io/homepage/ja/apps/hydrocup/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/caffeine-halflife-hydration-calculator/
+
+### BrewRatio
+
+- Category: Coffee brewing
+- Summary: Time each pour and keep grind settings and tasting notes by bean.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/brewratio/ · KO https://sanda-kr.github.io/homepage/apps/brewratio/ · JA https://sanda-kr.github.io/homepage/ja/apps/brewratio/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/coffee-brew-ratio-calculator/
+
+### PackGram
+
+- Category: Backpacking
+- Summary: Build a gear locker and separate base weight from worn items and supplies.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/packgram/ · KO https://sanda-kr.github.io/homepage/apps/packgram/ · JA https://sanda-kr.github.io/homepage/ja/apps/packgram/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/ultralight-pack-weight-calculator/
+
+### DebtSnow
+
+- Category: Debt planning
+- Summary: Compare repayment plans offline without a bank login. Estimates only.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/debtsnow/ · KO https://sanda-kr.github.io/homepage/apps/debtsnow/ · JA https://sanda-kr.github.io/homepage/ja/apps/debtsnow/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/debt-snowball-avalanche-calculator/
+
+### TimeBill
+
+- Category: Billable time
+- Summary: Track client work, round each session and export timesheets.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/timebill/ · KO https://sanda-kr.github.io/homepage/apps/timebill/ · JA https://sanda-kr.github.io/homepage/ja/apps/timebill/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/billable-hours-rounding-calculator/
+
+### BakeScale
+
+- Category: Recipe scaling
+- Summary: Scale a recipe from one ingredient and include starter flour and water in hydration.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/bakescale/ · KO https://sanda-kr.github.io/homepage/apps/bakescale/ · JA https://sanda-kr.github.io/homepage/ja/apps/bakescale/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/bakers-percentage-recipe-scaler/
+
+### LinkGuard
+
+- Category: Link privacy
+- Summary: Inspect QR links, filter tracking keys and remove GPS metadata from photos locally.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/linkguard/ · KO https://sanda-kr.github.io/homepage/apps/linkguard/ · JA https://sanda-kr.github.io/homepage/ja/apps/linkguard/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/url-phishing-tracker-cleaner/
+
+### FrameLab
+
+- Category: Gaming measurements
+- Summary: Measure frame times and reaction time and convert mouse sensitivity between games.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/framelab/ · KO https://sanda-kr.github.io/homepage/apps/framelab/ · JA https://sanda-kr.github.io/homepage/ja/apps/framelab/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/game-edpi-cm360-converter/
+
+### AcheMap
+
+- Category: Headache diary
+- Summary: Start a low-glare entry with one tap and record pain locations for a visit. No diagnosis.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/achemap/ · KO https://sanda-kr.github.io/homepage/apps/achemap/ · JA https://sanda-kr.github.io/homepage/ja/apps/achemap/
+
+### CleanSwipe
+
+- Category: Photo cleanup
+- Summary: Review duplicate photos and videos on device before sending selections to the system trash.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/cleanswipe/ · KO https://sanda-kr.github.io/homepage/apps/cleanswipe/ · JA https://sanda-kr.github.io/homepage/ja/apps/cleanswipe/
+
+### DiskSweep
+
+- Category: macOS storage
+- Summary: Map disk usage locally on a Mac and preview developer caches before moving them to Trash.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/disksweep/ · KO https://sanda-kr.github.io/homepage/apps/disksweep/ · JA https://sanda-kr.github.io/homepage/ja/apps/disksweep/
+
+### KeepSafe
+
+- Category: Home inventory
+- Summary: Keep appliance serial numbers, warranty dates and filter schedules offline.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/keepsafe/ · KO https://sanda-kr.github.io/homepage/apps/keepsafe/ · JA https://sanda-kr.github.io/homepage/ja/apps/keepsafe/
