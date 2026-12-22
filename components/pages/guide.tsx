@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, ArrowUpRight, ChevronRight, Info } from "lucide-react";
+import { AppCta } from "@/components/AppCta";
+import { Sources } from "@/components/Sources";
+import { ArrowRight, ChevronRight, Info } from "lucide-react";
 import { GUIDES, guideBySlug } from "@/lib/alternatives";
 import { appBySlug } from "@/lib/apps";
 import { toolBySlug } from "@/lib/tools";
@@ -22,8 +24,9 @@ export async function guideMetadata(locale: Locale, { params }: SlugProps) {
 export async function GuidePage({ locale, params }: SlugProps & { locale: Locale }) {
   const guide = guideBySlug((await params).slug);
   if (!guide) notFound();
-  const app = appBySlug(guide.app);
-  const tool = guide.tool ? toolBySlug(guide.tool) : undefined;
+  const apps = [appBySlug(guide.app), ...(guide.companion ? [appBySlug(guide.companion.app)] : [])];
+  const appNames = apps.map(a=>a.name[locale]).join(" & ");
+  const tools = [guide.tool, guide.companion?.tool].flatMap(slug=>slug ? toolBySlug(slug) ?? [] : []);
   const path = `/alternatives/${guide.slug}/`;
   const url = absoluteUrl(localePath(locale, path));
   const faq = guide.faq.map(f => ({ q: f.q[locale], a: f.a[locale] }));
@@ -41,10 +44,11 @@ export async function GuidePage({ locale, params }: SlugProps & { locale: Locale
         dateModified: "2026-12-22",
         author: ORG,
         publisher: ORG,
-        about: { "@id": appPageUrl(locale, app.slug) + "#app" },
-        ...(tool && { mentions: { "@id": absoluteUrl(localePath(locale, `/tools/${tool.slug}/`)) + "#tool" } }),
+        about: apps.map(app=>({ "@id": appPageUrl(locale, app.slug) + "#app" })),
+        citation: guide.sources && Object.values(guide.sources),
+        mentions: tools.map(tool=>({ "@id": absoluteUrl(localePath(locale, `/tools/${tool.slug}/`)) + "#tool" })),
       },
-      {
+      ...apps.map(app=>({
         "@type": "SoftwareApplication",
         "@id": appPageUrl(locale, app.slug) + "#app",
         name: app.name[locale],
@@ -52,15 +56,15 @@ export async function GuidePage({ locale, params }: SlugProps & { locale: Locale
         description: app.summary[locale],
         operatingSystem: "Android, iOS",
         publisher: ORG,
-      },
-      ...(tool ? [{
+      })),
+      ...tools.map(tool=>({
         "@type": "WebApplication",
         "@id": absoluteUrl(localePath(locale, `/tools/${tool.slug}/`)) + "#tool",
         name: tool.name[locale],
         description: tool.description[locale],
         url: absoluteUrl(localePath(locale, `/tools/${tool.slug}/`)),
         inLanguage: locale, operatingSystem: "Any (web browser)", isAccessibleForFree: true, publisher: ORG,
-      }] : []),
+      })),
       faqPage(faq),
       breadcrumb(locale, [{ name: UI.home[locale], path: "/" }, { name: UI.navGuides[locale], path: "/#guides" }, { name: guide.title[locale], path }]),
     ],
@@ -77,7 +81,7 @@ export async function GuidePage({ locale, params }: SlugProps & { locale: Locale
           </ol>
         </nav>
         <header className="page-head">
-          <span className="tag">{app.name[locale]} · {app.category[locale]}</span>
+          <span className="tag">{appNames} · {apps.map(app => app.category[locale]).join(" / ")}</span>
           <h1 style={{ marginTop: 12 }}>{guide.title[locale]}</h1>
           <p>{guide.lead[locale]}</p>
         </header>
@@ -86,7 +90,7 @@ export async function GuidePage({ locale, params }: SlugProps & { locale: Locale
           <div className="table-wrap">
             <table>
               <thead>
-                <tr><th scope="col">{UI.compare[locale]}</th><th scope="col">{app.name[locale]}</th><th scope="col">{UI.colCheck[locale]}</th></tr>
+                <tr><th scope="col">{UI.compare[locale]}</th><th scope="col">{appNames}</th><th scope="col">{UI.colCheck[locale]}</th></tr>
               </thead>
               <tbody>
                 {guide.rows.map((r, i) => (
@@ -99,6 +103,7 @@ export async function GuidePage({ locale, params }: SlugProps & { locale: Locale
         <div className="tool-layout" style={{ marginTop: 32 }}>
           <div className="prose">
             {guide.sections.map((s, i) => <section key={i}><h2>{s.h[locale]}</h2><p>{s.p[locale]}</p></section>)}
+            <Sources sources={guide.sources} locale={locale}/>
             <section className="section" aria-labelledby="faq-h">
               <h2 id="faq-h" style={{ marginBottom: 16 }}>{UI.faq[locale]}</h2>
               <div className="faq">
@@ -107,21 +112,15 @@ export async function GuidePage({ locale, params }: SlugProps & { locale: Locale
             </section>
           </div>
           <div className="tool-aside" style={{ display: "grid", gap: 14 }}>
-            {tool ? (
-              <Link className="card" href={localePath(locale, `/tools/${tool.slug}/`)}>
+            {tools.map(tool=>(
+              <Link key={tool.slug} className="card" href={localePath(locale, `/tools/${tool.slug}/`)}>
                 <span className="kicker">{UI.tryTool[locale]}</span>
                 <h3>{tool.name[locale]}</h3>
                 <p>{tool.description[locale]}</p>
                 <span className="more">{UI.tryTool[locale]} <ArrowRight size={15} aria-hidden="true" /></span>
               </Link>
-            ) : null}
-            <aside className="cta" aria-label={app.name[locale]}>
-              <span className="kicker">{UI.ctaKicker[locale]}</span>
-              <h2>{app.name[locale]}</h2>
-              <p>{app.summary[locale]}</p>
-              <a className="btn" href={appPageUrl(locale, app.slug)}>{UI.ctaButton[locale]} <ArrowUpRight size={17} aria-hidden="true" /></a>
-              <p className="status">{UI.status[locale]}: {app.status[locale]}</p>
-            </aside>
+            ))}
+            <AppCta slugs={apps.map(a=>a.slug)} locale={locale}/>
           </div>
         </div>
         <p className="note"><Info size={16} aria-hidden="true" />{UI.trademark[locale]}</p>

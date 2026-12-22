@@ -246,3 +246,16 @@ tbody th[scope="row"] { min-width: 92px; width: 20%; }
 .breakdown .meter { margin-top: 8px; font-size: 14px; }
 .breakdown meter { width: 100%; }
 .breakdown meter::-webkit-meter-optimum-value { background: var(--indigo); }
+
+.breath-dial { position: relative; width: min(100%, 260px); aspect-ratio: 1; margin: 24px auto; display: grid; place-content: center; text-align: center; border-radius: 50%; border: 1px solid var(--line); color: var(--indigo-strong); font-size: 22px; isolation: isolate; font-variant-numeric: tabular-nums; }
+.breath-dial span { position: absolute; inset: 0; border-radius: 50%; background: var(--indigo-soft); border: 3px solid var(--indigo); z-index: -1; }
+@media (prefers-reduced-motion: reduce) { .breath-dial span { transform: none !important; } }
+
+.sources { margin-top: 24px; font-size: 15px; overflow-wrap: anywhere; }
+.sources ul { padding-inline-start: 20px; }
+.sources li { margin-top: 8px; }
+@media (max-width: 560px) {
+  .table-wrap table { table-layout: fixed; overflow-wrap: anywhere; }
+  .table-wrap th, .table-wrap td { padding: 10px 6px; font-size: 14px; }
+  .table-wrap th:first-child { width: 24%; }
+}

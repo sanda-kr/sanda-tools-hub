@@ -1,6 +1,16 @@
-import { Fuel, Grid3X3, ScanBarcode, TimerReset, Radar, Shirt, TriangleRight, CalendarClock, AudioLines, CalendarHeart, Luggage, Medal, Moon, PiggyBank, Pill, Timer, Users, Volume2, type LucideIcon } from "lucide-react";
+import { Baby, PawPrint, Wind, Utensils, Dumbbell, Brain, Receipt, HeartPulse, Sprout, BookOpen, Fuel, Grid3X3, ScanBarcode, TimerReset, Radar, Shirt, TriangleRight, CalendarClock, AudioLines, CalendarHeart, Luggage, Medal, Moon, PiggyBank, Pill, Timer, Users, Volume2, type LucideIcon } from "lucide-react";
 
 export const TOOL_ICONS: Record<string, LucideIcon> = {
+  "baby-wake-window-calculator": Baby,
+  "pet-food-rer-calculator": PawPrint,
+  "box-breathing-pacer": Wind,
+  "tdee-macro-calculator": Utensils,
+  "barbell-plate-1rm-calculator": Dumbbell,
+  "spaced-repetition-exam-planner": Brain,
+  "freelance-invoice-tax-calculator": Receipt,
+  "blood-pressure-map-checker": HeartPulse,
+  "plant-watering-schedule-calculator": Sprout,
+  "book-reading-speed-eta-calculator": BookOpen,
   "fasting-calculator": Timer,
   "pill-refill-calculator": Pill,
   "tuner-tone-metronome": AudioLines,

@@ -11,6 +11,7 @@ import { Shell } from "@/components/Shell";
 import { JsonLd } from "@/components/JsonLd";
 import { ToolIcon } from "@/components/icons";
 import { ToolWidget } from "@/components/tools";
+import { Sources } from "@/components/Sources";
 import { AppCta } from "@/components/AppCta";
 
 export type SlugProps = { params: Promise<{ slug: string }> };
@@ -33,7 +34,7 @@ export async function ToolPage({ locale, params }: SlugProps & { locale: Locale 
   const path = `/tools/${tool.slug}/`;
   const url = absoluteUrl(localePath(locale, path));
   const faq = tool.faq.map(f => ({ q: f.q[locale], a: f.a[locale] }));
-  const guide = GUIDES.find(g => g.tool === tool.slug);
+  const guide = GUIDES.find(g => g.tool === tool.slug || g.companion?.tool === tool.slug);
   const related = TOOLS.filter(t => t.slug !== tool.slug && (t.category === tool.category || t.apps.some(a => tool.apps.includes(a)))).slice(0, 3);
   const extra = TOOLS.filter(t => t.slug !== tool.slug && !related.includes(t)).slice(0, 3 - Math.min(3, related.length));
   const data = {
@@ -101,6 +102,7 @@ export async function ToolPage({ locale, params }: SlugProps & { locale: Locale 
         <section className="section" aria-labelledby="howto-h">
           <h2 id="howto-h" style={{ marginBottom: 16 }}>{UI.howToUse[locale]}</h2>
           <ol className="steps">{tool.steps.map((s, i) => <li key={i}>{s[locale]}</li>)}</ol>
+          <Sources sources={tool.sources} locale={locale}/>
         </section>
         <section className="section" aria-labelledby="faq-h" style={{ paddingTop: 8 }}>
           <h2 id="faq-h" style={{ marginBottom: 16 }}>{UI.faq[locale]}</h2>
