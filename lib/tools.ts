@@ -535,6 +535,143 @@ export const TOOLS: ToolMeta[] = [
       { q: t("Is my income stored?", "입력한 소득이 저장되나요?", "入力した収入は保存されますか？"), a: PRIVATE },
     ],
   },
+  {
+    slug: "fuel-ev-cost-calculator",
+    apps: ["milevault"],
+    category: "travel",
+    name: t("Fuel vs EV trip cost", "연비·전기차 주행 비용", "燃費とEV走行費"),
+    title: t("Fuel and EV cost calculator with km/L, MPG and L/100 km", "연비 변환과 전기차 주행 비용 계산기", "燃費換算と電気自動車の走行費計算機"),
+    description: t("Convert US MPG, km/L and L/100 km and compare fuel and charging costs over the same distance using km/kWh.", "미국 MPG, km/L, L/100km를 변환하고 같은 거리에서 연료비와 전기차 충전비를 전비 기준으로 비교해요.", "米国MPG、km/L、L/100kmを換算し、同じ距離の燃料代と電費に基づく充電代を比較します。"),
+    intro: t("Use one currency for both prices. A positive difference means electricity costs less on this trip.", "두 단가는 같은 통화로 입력하세요. 차액이 양수이면 이 구간은 전기차 충전비가 더 저렴해요.", "単価の通貨は統一してください。差額が正ならこの区間では充電代の方が安くなります。"),
+    steps: [
+      t("Choose the fuel unit and enter your observed economy.", "연비 단위와 실측값을 입력하세요.", "燃費の単位を選び実測値を入力します。"),
+      t("Set the distance, fuel price, EV efficiency and power tariff.", "거리, 기름값, 전비와 전기 요금을 입력하세요.", "距離、燃料単価、電費と電力単価を入力します。"),
+    ],
+    faq: [
+      { q: t("Which gallon is used?", "어떤 갤런 기준인가요?", "ガロンの基準は？"), a: t("One US gallon is about 3.785 litres. Divide 100 by the km/L reading for L/100 km.", "미국 갤런은 약 3.785L예요. 100을 연비(km/L)로 나누면 L/100km가 됩니다.", "米ガロンは約3.785 Lです。100をkm/Lで割るとL/100kmになります。") },
+      { q: t("Are charging losses included?", "충전 손실도 반영하나요?", "充電ロスは含まれますか？"), a: t("Only if your km/kWh uses energy billed at the charger. Fixed fees are excluded.", "충전기 청구 전력량으로 구한 전비라면 포함돼요. 기본료는 제외합니다.", "充電器の請求電力量で電費を求めた場合のみ含みます。基本料金は除きます。") },
+    ],
+  },
+  {
+    slug: "quit-habit-savings-calculator",
+    apps: ["streakgrid"],
+    category: "life",
+    name: t("Habit savings", "습관 절약액", "習慣の節約額"),
+    title: t("Quit smoking, alcohol or coffee savings and compound growth calculator", "금연·금주·커피·배달 절약액과 복리 계산기", "禁煙・禁酒・コーヒーの節約額と複利計算機"),
+    description: t("Compare cash saved by skipping cigarettes, alcohol, coffee or delivery with a hypothetical daily investment over any number of days up to 100 years.", "담배·술·커피·배달을 줄여 모은 현금과 매일 복리로 투자했다고 가정한 금액을 기간별로 비교해요.", "たばこ、お酒、コーヒー、宅配を減らした節約額と、毎日積み立てた場合の複利運用額を期間別に比べます。"),
+    intro: t("Count only purchases you plan to skip. Use your own prices throughout.", "실제로 줄일 횟수만 세고 평소 지출액을 넣어 보세요.", "減らす予定の回数と普段の金額を入力してください。"),
+    steps: [
+      t("Enter the cost per purchase and how many you skip each week.", "한 번 쓰는 금액과 매주 줄일 횟수를 정하세요.", "1回の金額と週に減らす回数を決めます。"),
+      t("Choose a period and vary the annual return to compare outcomes.", "기간과 가정 수익률을 바꾸며 결과를 비교하세요.", "期間と想定年利を変えて比較します。"),
+    ],
+    faq: [
+      { q: t("How is interest applied?", "복리는 어떻게 계산하나요?", "複利の計算方法は？"), a: t("Weekly savings are spread evenly over seven days and deposited at day-end. The effective yearly rate uses a 365-day year.", "주간 절약액을 7로 나눠 매일 하루가 끝날 때 넣고 연 실효수익률을 365일 기준 일 수익률로 바꿔요.", "週の節約額を7等分し、毎日の終わりに積み立てます。実効年利を365日基準の日利に換算します。") },
+      { q: t("Can the balance fall below cash saved?", "원금보다 줄어들 수도 있나요?", "元本を下回る場合は？"), a: t("Yes. Try a negative rate. This illustration excludes fees and tax and makes no forecast.", "음수 수익률을 넣어 보세요. 세금·수수료를 뺀 가정이며 실제 수익을 예측하지 않아요.", "マイナスの年利を試せます。税と手数料を除いた試算で、予測ではありません。") },
+    ],
+  },
+  {
+    slug: "barcode-qr-generator",
+    apps: ["passdeck"],
+    category: "life",
+    name: t("Barcode and QR generator", "바코드·QR 생성기", "バーコード・QR生成"),
+    title: t("Offline Code 128, EAN-13 and QR generator with SVG download", "오프라인 Code 128·EAN-13 바코드와 QR 생성기", "オフラインのCode 128・EAN-13・QR生成とSVG保存"),
+    description: t("Create vector barcodes and QR codes locally, calculate or validate an EAN-13 check digit and save a scalable SVG.", "브라우저에서 벡터 바코드와 QR을 만들고 EAN-13 검증 숫자를 계산하거나 확인한 뒤 SVG로 저장해요.", "ブラウザでバーコードとQRを生成し、EAN-13の検査数字を計算・確認してSVGで保存できます。"),
+    intro: t("After loading, the encoder works offline. The SVG contains the data you enter.", "페이지를 불러온 뒤에는 오프라인으로 생성합니다. SVG에는 입력 정보가 담겨요.", "読み込み後はオフラインで生成できます。SVGには入力内容が含まれます。"),
+    steps: [
+      t("Choose the original format and preserve leading zeros.", "원본 형식을 선택하고 맨 앞의 0도 입력하세요.", "元の形式を選び、先頭の0も入力します。"),
+      t("Save the SVG with its white border and test it on your scanner.", "흰 여백을 유지한 채 저장하고 스캐너로 확인하세요.", "白い余白ごと保存して読み取りを試します。"),
+    ],
+    faq: [
+      { q: t("Why enter only 12 digits?", "왜 12자리만 넣어도 되나요?", "12桁でよい理由は？"), a: t("EAN-13 uses alternating weights of 1 and 3. The last digit brings the sum to a multiple of ten. A full 13-digit input is checked.", "EAN-13은 1과 3을 번갈아 곱한 합이 10의 배수가 되도록 끝자리를 붙여요. 13자리는 검증합니다.", "EAN-13は1と3を交互に掛けた合計が10の倍数になる末尾を付けます。13桁なら検証します。") },
+      { q: t("Which format accepts Korean and Japanese?", "한글과 일본어는 어떤 형식으로 만드나요?", "日本語や韓国語に使える形式は？"), a: t("Choose QR for Unicode. Code 128 here accepts printable ASCII. A generated code does not issue a membership or register a product.", "유니코드는 QR을 쓰세요. 여기서 Code 128은 인쇄 가능한 ASCII만 받아요. 코드 생성으로 회원권 발급이나 상품 등록이 되지는 않아요.", "UnicodeにはQRを選びます。ここでのCode 128は印字可能なASCII用です。会員証発行や商品登録は行いません。") },
+    ],
+  },
+  {
+    slug: "tabata-hiit-timer",
+    apps: ["tempohiit"],
+    category: "health",
+    name: t("Tabata and HIIT timer", "타바타·HIIT 타이머", "タバタ・HIITタイマー"),
+    title: t("Tabata 20/10 × 8, HIIT and boxing interval timer with sound", "타바타 20초·10초 8세트와 HIIT·복싱 인터벌 타이머", "タバタ20秒・10秒×8回とHIIT・ボクシングの音声タイマー"),
+    description: t("Run timed work and rest rounds with start and finish bells, a three-second countdown and adjustable boxing and HIIT presets.", "운동·휴식 시간을 바꾸고 시작·종료 벨과 3초 카운트다운으로 타바타·복싱·HIIT 라운드를 진행하세요.", "運動と休憩の時間を調整し、開始・終了ベルと3秒のカウント音でタバタ、ボクシング、HIITを進めます。"),
+    intro: t("Start with a preset or enter seconds and rounds. The final rest counts toward total time.", "프리셋을 고르거나 초와 횟수를 입력하세요. 마지막 휴식도 전체 시간에 들어가요.", "プリセットを選ぶか秒数と回数を入力します。最後の休憩も総時間に含みます。"),
+    steps: [
+      t("Set the volume on your device and press Start.", "기기 음량을 확인하고 시작을 누르세요.", "端末の音量を確認して開始します。"),
+      t("Pause between efforts or reset to edit the routine.", "잠시 멈췄다 재개하거나 초기화 후 설정을 바꾸세요.", "一時停止と再開ができます。変更するにはリセットします。"),
+    ],
+    faq: [
+      { q: t("How long is the Tabata preset?", "기본 타바타는 몇 분인가요?", "タバタの初期設定は何分？"), a: t("Eight rounds of 20 seconds on and 10 seconds off total four minutes.", "운동 20초와 휴식 10초를 8회 반복해 4분입니다.", "運動20秒と休憩10秒を8回繰り返し、合計4分です。") },
+      { q: t("Why did I miss a beep?", "소리가 빠지는 이유는 뭔가요?", "音が抜ける理由は？"), a: t("Background tabs can be throttled. Keep the screen awake and check site sound permissions.", "백그라운드에서는 브라우저가 동작을 제한할 수 있어요. 화면을 켜고 사이트 소리 권한을 확인하세요.", "裏のタブは処理が制限される場合があります。画面を点灯し、音声の許可を確認してください。") },
+    ],
+  },
+  {
+    slug: "subscription-burn-calculator",
+    apps: ["subradar"],
+    category: "money",
+    name: t("Subscription costs", "구독 고정비", "サブスク固定費"),
+    title: t("Subscription burn calculator for monthly, annual and five-year costs", "월·연·5년 구독료와 해지 절약액 계산기", "月額・年額・5年分のサブスク費用と解約効果の計算機"),
+    description: t("Convert recurring bills into one currency and see how much cancelling selected plans would save each month and year.", "여러 통화의 정기 결제를 한 통화로 합산하고 선택한 구독 해지 시 월·연 절약액을 확인해요.", "複数通貨の定期支払いを一つの通貨に換算し、選んだ契約の解約による月間・年間節約額を確認します。"),
+    intro: t("Compare recurring costs at fixed prices and exchange rates. Annual bills are spread over 12 months.", "요금과 환율이 일정하다고 가정해요. 연간 결제는 12개월로 나눕니다.", "料金とレートを固定し、年払いは12か月に分けて比較します。"),
+    steps: [
+      t("Add each plan and enter the amount charged per billing period.", "구독별 결제 주기와 한 번에 청구되는 금액을 입력하세요.", "各契約の支払い周期と1回の請求額を入力します。"),
+      t("Mark plans to simulate cancelling them. Remove the examples first.", "예시를 지우고 해지할 항목에 표시하세요.", "例を削除し、解約を検討する項目に印を付けます。"),
+    ],
+    faq: [
+      { q: t("Where do rates come from?", "어떤 환율을 쓰나요?", "どのレートを使いますか？"), a: t("Enter the value of one billed currency unit in your report currency. Rates are never fetched.", "결제 통화 1단위에 해당하는 합산 통화 금액을 직접 입력하세요. 환율을 조회하지 않아요.", "支払通貨1単位に対する集計通貨の額を入力します。自動取得はしません。") },
+      { q: t("Does this cancel my plan?", "실제로 해지되나요?", "実際に解約されますか？"), a: t("No. This estimates future savings only. Check renewal dates and refund terms with each provider.", "아니요. 향후 절약액만 추산해요. 갱신일과 환불 조건은 각 서비스에서 확인하세요.", "いいえ。将来の節約額の試算です。更新日や返金条件は各サービスでご確認ください。") },
+    ],
+  },
+  {
+    slug: "shoe-clothing-size-converter",
+    apps: ["unitcraft"],
+    category: "travel",
+    name: t("Shoe and clothing sizes", "신발·의류 사이즈 변환", "靴・服のサイズ換算"),
+    title: t("International shoe and clothing size converter with tip and VAT calculator", "해외 신발·의류 사이즈 변환과 여행 팁·부가세 계산기", "海外の靴・服サイズ換算とチップ・消費税計算機"),
+    description: t("Compare US, UK, EU, JP, KR and cm sizes for shoes, tops and bottoms, then check a travel bill with VAT and tip.", "신발과 상·하의의 미국·영국·유럽·일본·한국 사이즈와 cm를 비교하고 여행 중 팁과 부가세를 계산해요.", "靴・トップス・ボトムスの米英欧日韓サイズとcmを比較し、旅行中のチップとVATも計算します。"),
+    intro: t("Choose an item before converting. The separate bill calculator accepts tax-inclusive or tax-exclusive prices.", "품목부터 고르세요. 별도 경비 계산에는 세금 포함 또는 별도 가격을 넣을 수 있어요.", "まず種類を選びます。別の会計欄では税込と税抜の両方に対応します。"),
+    steps: [
+      t("Select the size system and a label from your item.", "제품에 적힌 국가와 사이즈를 고르세요.", "商品の規格と表記を選びます。"),
+      t("Compare all matching rows and check the brand chart.", "일치하는 행을 모두 보고 브랜드 표와 대조하세요.", "該当するすべての行をブランド表と照合します。"),
+    ],
+    faq: [
+      { q: t("Why are there several matches?", "결과가 여러 개인 이유는요?", "候補が複数ある理由は？"), a: t("One label can cover two measurement ranges. Shoe cm is a nominal size and may differ from measured foot length.", "한 표기가 여러 실측 구간에 걸칠 수 있어요. 신발 cm는 표기 치수라 실제 발 길이와 다를 수 있어요.", "一つの表記が複数の範囲に当たる場合があります。靴のcm表示は実際の足長と異なることがあります。") },
+      { q: t("What is the tip based on?", "팁은 어떤 금액 기준인가요?", "チップの基準は？"), a: t("Both tip and VAT use the pre-tax amount. For an inclusive price, divide by one plus the VAT rate first.", "팁과 부가세 모두 세전 금액 기준입니다. 세금 포함가는 먼저 1에 세율을 더한 값으로 나눠요.", "どちらも税抜金額が基準です。税込なら最初に1に税率を加えた値で割ります。") },
+    ],
+  },
+  {
+    slug: "slope-pitch-calculator",
+    apps: ["levelkit"],
+    category: "life",
+    name: t("Slope and roof pitch", "경사도·지붕 기울기", "勾配と屋根の傾斜"),
+    title: t("Slope calculator for degrees, percent grade, 1:N ramps and roof pitch", "경사도·경사율·경사비와 지붕·램프 계산기", "角度・勾配率・1対Nと屋根・スロープの計算機"),
+    description: t("Convert degrees, percent slope, 1:N and rise per 12. Find the height and inclined length from a horizontal run.", "각도·경사율·1:N·지붕 12단위당 높이를 바꾸고 수평 거리로 높이 차와 빗면 길이를 구해요.", "角度、勾配率、1対N、水平12に対する高さを換算し、水平距離から高低差と斜面長を求めます。"),
+    intro: t("Enter the horizontal distance in metres. Use the magnitude of the slope for either direction.", "수평 거리는 미터로, 오르막과 내리막 모두 기울기의 크기를 입력하세요.", "水平距離はメートル、上り下りともに傾きの大きさを入力します。"),
+    steps: [
+      t("For 1:12 choose 1:N and enter 12. For a 6:12 roof choose x:12 and enter 6.", "1:12는 1:N에서 12, 지붕 6:12는 x:12에서 6을 넣으세요.", "1対12なら1:Nで12、屋根6対12ならx:12で6を入力します。"),
+      t("Use angles from zero up to but excluding 90 degrees.", "각도는 0도 이상 90도 미만으로 입력하세요.", "角度は0度以上90度未満で入力します。"),
+    ],
+    faq: [
+      { q: t("Is a 100% grade vertical?", "경사율 100%는 수직인가요?", "100%勾配は垂直ですか？"), a: t("No. Equal rise and run give 45°. A flat surface has no finite 1:N ratio.", "아니요. 높이와 수평 거리가 같아 45도예요. 평지에서는 유한한 N이 없어요.", "いいえ。高さと水平距離が等しく45度です。水平面ではNは有限になりません。") },
+      { q: t("Does this verify a ramp design?", "램프 설계 기준도 확인되나요?", "スロープの適合性も判定できますか？"), a: t("This is geometry only. Check local requirements and site measurements with a qualified professional.", "기하 계산만 제공합니다. 현장 실측과 지역별 설계 기준은 전문가에게 확인하세요.", "幾何計算のみです。現場の測定値や地域の規定は専門家にご確認ください。") },
+    ],
+  },
+  {
+    slug: "shift-night-pay-calculator",
+    apps: ["shiftflow"],
+    category: "money",
+    name: t("Shift and night pay", "교대·알바 수당", "シフト・深夜手当"),
+    title: t("Korean night shift, overtime and weekly rest pay calculator", "교대·알바 야간수당·연장수당·주휴수당 계산기", "韓国の深夜勤務・残業・週休手当計算機"),
+    description: t("Estimate Korean gross shift pay with a timed unpaid break, 22:00–06:00 night hours, overtime and separate weekly rest pay.", "한국 근무 기준으로 무급 휴게 시간을 빼고 22~06시 야간·연장 가산액과 별도 주휴수당을 추산해요.", "韓国の勤務を想定し、無給休憩を除いた22〜6時の深夜・残業割増と週休手当を別々に試算します。"),
+    intro: t("Estimate one ordinary shift in KRW. An earlier end is the following day. Keep the weekly amount separate from daily pay.", "일반 근무일 1회의 원화 세전액입니다. 퇴근이 더 이르면 다음 날로 봅니다. 주휴수당은 따로 표시해요.", "通常勤務1回の税引前額をウォンで試算します。終了が早い場合は翌日扱いです。週休手当は別枠です。"),
+    steps: [
+      t("Enter start, finish and one unpaid break, or zero break minutes.", "출퇴근과 무급 휴게 한 구간을 넣으세요. 휴게가 없으면 0분입니다.", "始業、終業、無給休憩1回を入力します。休憩なしなら0分です。"),
+      t("Set regular hours before overtime. Adjust for a shorter contract or weekly limit.", "연장 전 기본시간을 정하세요. 단시간 계약이나 주간 한도에 따라 조정하세요.", "残業までの時間を短時間契約や週の上限に応じて調整します。"),
+    ],
+    faq: [
+      { q: t("How do overlapping hours work?", "야간과 연장이 겹치면요?", "深夜と残業が重なったら？"), a: t("When enabled, each adds 50% of ordinary hourly pay for eligible hours. A break reduces night hours only where it overlaps 22:00–06:00.", "가산 적용 시 해당 시간에 통상시급의 50%씩 각각 더해요. 휴게 중 22~06시와 겹친 구간만 야간에서 빼요.", "適用時は各対象時間に通常時給の50%ずつ加算。休憩は22〜6時に重なる分だけ深夜時間から引きます。") },
+      { q: t("How is weekly rest pay estimated?", "주휴수당은 어떻게 추산하나요?", "週休手当の試算方法は？"), a: t("Assuming a five-day full-time schedule, divide average contracted weekly hours by five and multiply by hourly pay. Requires at least 15 hours on average over four weeks and full attendance while employed for the week.", "통상근로자 주 5일 기준으로 4주 평균 주 소정시간을 5로 나눠 시급을 곱합니다. 평균 15시간 이상이고 한 주 재직·개근한 경우로 가정해요.", "通常労働者が週5日と仮定し、4週平均の週所定時間を5で割り時給を掛けます。平均15時間以上で1週間在籍・皆勤が前提です。") },
+    ],
+    disclaimer: t("Estimate only. Holiday work, flexible schedules and deductions are excluded. Confirm eligibility and actual pay with your employer or the labour ministry.", "참고용 추산입니다. 휴일근로·유연근무·공제는 제외합니다. 적용 여부와 실제 급여는 사업장 또는 고용노동부에 확인하세요.", "試算です。休日労働、変形労働時間、控除は対象外です。適用条件と実際の給与は勤務先や韓国雇用労働部にご確認ください。"),
+  },
 ];
 
 export function toolBySlug(slug: string): ToolMeta | undefined {

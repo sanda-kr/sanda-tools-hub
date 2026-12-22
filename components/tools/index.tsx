@@ -16,6 +16,14 @@ const WIDGETS: Record<string, W> = {
   "military-discharge-calculator": dynamic(() => import("./Military")),
   "decibel-safety-guide": dynamic(() => import("./Decibel")),
   "monthly-budget-planner": dynamic(() => import("./Budget")),
+  "fuel-ev-cost-calculator": dynamic(() => import("./Trip")),
+  "quit-habit-savings-calculator": dynamic(() => import("./Savings")),
+  "barcode-qr-generator": dynamic(() => import("./Codes")),
+  "tabata-hiit-timer": dynamic(() => import("./Timer")),
+  "subscription-burn-calculator": dynamic(() => import("./Burn")),
+  "shoe-clothing-size-converter": dynamic(() => import("./Shopping")),
+  "slope-pitch-calculator": dynamic(() => import("./Pitch")),
+  "shift-night-pay-calculator": dynamic(() => import("./Pay")),
 };
 
 export function ToolWidget({ slug, locale }: { slug: string; locale: Locale }) {

@@ -11,14 +11,14 @@ import { JsonLd } from "@/components/JsonLd";
 import { ToolIcon } from "@/components/icons";
 
 const HUB_TITLE = {
-  en: "Free Online Calculators & Tools: Fasting, Pill Refill, Sleep, Tuner, Split Bills | SANDA",
-  ko: "무료 온라인 생활 계산기 모음: 단식·약 리필·수면·튜너·정산 | SANDA",
-  ja: "無料オンライン生活計算ツール：断食・薬の補充・睡眠・チューナー・割り勘 | SANDA",
+  en: "Free calculators, barcode generator and interval timer | SANDA",
+  ko: "무료 생활 계산기·바코드 생성기·인터벌 타이머 | SANDA",
+  ja: "無料の生活計算機・バーコード生成・インターバルタイマー | SANDA",
 };
 const HUB_DESC = {
-  en: "10 free, private browser tools: fasting window, pill refill date, tuner & metronome, sleep cycle, period estimator, group split, packing list, budget and more. No sign-up, nothing stored.",
-  ko: "단식 시간, 약 리필일, 튜너·메트로놈, 수면 주기, 생리 예정일, 모임 정산, 짐 체크리스트, 예산 등 10가지 무료 브라우저 도구. 가입 없이, 아무것도 저장하지 않아요.",
-  ja: "断食時間、薬の補充日、チューナー・メトロノーム、睡眠周期、生理予定日、割り勘、持ち物リスト、予算など10種類の無料ブラウザツール。登録不要で何も保存しません。",
+  en: `Use ${TOOLS.length} free browser tools for sleep, medication refills, tuning, fuel costs, shift pay, QR codes and more. No sign-up or installation required.`,
+  ko: `수면·복약·튜닝부터 연비, 교대 수당, QR 생성까지 ${TOOLS.length}가지 무료 도구를 가입이나 설치 없이 브라우저에서 이용하세요.`,
+  ja: `睡眠、服薬、チューニングから燃費、シフト手当、QR生成まで、${TOOLS.length}種類の無料ツールを登録やインストールなしで使えます。`,
 };
 
 export function hubMetadata(locale: Locale) {

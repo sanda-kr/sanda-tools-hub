@@ -14,9 +14,9 @@ const TITLE = {
   ja: "SANDAアプリ一覧：アカウント不要で端末に記録する断食・服薬・音楽・睡眠アプリ",
 };
 const DESC = {
-  en: "Directory of 15 SANDA apps with honest release status, what each app stores on your device, and the free web tool that goes with it.",
-  ko: "계정 없이 기록을 기기에 저장하는 SANDA 앱 15종의 출시 상태, 저장하는 정보, 함께 쓰는 무료 웹 도구를 정직하게 정리했어요.",
-  ja: "アカウント不要で記録を端末に保存するSANDAアプリ15種について、提供状況、保存する情報、対応する無料Webツールを正直にまとめました。",
+  en: `Directory of ${APPS.length} SANDA apps with honest release status, what each app stores on your device, and the free web tool that goes with it.`,
+  ko: `계정 없이 기록을 기기에 저장하는 SANDA 앱 ${APPS.length}종의 출시 상태, 저장하는 정보, 함께 쓰는 무료 웹 도구를 정직하게 정리했어요.`,
+  ja: `アカウント不要で記録を端末に保存するSANDAアプリ${APPS.length}種について、提供状況、保存する情報、対応する無料Webツールを正直にまとめました。`,
 };
 
 export function appsMetadata(locale: Locale) {

@@ -48,7 +48,7 @@ const ROW_STATUS = (app: string, hasTool = true): Row => ({
     "출시 준비 중이며 아직 앱스토어에 없어요." + (hasTool ? " 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요." : ""),
     `${app}はリリース準備中で、まだストアにありません。` + (hasTool ? "このサイトの無料Webツールは今すぐ使えます。" : ""),
   ),
-  check: t("Available now on iOS and Android.", "iOS·Android에서 바로 설치할 수 있어요.", "iOS・Androidですぐに入手できます。"),
+  check: t("Is it available for your device and region?", "사용 중인 기기와 지역에서 설치할 수 있나요?", "お使いの端末と地域で入手できますか？"),
 });
 
 export const GUIDES: Guide[] = [
@@ -423,6 +423,156 @@ export const GUIDES: Guide[] = [
       {
         q: t("Can SANDA read my journal?", "SANDA가 내 일기를 볼 수 있나요?", "SANDAは日記を読めますか？"),
         a: t("No. There is no account or server for journal data. If you forget your backup password, SANDA cannot recover it.", "아니요. 일기를 위한 계정이나 서버가 없어요. 백업 비밀번호를 잊으면 SANDA도 복구할 수 없어요.", "いいえ。日記用のアカウントやサーバーはありません。バックアップのパスワードを忘れるとSANDAも復元できません。"),
+      },
+    ],
+  },
+  {
+    slug: "stocard-offline-barcode-wallet-alternative",
+    app: "passdeck",
+    tool: "barcode-qr-generator",
+    reference: "Stocard",
+    title: t("After Stocard, an offline barcode wallet alternative with PassDeck", "Stocard 종료 후 오프라인 바코드 지갑 대안 PassDeck", "Stocard終了後のオフライン会員証ウォレット候補 PassDeck"),
+    description: t("Compare membership wallet options after Stocard with a test for static codes, offline checkout and phone changes.", "Stocard 종료 후 멤버십 지갑을 고를 때 고정 코드 지원, 오프라인 결제대 사용과 기기 이전을 확인하세요.", "Stocard終了後の会員証アプリ選びで、固定コード、オフライン提示、機種変更への対応を確認します。"),
+    lead: t("If you only need to show a loyalty card at checkout, start by checking whether the issuer uses a fixed barcode or a rotating code.", "계산대에서 회원증만 보여주면 된다면 발급처의 코드가 고정인지 주기적으로 바뀌는지 먼저 확인하세요.", "レジで会員証を見せたいなら、発行元のコードが固定か定期的に変わるかをまず確認します。"),
+    rows: [
+      {
+        label: t("At the register", "계산대에서", "レジで"),
+        sanda: t("Store membership barcodes and QR cards offline and present them on an ad-free scan screen.", "멤버십 바코드와 QR 카드를 기기에 보관하고 광고 없는 화면에서 보여줘요.", "会員証のバーコードとQRを端末に保存し、広告のない画面で提示します。"),
+        check: t("Can you open the right card in airplane mode without an ad covering the code?", "비행기 모드에서 광고에 가리지 않고 카드를 바로 열 수 있나요?", "機内モードでも広告に隠れずカードを表示できますか？"),
+      },
+      ROW_ACCOUNT("PassDeck"), ROW_STORAGE("PassDeck"), ROW_PRICE, ROW_STATUS("PassDeck"),
+    ],
+    sections: [{ h: t("Test one card before moving the rest", "카드 한 장부터 옮겨 보세요", "まず1枚で確認"), p: t("Keep the original card. Match the barcode type, digits and leading zeros, then test at a store. Before changing phones, check the encrypted backup and restore process.", "원본을 보관하고 형식과 앞자리 0까지 대조한 뒤 매장에서 시험하세요. 휴대폰을 바꾸기 전에는 암호화 백업과 복원 절차를 확인하세요.", "原本を残し、形式と先頭の0を含む番号を照合して店舗で試します。機種変更前に暗号化バックアップと復元手順を確認してください。") }],
+    faq: [
+      { q: t("Can I recreate a rotating code?", "바뀌는 코드도 복원되나요?", "更新されるコードも再現できますか？"), a: t("A fixed SVG cannot refresh issuer tokens. Use the issuer’s app for changing codes. The generator does not import a Stocard archive.", "고정 SVG는 발급처 토큰을 갱신하지 못합니다. 변동 코드는 발급처 앱을 쓰세요. 생성기는 Stocard 자료를 가져오지 않아요.", "固定SVGはトークンを更新できません。変動コードは発行元アプリを使います。生成ツールにStocardの一括取込機能はありません。") },
+      {
+        q: t("Can I install PassDeck today?", "PassDeck을 지금 설치할 수 있나요?", "PassDeckは今インストールできますか？"),
+        a: ROW_STATUS("PassDeck").sanda,
+      },
+    ],
+  },
+  {
+    slug: "fuelio-drivvo-offline-car-log-alternative",
+    app: "milevault",
+    tool: "fuel-ev-cost-calculator",
+    reference: "Fuelio / Drivvo",
+    title: t("MileVault as a subscription-free offline alternative to Fuelio and Drivvo", "Fuelio·Drivvo 대안, 구독 없는 오프라인 차계부 MileVault", "Fuelio・Drivvoの代替候補、サブスク不要のオフライン車両記録 MileVault"),
+    description: t("Compare fuel, EV and maintenance records with a sample mileage check before switching car logs to MileVault.", "Fuelio·Drivvo에서 차계부를 옮기기 전 주유·전기차 충전·정비 항목과 실제 주행거리 계산을 비교하세요.", "車両記録を移す前に給油、EV充電、整備項目と走行距離の計算をMileVaultと比較します。"),
+    lead: t("A useful car log keeps litres and kilowatt-hours distinct. Compare energy cost per kilometre across vehicles, then review service costs separately.", "차계부는 리터와 kWh를 구분해야 합니다. 차량별 km당 에너지 비용을 비교하고 정비비는 따로 보세요.", "リットルとkWhを分けて記録し、車ごとの1km当たりの費用を比較してから整備費を別に確認します。"),
+    rows: [
+      {
+        label: t("Vehicle history", "차량 이력", "車両履歴"),
+        sanda: t("Keep fuel stops, EV charges and service intervals together on your device.", "주유·전기차 충전 내역과 정비 주기를 기기에 기록해요.", "給油、EV充電、整備の間隔を端末にまとめて記録します。"),
+        check: t("Can you distinguish partial fills, billed energy and service intervals on each vehicle?", "차량별 부분 주유·청구 전력량·정비 주기를 구분할 수 있나요?", "車ごとに継ぎ足し給油、請求電力量、整備間隔を区別できますか？"),
+      },
+      ROW_ACCOUNT("MileVault"), ROW_STORAGE("MileVault"), ROW_PRICE, ROW_STATUS("MileVault"),
+    ],
+    sections: [{ h: t("Reconcile one full tank", "가득 주유한 구간 대조하기", "満タン区間を照合"), p: t("Keep your export before switching. Between two full tanks, divide distance by all litres added after the first fill, including the final fill. Check that partial fills are counted once.", "이전 전 내보낸 파일을 보관하세요. 두 번 가득 주유한 시점 사이의 주행 거리를 그동안 넣은 총 연료량으로 나눠요. 첫 주유량은 제외하고 마지막은 포함하세요. 중간 주유는 한 번씩만 셉니다.", "移行前に出力ファイルを残します。満タン間の距離を、初回を除き最後を含めた総給油量で割ります。途中の給油は一度ずつ数えます。") }],
+    faq: [
+      { q: t("Can I compare a petrol car with an EV?", "내연차와 전기차 비교가 되나요?", "ガソリン車とEVを比べられますか？"), a: t("Yes. Use the same route and currency in the web calculator. Compare the energy bills separately from taxes and maintenance.", "같은 거리와 통화로 웹 계산기를 써 보세요. 세금과 정비비는 에너지 비용과 분리해 보세요.", "Web計算機で同じ距離と通貨を使います。税金と整備費はエネルギー代と分けて比べます。") },
+      {
+        q: t("Can I install MileVault today?", "MileVault를 지금 설치할 수 있나요?", "MileVaultは今インストールできますか？"),
+        a: ROW_STATUS("MileVault").sanda,
+      },
+    ],
+  },
+  {
+    slug: "habitkit-i-am-sober-offline-alternative",
+    app: "streakgrid",
+    tool: "quit-habit-savings-calculator",
+    reference: "HabitKit / I Am Sober",
+    title: t("StreakGrid as a private offline alternative to HabitKit and I Am Sober", "HabitKit·I Am Sober 대안, 오프라인 습관 타일과 절약 기록 StreakGrid", "HabitKit・I Am Soberの代替候補、習慣と節約を記録するStreakGrid"),
+    description: t("Compare a private 52-week habit grid and quit savings counter with your need for reminders or community support.", "습관과 중단 기간을 혼자 기록하는 52주 타일과 절약액 카운터가 알림이나 커뮤니티가 필요한 내 상황에 맞는지 살펴보세요.", "52週の習慣タイルと節約カウンターを、通知やコミュニティの必要性と合わせて比較します。"),
+    lead: t("A streak counts consecutive days. A yearly grid also shows scattered successes. Choose which view helps you return after a missed day.", "연속 일수는 이어온 기간을, 연간 타일은 띄엄띄엄 성공한 날도 보여 줍니다. 하루 빠진 뒤 돌아오기 쉬운 쪽을 고르세요.", "連続日数は継続期間を、年間のマスは飛び飛びの達成日も示します。休んだ翌日に戻りやすい表示を選びましょう。"),
+    rows: [
+      {
+        label: t("Privacy and motivation", "공개 범위와 동기", "公開範囲と動機"),
+        sanda: t("Track habits across a 52-week grid and count days and money saved privately.", "52주 타일에 습관을 표시하고 중단한 기간과 절약액을 혼자 확인해요.", "52週のマスで習慣を振り返り、やめてからの日数と節約額を手元で確認します。"),
+        check: t("Can you log privately, and would you miss a shared group?", "비공개 기록이 가능한가요? 함께하는 모임도 필요한가요?", "非公開で記録できますか。共有グループも必要ですか？"),
+      },
+      ROW_ACCOUNT("StreakGrid"), ROW_STORAGE("StreakGrid"), ROW_PRICE, ROW_STATUS("StreakGrid"),
+    ],
+    sections: [{ h: t("Define a single check-in", "체크 기준 하나 정하기", "記録の条件を決める"), p: t("For coffee, mark a tile when you skip a planned purchase. If you still buy a cheaper drink, enter only the difference in the calculator.", "커피를 사려다 건너뛴 날만 표시해 보세요. 더 싼 음료를 샀다면 계산기에는 가격 차이만 넣으세요.", "買う予定だったコーヒーを見送った日に印を付けます。安い飲み物に替えたなら差額だけを入力します。") }],
+    faq: [
+      { q: t("Does StreakGrid offer a public recovery group?", "공개 커뮤니티도 있나요?", "公開の支援グループはありますか？"), a: t("No. It is a personal log. If peer support is essential, keep that channel available separately.", "개인 기록용으로 공개 모임은 없어요. 동료 지원이 필요하면 기존 창구도 유지하세요.", "個人用の記録で公開グループはありません。仲間の支援が必要なら別の窓口も残してください。") },
+      {
+        q: t("Can I install StreakGrid today?", "StreakGrid를 지금 설치할 수 있나요?", "StreakGridは今インストールできますか？"),
+        a: ROW_STATUS("StreakGrid").sanda,
+      },
+    ],
+  },
+  {
+    slug: "seconds-intervals-pro-offline-hiit-alternative",
+    app: "tempohiit",
+    tool: "tabata-hiit-timer",
+    reference: "Seconds / Intervals Pro",
+    title: t("TempoHIIT as an offline, subscription-free alternative to Seconds and Intervals Pro", "Seconds·Intervals Pro 대안, 구독 없는 오프라인 타바타 타이머 TempoHIIT", "Seconds・Intervals Proの代替候補、サブスク不要のTempoHIIT"),
+    description: t("Check interval timing, audio cues and the last rest when comparing HIIT and Tabata timers with TempoHIIT.", "HIIT·타바타 타이머를 고를 때 운동·휴식 전환음과 마지막 휴식 포함 여부를 TempoHIIT와 비교하세요.", "HIITやタバタのタイマー選びで、音の合図と最後の休憩の扱いをTempoHIITと比較します。"),
+    lead: t("Start with the same short routine in each timer. Listen for a clear change between effort and rest without looking at your phone.", "각 타이머에 같은 짧은 루틴을 넣고 휴대폰을 보지 않아도 운동과 휴식 전환이 들리는지 확인하세요.", "同じ短いメニューで、画面を見なくても運動と休憩の切り替えが聞き取れるか試します。"),
+    rows: [
+      {
+        label: t("Audio and rounds", "소리와 라운드", "音とラウンド"),
+        sanda: t("Run Tabata, HIIT and boxing rounds offline with synthesized audio cues.", "합성음으로 운동과 휴식을 구분하며 타바타·HIIT·복싱을 오프라인으로 진행해요.", "合成音を合図にタバタ、HIIT、ボクシングをオフラインで進めます。"),
+        check: t("Do cues work with your headphones and screen settings? Can you save a routine without a subscription?", "이어폰과 화면 설정에 맞게 들리나요? 구독 없이 루틴을 저장할 수 있나요?", "イヤホンや画面設定に合いますか。サブスクなしでメニューを保存できますか？"),
+      },
+      ROW_ACCOUNT("TempoHIIT"), ROW_STORAGE("TempoHIIT"), ROW_PRICE, ROW_STATUS("TempoHIIT"),
+    ],
+    sections: [{ h: t("Check two rounds first", "두 라운드로 시험하기", "まず2回で確認"), p: t("Use five seconds of work and four seconds of rest twice. Expect 18 seconds including the last rest. Pause in the second round and check that resume keeps your place.", "운동 5초와 휴식 4초를 두 번 반복하면 마지막 휴식 포함 18초입니다. 두 번째 라운드에서 멈췄다 이어 보세요.", "運動5秒と休憩4秒を2回なら最後の休憩込みで18秒です。2回目で一時停止し、同じ位置から再開できるか確認します。") }],
+    faq: [
+      { q: t("Will the browser timer sound when locked?", "화면을 잠가도 웹 타이머가 울리나요?", "画面ロック中もWeb版は鳴りますか？"), a: t("Playback may be suspended. Keep the browser visible and test sound before starting.", "재생이 멈출 수 있어요. 브라우저를 화면에 띄우고 소리를 미리 확인하세요.", "再生が中断する場合があります。ブラウザを表示して事前に音を確認します。") },
+      {
+        q: t("Can I install TempoHIIT today?", "TempoHIIT를 지금 설치할 수 있나요?", "TempoHIITは今インストールできますか？"),
+        a: ROW_STATUS("TempoHIIT").sanda,
+      },
+    ],
+  },
+  {
+    slug: "bobby-orbit-offline-subscription-tracker-alternative",
+    app: "subradar",
+    tool: "subscription-burn-calculator",
+    reference: "Bobby / Orbit",
+    title: t("SubRadar as an offline alternative to Bobby and Orbit without bank access", "Bobby·Orbit 대안, 은행 연결 없는 구독 갱신 관리 SubRadar", "Bobby・Orbitの代替候補、銀行連携不要のSubRadar"),
+    description: t("Compare manual subscription tracking, trial deadlines and renewal costs without linking a bank to SubRadar.", "은행을 연결하지 않고 구독을 직접 관리하려면 무료 체험 종료일과 갱신 비용을 어떻게 확인할지 비교하세요.", "銀行に接続せず手入力で管理する場合の無料体験期限と更新費用の確認方法を比較します。"),
+    lead: t("Manual tracking works best when you can check each renewal against a receipt. Keep the billing date separate from any cancellation deadline.", "수동 기록은 갱신 때마다 영수증과 대조할 수 있을 때 유용합니다. 청구일과 해지 마감일을 구분하세요.", "手入力では更新ごとに領収書と照合すると便利です。請求日と解約期限を分けます。"),
+    rows: [
+      {
+        label: t("Renewals", "갱신 관리", "更新管理"),
+        sanda: t("Track recurring costs and trial renewals on your device without linking a bank account.", "은행 연결 없이 구독 고정비와 무료 체험 갱신일을 기기에서 관리해요.", "銀行と連携せず、固定費や無料体験の更新日を端末で管理します。"),
+        check: t("Can you enter a trial deadline without granting bank access and test the reminder?", "은행 연결 없이 체험 종료일을 넣고 알림을 시험할 수 있나요?", "銀行連携なしで体験期限を登録し通知を試せますか？"),
+      },
+      ROW_ACCOUNT("SubRadar"), ROW_STORAGE("SubRadar"), ROW_PRICE, ROW_STATUS("SubRadar"),
+    ],
+    sections: [{ h: t("Compare cash flow with monthly cost", "청구액과 월평균 구분하기", "請求額と月平均の違い"), p: t("An annual charge of 120 averages 10 per month, but the full 120 falls due at renewal. Check both numbers before dropping a plan.", "연 120을 내면 월평균은 10이지만 갱신일에는 120 전액이 청구됩니다. 해지를 결정하기 전 둘 다 확인하세요.", "年120なら月平均は10でも、更新日には120全額が請求されます。解約前に両方確認します。") }],
+    faq: [
+      { q: t("Does a reminder stop a charge?", "알림으로 청구가 멈추나요?", "通知で請求は止まりますか？"), a: t("No. Cancel with the provider and retain its confirmation before removing your tracking entry.", "서비스에서 직접 해지하고 확인서를 보관한 뒤 기록을 지우세요.", "提供元で解約し、確認書を残してから記録を削除してください。") },
+      {
+        q: t("Can I install SubRadar today?", "SubRadar를 지금 설치할 수 있나요?", "SubRadarは今インストールできますか？"),
+        a: ROW_STATUS("SubRadar").sanda,
+      },
+    ],
+  },
+  {
+    slug: "supershift-myshiftplanner-offline-shift-alternative",
+    app: "shiftflow",
+    tool: "shift-night-pay-calculator",
+    reference: "Supershift / MyShiftPlanner",
+    title: t("ShiftFlow as a subscription-free alternative to Supershift and MyShiftPlanner", "Supershift·MyShiftPlanner 대안, 구독 없는 3교대·수당 관리 ShiftFlow", "Supershift・MyShiftPlannerの代替候補、3交替と手当のShiftFlow"),
+    description: t("Compare three-shift calendars, ICS export and Korean overnight pay estimates before moving your roster to ShiftFlow.", "3교대 근무표를 옮기기 전에 야간 근무 날짜와 한국 수당 추산, ICS 일정 내보내기를 비교하세요.", "3交替の勤務表を移す前に、夜勤の日付、韓国の手当試算、ICS出力を比較します。"),
+    lead: t("Try a day, evening and night rotation that crosses a month boundary. Check which day owns the overnight shift before sharing a calendar.", "월말에 걸친 주간·오후·야간 근무를 넣고 야간 근무가 어느 날짜에 표시되는지 확인한 뒤 공유하세요.", "月末をまたぐ日勤・準夜勤・夜勤を入力し、夜勤がどの日に表示されるか確認してから共有します。"),
+    rows: [
+      {
+        label: t("Calendar portability", "일정 이전", "予定の移行"),
+        sanda: t("Plan rotating shifts, estimate night and weekly rest pay and export a calendar as ICS.", "교대 일정을 짜고 야간·주휴수당을 추산해요. 근무표는 ICS로 내보낼 수 있어요.", "交替勤務を計画し、深夜・週休手当を試算。予定をICSで出力できます。"),
+        check: t("Does an exported overnight event retain both dates and the intended time zone?", "내보낸 야간 일정의 시작일·종료일과 시간대가 유지되나요?", "出力した夜勤の開始日、終了日、タイムゾーンは保たれますか？"),
+      },
+      ROW_ACCOUNT("ShiftFlow"), ROW_STORAGE("ShiftFlow"), ROW_PRICE, ROW_STATUS("ShiftFlow"),
+    ],
+    sections: [{ h: t("Check a midnight break", "자정 휴게 대조하기", "深夜休憩を確認"), p: t("For 22:00 to 06:00 with an unpaid break from 01:00 to 02:00, the estimator counts seven paid night hours. Compare with the roster before applying premiums.", "22시부터 다음 날 6시까지 일하며 1~2시에 무급으로 쉬면 야간 유급 시간은 7시간입니다. 가산 전 근무표와 대조하세요.", "22時から翌6時までで1〜2時が無給休憩なら深夜の実働は7時間です。割増前に勤務表と照合します。") }],
+    faq: [
+      { q: t("Can I add weekly rest pay to every shift?", "매 근무에 주휴수당을 더하나요?", "毎勤務に週休手当を足しますか？"), a: t("No. The Korean estimator shows it separately for the week. Confirm eligibility and adjustments with payroll.", "아니요. 한국 기준 주휴수당은 주 단위로 따로 보여줘요. 지급 요건과 조정액은 급여 담당자에게 확인하세요.", "いいえ。韓国基準の週休手当は週単位で別に表示します。適用条件と調整額は給与担当者に確認してください。") },
+      {
+        q: t("Can I install ShiftFlow today?", "ShiftFlow를 지금 설치할 수 있나요?", "ShiftFlowは今インストールできますか？"),
+        a: ROW_STATUS("ShiftFlow").sanda,
       },
     ],
   },

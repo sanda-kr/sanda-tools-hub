@@ -10,10 +10,10 @@ import { allRoutes } from "../lib/routes.ts";
 import { TOOLS } from "../lib/tools.ts";
 import { APPS } from "../lib/apps.ts";
 import { GUIDES } from "../lib/alternatives.ts";
-import { SITE_URL } from "../lib/site.ts";
+import { SITE_URL, appPageUrl } from "../lib/site.ts";
 
 const out = path.resolve(fileURLToPath(new URL("../out/", import.meta.url)));
-const basePath = (process.env.NEXT_PUBLIC_BASE_PATH || "").replace(/\/$/, "");
+const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? new URL(SITE_URL).pathname).replace(/\/$/, "");
 const failures = [];
 const fail = message => failures.push(message);
 const cache = new Map();
@@ -102,6 +102,7 @@ for (const file of pages) {
   const alternates = Object.fromEntries(links.filter(l => l.rel === "alternate" && l.hreflang).map(l => [l.hreflang, l.href]));
   for (const hl of ["en", "ko", "ja", "x-default"]) {
     if (!alternates[hl]) fail(`${route}: missing hreflang ${hl}`);
+    else if (alternates[hl] !== SITE_URL + (["en", "x-default"].includes(hl) ? "" : "/" + hl) + route.replace(/^\/(ko|ja)\//, "/")) fail(`${route}: incorrect hreflang ${hl}`);
     else await checkLink(alternates[hl], `${route} hreflang ${hl}`);
   }
   if (alternates[locale] && alternates[locale] !== canonical) fail(`${route}: self hreflang does not match canonical`);
@@ -120,18 +121,27 @@ for (const file of pages) {
     } catch (e) { fail(`${route}: invalid JSON-LD (${e.message})`); }
   }
   const need = route.includes("/tools/") ? ["WebApplication", "SoftwareApplication", "FAQPage", "BreadcrumbList"]
-    : route.includes("/alternatives/") ? ["Article", "FAQPage", "BreadcrumbList"]
+    : route.includes("/alternatives/") ? ["Article", "SoftwareApplication", "FAQPage", "BreadcrumbList", ...(GUIDES.some(g => g.tool && route.endsWith(`/alternatives/${g.slug}/`)) ? ["WebApplication"] : [])]
     : route.endsWith("/apps/") ? ["ItemList", "BreadcrumbList"] : ["WebSite", "ItemList"];
   for (const tp of need) if (!types.has(tp)) fail(`${route}: JSON-LD missing ${tp}`);
 
   if (/\p{Extended_Pictographic}/u.test(html.replace(/<script[\s\S]*?<\/script>/g, "").replace(/[©®™]/g, ""))) fail(`${route}: emoji found in page`);
   if ((html.match(/<h1\b/g) || []).length !== 1) fail(`${route}: expected exactly one <h1>`);
 
-  for (const a of tags(html, "a")) await checkLink(a.href, route);
+  const anchors = tags(html, "a");
+  for (const a of anchors) await checkLink(a.href, route);
+  const page = expected.find(p => p.route === route);
+  const tool = TOOLS.find(t => page?.path === `/tools/${t.slug}/`);
+  const guide = GUIDES.find(g => page?.path === `/alternatives/${g.slug}/`);
+  for (const slug of tool?.apps ?? (guide ? [guide.app] : [])) {
+    const target = appPageUrl(locale, slug);
+    if (!anchors.some(a => a.href === target)) fail(`${route}: missing app link ${target}`);
+  }
+  if (tool && !html.includes('class="panel"')) fail(`${route}: missing tool widget`);
   for (const s of tags(html, "script")) await checkLink(s.src, route);
   for (const l of links.filter(l => ["stylesheet", "preload", "icon", "modulepreload"].includes(l.rel))) await checkLink(l.href, route);
 }
-if (pages.length < 50) fail(`only ${pages.length} HTML pages exported, expected 50+`);
+if (pages.length < 96) fail(`only ${pages.length} HTML pages exported, expected 96+`);
 if (pages.length !== expected.length) fail(`exported ${pages.length} pages but expected ${expected.length}`);
 
 // 3. llms.txt and llms-full.txt
@@ -141,11 +151,11 @@ for (const name of ["llms.txt", "llms-full.txt"]) {
   const body = await text(file);
   if (!body.startsWith("# SANDA Free Tools")) fail(`${name}: missing H1`);
   for (const t of TOOLS) if (!body.includes(`${SITE_URL}/tools/${t.slug}/`)) fail(`${name}: missing tool ${t.slug}`);
-  for (const a of APPS) if (!body.includes(a.name.en)) fail(`${name}: missing app ${a.name.en}`);
+  for (const a of APPS) if (!body.includes(a.name.en) || !body.includes(`/apps/${a.slug}/`)) fail(`${name}: missing app ${a.name.en}`);
   for (const g of GUIDES) if (!body.includes(`/alternatives/${g.slug}/`)) fail(`${name}: missing guide ${g.slug}`);
   for (const m of body.matchAll(/https:\/\/sanda-kr\.github\.io\/sanda-tools-hub[^\s)]*/g)) await checkLink(m[0], name);
 }
-if (APPS.length < 15) fail(`app directory has ${APPS.length} apps, expected 15`);
+if (APPS.length < 26 || TOOLS.length < 18 || GUIDES.length < 12) fail("expected 26 apps, 18 tools and 12 guides");
 
 // 4. sitemap.xml
 const sitemapFile = await fileFor("/sitemap.xml");
@@ -155,6 +165,7 @@ else {
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
   if (locs.length !== expected.length) fail(`sitemap has ${locs.length} URLs, expected ${expected.length}`);
   if (new Set(locs).size !== locs.length) fail("sitemap has duplicate URLs");
+  for (const {route} of expected) if (!locs.includes(SITE_URL + route)) fail(`sitemap missing ${route}`);
   for (const loc of locs) await checkLink(loc, "sitemap.xml");
   if (!xml.includes('hreflang="x-default"')) fail("sitemap missing hreflang alternates");
 }
