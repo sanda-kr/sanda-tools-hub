@@ -1,6 +1,10 @@
-import { GlassWater, Coffee, Backpack, Coins, Clock, Wheat, Link2, Crosshair, Baby, PawPrint, Wind, Utensils, Dumbbell, Brain, Receipt, HeartPulse, Sprout, BookOpen, Fuel, Grid3X3, ScanBarcode, TimerReset, Radar, Shirt, TriangleRight, CalendarClock, AudioLines, CalendarHeart, Luggage, Medal, Moon, PiggyBank, Pill, Timer, Users, Volume2, type LucideIcon } from "lucide-react";
+import { KeyRound, Sunrise, Smile, ChartSpline, GlassWater, Coffee, Backpack, Coins, Clock, Wheat, Link2, Crosshair, Baby, PawPrint, Wind, Utensils, Dumbbell, Brain, Receipt, HeartPulse, Sprout, BookOpen, Fuel, Grid3X3, ScanBarcode, TimerReset, Radar, Shirt, TriangleRight, CalendarClock, AudioLines, CalendarHeart, Luggage, Medal, Moon, PiggyBank, Pill, Timer, Users, Volume2, type LucideIcon } from "lucide-react";
 
 export const TOOL_ICONS: Record<string, LucideIcon> = {
+  "totp-tester": KeyRound,
+  "quit-savings": Sunrise,
+  "mood-checkin": Smile,
+  "fire-calculator": ChartSpline,
   "caffeine-halflife-hydration-calculator": GlassWater,
   "coffee-brew-ratio-calculator": Coffee,
   "ultralight-pack-weight-calculator": Backpack,

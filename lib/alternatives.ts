@@ -7,6 +7,7 @@ import type { Faq } from "./tools.ts";
  */
 export type Row = { label: L; sanda: L; check: L };
 export type Guide = {
+  dateModified?: string;
   slug: string;
   app: string;
   tool?: string;
@@ -891,6 +892,87 @@ export const GUIDES: Guide[] = [
     faq: [{ q: t("Do the calculators send payments or invoices?", "결제나 청구서 발송도 하나요?", "支払いや請求書送付もできますか？"),
       a: t("No. They return estimates only. Save your results separately before leaving.", "아니요. 계산 결과만 보여 줍니다. 나가기 전에 결과를 따로 보관하세요.", "いいえ。試算のみです。閉じる前に結果を別途保存してください。") },
     ],
+  },
+  {
+    slug: "offline-2fa-authenticator-alternatives", app: "vaultotp", tool: "totp-tester", dateModified: "2026-12-23",
+    reference: "Google Authenticator",
+    sources: { "Google Authenticator": "https://support.google.com/accounts/answer/1066447?hl=en", "RFC 6238": "https://www.rfc-editor.org/rfc/rfc6238.html" },
+    title: t("Offline 2FA alternatives · VaultOTP and Google Authenticator", "오프라인 2FA 인증기 비교 · VaultOTP와 Google Authenticator", "オフライン2FA比較・VaultOTPとGoogle Authenticator"),
+    description: t("Compare offline codes, optional sync and encrypted backups before choosing a 2FA authenticator or paying for a plan.", "2FA 인증기의 오프라인 코드, 선택적 동기화, 암호화 백업과 구독 전 확인할 점을 비교해요.", "2FA認証アプリのオフラインコード、任意の同期、暗号化バックアップ、契約前の確認点を比べます。"),
+    lead: t("Both support offline codes. The key difference is how you move to a new phone. VaultOTP uses a file you manage. Google Authenticator offers account sync or manual transfer.", "둘 다 오프라인 코드를 지원해요. 휴대폰을 바꿀 때 VaultOTP는 직접 관리하는 파일을 쓰고 Google Authenticator는 계정 동기화와 수동 이전 중에 고를 수 있어요.", "どちらもオフラインでコードを生成できます。機種変更時にVaultOTPは自分で管理するファイルを使い、Google Authenticatorはアカウント同期か手動移行を選べます。"),
+    rows: [
+      { label: t("Cloud", "클라우드", "クラウド"),
+        sanda: t("VaultOTP keeps tokens on the device without cloud sync.", "VaultOTP는 클라우드 동기화 없이 기기에 키를 보관해요.", "VaultOTPはクラウド同期せず端末にキーを保存します。"),
+        check: t("Google Authenticator can also run without a Google Account.", "Google Authenticator도 Google 계정 없이 쓸 수 있어요.", "Google AuthenticatorもGoogleアカウントなしで使えます。") },
+      { label: t("Cost", "비용", "費用"),
+        sanda: t("VaultOTP plans a one-time ad removal option.", "VaultOTP는 광고 제거를 일회성 구매로 제공할 예정이에요.", "VaultOTPは買い切りの広告削除を予定しています。"),
+        check: t("Before subscribing, check whether export and restore remain available after cancellation.", "구독 전 해지 후에도 내보내기와 복원이 가능한지 확인하세요.", "契約前に解約後も書き出しと復元ができるか確認します。") },
+      ROW_STATUS("VaultOTP"),
+    ],
+    sections: [{ h: t("Rehearse with a public example", "공개 예시로 이전 연습", "公開例で移行を試す"),
+      p: t("Use only the sample key in the browser. Compare the algorithm, digit count and 30-second interval. For VaultOTP recovery, keep both the encrypted backup and its passphrase accessible.", "브라우저에서는 예시 키로만 알고리즘과 자릿수, 30초 주기를 비교하세요. VaultOTP를 복원하려면 암호화 파일과 암호구를 모두 보관해야 해요.", "ブラウザではサンプルキーだけでアルゴリズム、桁数、30秒周期を比べます。VaultOTPの復元には暗号化ファイルとパスフレーズの両方を保管してください。") }],
+    faq: [{ q: t("Can I keep tokens in the tester?", "테스터에 키를 보관할 수 있나요?", "テスターにキーを保管できますか？"),
+      a: t("No. It compares temporary test codes and stores no vault. Never paste real enrollment links.", "아니요. 테스트 코드만 대조하고 금고를 저장하지 않아요. 실제 등록 링크는 입력하지 마세요.", "いいえ。テストコードを照合するだけで保管機能はありません。実際の登録リンクは入力しないでください。") }],
+  },
+  {
+    slug: "offline-sobriety-habit-quit-tracker-alternatives", app: "cleanday", tool: "quit-savings", dateModified: "2026-12-23",
+    reference: "I Am Sober", sources: { "I Am Sober": "https://iamsober.com/en/site/home" },
+    title: t("Offline sobriety and habit tracking · CleanDay vs I Am Sober", "오프라인 금주·습관 단절 기록 비교 · CleanDay와 I Am Sober", "禁酒・習慣断ちの記録比較・CleanDayとI Am Sober"),
+    description: t("Compare CleanDay’s private habit counters with daily pledges and peer support in I Am Sober. Estimate time and money saved.", "CleanDay의 개인 습관 기록과 I Am Sober의 매일 다짐·커뮤니티를 비교하고 절약액을 계산해요.", "CleanDayの個人記録とI Am Soberの毎日の誓い・交流機能を比べ、節約額と時間を試算できます。"),
+    lead: t("For private progress across several habits, consider CleanDay. If sharing a milestone with peers helps you return each day, look at the I Am Sober community.", "여러 습관의 변화를 혼자 기록하고 싶다면 CleanDay를 살펴보세요. 매일 기록하는 데 경험 공유가 도움이 된다면 I Am Sober의 커뮤니티도 확인해 보세요.", "複数の習慣を一人で記録するならCleanDay、毎日続けるために節目を仲間と共有したいならI Am Soberのコミュニティも確認してください。"),
+    rows: [
+      { label: t("Daily routine", "매일 하는 일", "毎日の習慣"),
+        sanda: t("Log a check-in and review each habit’s elapsed time and savings.", "체크인하고 습관별 경과 시간과 절약액을 확인해요.", "チェックインして習慣ごとの経過時間と節約額を確認します。"),
+        check: t("I Am Sober pairs a daily pledge with a review.", "I Am Sober에는 매일 다짐과 돌아보기 기능이 있어요.", "I Am Soberには毎日の誓いと振り返りがあります。") },
+      { label: t("Support", "지원", "サポート"),
+        sanda: t("Revisit your own reasons in a 60-second pause.", "60초 동안 잠시 멈추고 나의 이유를 다시 봐요.", "60秒間立ち止まり、自分の理由を振り返ります。"),
+        check: t("Check who can read posts before sharing in a group.", "그룹에 글을 올리기 전 공개 범위를 확인하세요.", "グループ投稿の前に公開範囲を確認します。") },
+      ROW_STATUS("CleanDay"),
+    ],
+    sections: [{ h: t("Compare a week first", "먼저 일주일 비교하기", "まず1週間を比べる"),
+      p: t("At 20 minutes per day, one week frees 2 hours and 20 minutes. Change the start date to compare calendar months. Milestones describe time, with no medical assessment.", "하루 20분이면 일주일에 2시간 20분이에요. 시작일을 바꿔 달력 기준 한 달도 비교해 보세요. 이정표는 경과 시간만 알려 주며 의학적 평가는 하지 않아요.", "1日20分なら1週間で2時間20分です。開始日を変えて暦の1か月も比べてください。節目は経過時間だけを示し、医学的な評価はしません。") }],
+    faq: [{ q: t("Can I track two habits online here?", "웹에서 습관 두 개를 관리할 수 있나요?", "Webで習慣を二つ管理できますか？"),
+      a: t("The calculator estimates one habit at a time. CleanDay keeps separate counters on your device.", "웹은 한 번에 한 가지씩 계산해요. CleanDay에서는 기기에 습관별로 기록해요.", "Webは一度に一つを計算します。CleanDayは端末に習慣別の記録を残します。") }],
+  },
+  {
+    slug: "private-offline-mood-tracker-alternatives", app: "moodpulse", tool: "mood-checkin", dateModified: "2026-12-23",
+    reference: "Daylio", sources: { "Daylio": "https://daylio.net/" },
+    title: t("Private offline mood logs · MoodPulse and Daylio", "비공개 오프라인 기분 일기 비교 · MoodPulse와 Daylio", "非公開のオフライン気分日記・MoodPulseとDaylio"),
+    description: t("Compare activity tags, energy scores and backup choices in MoodPulse and Daylio. Try a seven-day browser log.", "MoodPulse와 Daylio의 활동 태그, 에너지 점수, 백업 방식을 비교하고 7일 기록을 체험해 보세요.", "MoodPulseとDaylioの活動タグ、エネルギー評価、バックアップ方法を比べ、7日間の記録を試せます。"),
+    lead: t("Choose MoodPulse to score mood and energy separately. Daylio combines mood and activity entries with charts and goals. Decide where a backup should live before you begin.", "기분과 에너지를 따로 매기고 싶다면 MoodPulse를 살펴보세요. Daylio는 기분·활동 기록에 차트와 목표를 연결해요. 시작 전 백업할 위치도 정해 보세요.", "気分とエネルギーを別々に記録するならMoodPulseが候補です。Daylioは気分と活動をグラフや目標に結び付けます。先にバックアップ先も決めましょう。"),
+    rows: [
+      { label: t("Patterns", "패턴", "傾向"),
+        sanda: t("Compare a 14-day trend and a color-coded year.", "14일 추이와 색으로 표시한 1년을 확인해요.", "14日間の推移と色で示す1年間を確認します。"),
+        check: t("Daylio charts mood and activities together.", "Daylio는 기분과 활동을 함께 시각화해요.", "Daylioは気分と活動を一緒に可視化します。") },
+      { label: t("Backup", "백업", "バックアップ"),
+        sanda: t("Manage exported JSON or CSV files yourself.", "JSON·CSV로 내보낸 파일을 직접 관리해요.", "書き出したJSON・CSVを自分で管理します。"),
+        check: t("Daylio describes backup to Google Drive or iCloud.", "Daylio는 Google Drive 또는 iCloud 백업을 안내해요.", "DaylioはGoogle DriveまたはiCloudへのバックアップを案内しています。") },
+      ROW_STATUS("MoodPulse"),
+    ],
+    sections: [{ h: t("Read the two scores together", "두 점수를 함께 읽기", "二つの点数を一緒に見る"),
+      p: t("Two days can have the same mood and different energy. Try 4/2 and 4/5 on separate dates. Compare tagged and untagged days while checking how many days each average covers.", "기분이 같아도 에너지는 다를 수 있어요. 서로 다른 날에 4/2와 4/5를 기록해 보세요. 활동 여부별 평균을 볼 때는 기록한 날 수도 확인하세요.", "気分が同じでもエネルギーは変わります。別の日に4/2と4/5を記録して、活動の有無による平均と日数を比べましょう。") }],
+    faq: [{ q: t("Will the web log sync to MoodPulse?", "웹 기록이 MoodPulse로 동기화되나요?", "Web記録はMoodPulseに同期されますか？"),
+      a: t("No. This tab holds up to seven days for this browser session. The averages show associations only and cannot diagnose a condition.", "아니요. 이 탭의 세션에 최대 7일만 기록해요. 평균은 관련성을 보여 줄 뿐 진단할 수 없어요.", "いいえ。このタブのセッションに最大7日分を保存します。平均は関連を示すだけで診断はできません。") }],
+  },
+  {
+    slug: "offline-net-worth-fire-tracker-alternatives", app: "wealthdeck", tool: "fire-calculator", dateModified: "2026-12-23",
+    reference: "Monarch", sources: { "Monarch": "https://www.monarch.com/pricing", "Charles Schwab": "https://www.schwab.com/learn/story/beyond-4-rule-how-much-can-you-spend-retirement" },
+    title: t("Offline net worth and FIRE alternatives · WealthDeck vs Monarch", "오프라인 순자산·FIRE 관리 비교 · WealthDeck과 Monarch", "オフライン純資産・FIRE管理比較・WealthDeckとMonarch"),
+    description: t("Compare manual net worth snapshots with subscription account syncing, then test the 4% rule in a local FIRE calculator.", "직접 기록하는 월별 순자산과 구독형 계좌 동기화를 비교하고 4% 룰로 FIRE 목표액을 계산해요.", "月次の手入力とサブスク型の口座同期を比較し、4％ルールでFIRE目標額を試算できます。"),
+    lead: t("WealthDeck suits a monthly review without connecting accounts. Monarch offers a subscription with account syncing. Decide how often you want balances refreshed.", "계좌를 연결하지 않고 월별로 점검하려면 WealthDeck을 살펴보세요. Monarch는 구독으로 계좌 동기화를 제공해요. 잔액을 얼마나 자주 갱신할지 정해 보세요.", "口座をつながず月ごとに確認するならWealthDeck、口座同期を利用するなら有料のMonarchが候補です。残高を更新する頻度を決めましょう。"),
+    rows: [
+      { label: t("Balances", "잔액", "残高"),
+        sanda: t("Enter assets and liabilities manually in four currencies.", "네 통화로 자산과 부채를 직접 입력해요.", "4通貨で資産と負債を手入力します。"),
+        check: t("Check support for your institutions before subscribing to Monarch.", "Monarch 구독 전에 사용하는 금융기관의 지원 여부를 확인하세요.", "Monarchを契約する前に利用中の金融機関が対象か確認します。") },
+      { label: t("Planning", "계획", "計画"),
+        sanda: t("Review monthly snapshots and model a FIRE target.", "월별 순자산을 검토하고 FIRE 목표액을 추정해요.", "毎月の純資産を確認しFIRE目標額を試算します。"),
+        check: t("Can you change the withdrawal rate and return independently?", "인출률과 수익률을 따로 바꿀 수 있나요?", "引出率と利回りを別々に変えられますか？") },
+      ROW_STATUS("WealthDeck"),
+    ],
+    sections: [{ h: t("Check the target first", "목표액부터 확인하기", "まず目標額を確認"),
+      p: t("At $2,000 a month, annual spending is $24,000. Dividing by 0.04 gives a $600,000 target. Try 3.5% with the same spending to see how the timeline changes.", "월 200만 원이면 연 2,400만 원이에요. 0.04로 나누면 목표는 6억 원이에요. 지출을 그대로 두고 3.5%로 바꿔 기간을 비교해 보세요.", "月20万円なら年間240万円です。0.04で割ると目標は6,000万円です。支出を固定して3.5%に変え、期間を比べましょう。") }],
+    faq: [{ q: t("Does reaching the target guarantee retirement income?", "목표를 달성하면 은퇴 소득이 보장되나요?", "目標に達すれば退職後の収入は保証されますか？"),
+      a: t("No. The calculator assumes steady returns and omits inflation, taxes and fees. It provides no investment advice.", "아니요. 일정한 수익률을 가정하며 물가·세금·수수료는 제외해요. 투자 자문이 아닙니다.", "いいえ。一定の利回りを仮定し物価変動、税金、手数料は含みません。投資助言ではありません。") }],
   },
 ];
 

@@ -237,10 +237,10 @@ test("reject zero DPI and invalid sensitivity", () => {
   assert.equal(sensitivity("CS2", "Valorant", 0, "sens", 1), null);
   assert.equal(sensitivity("CS2", "Valorant", 800, "cm", NaN), null);
 });
-test("hub has 50 unique apps, 36 unique calculators and 26 unique guides", () => {
+test("hub has 54 unique apps, 40 unique calculators and 30 unique guides", () => {
   assert.deepEqual(
     [APPS, TOOLS, GUIDES].map((items) => new Set(items.map((i) => i.slug)).size),
-    [50, 36, 26],
+    [54, 40, 30],
   );
   for (const app of APPS) {
     if (app.tool) assert.ok(TOOLS.some((t) => t.slug === app.tool));

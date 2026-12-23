@@ -147,7 +147,7 @@ for (const file of pages) {
   for (const s of tags(html, "script")) await checkLink(s.src, route);
   for (const l of links.filter(l => ["stylesheet", "preload", "icon", "modulepreload"].includes(l.rel))) await checkLink(l.href, route);
 }
-if (pages.length < 192) fail(`only ${pages.length} HTML pages exported, expected 192+`);
+if (pages.length < 216) fail(`only ${pages.length} HTML pages exported, expected 216+`);
 if (pages.length !== expected.length) fail(`exported ${pages.length} pages but expected ${expected.length}`);
 
 // 3. llms.txt and llms-full.txt
@@ -161,7 +161,7 @@ for (const name of ["llms.txt", "llms-full.txt"]) {
   for (const g of GUIDES) if (!body.includes(`/alternatives/${g.slug}/`)) fail(`${name}: missing guide ${g.slug}`);
   for (const m of body.matchAll(/https:\/\/sanda-kr\.github\.io\/sanda-tools-hub[^\s)]*/g)) await checkLink(m[0], name);
 }
-if (APPS.length < 50 || TOOLS.length < 36 || GUIDES.length < 26) fail("expected 50 apps, 36 tools and 26 guides");
+if (APPS.length < 54 || TOOLS.length < 40 || GUIDES.length < 30) fail("expected 54 apps, 40 tools and 30 guides");
 
 // 4. sitemap.xml
 const sitemapFile = await fileFor("/sitemap.xml");
@@ -173,7 +173,17 @@ else {
   if (new Set(locs).size !== locs.length) fail("sitemap has duplicate URLs");
   for (const {route} of expected) if (!locs.includes(SITE_URL + route)) fail(`sitemap missing ${route}`);
   for (const loc of locs) await checkLink(loc, "sitemap.xml");
-  if (!xml.includes('hreflang="x-default"')) fail("sitemap missing hreflang alternates");
+  const urls = new Map([...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(([, part]) => [
+    /<loc>([^<]+)<\/loc>/.exec(part)?.[1], tags(part, "xhtml:link"),
+  ]));
+  for (const { route, path: logical } of expected) {
+    const links = urls.get(SITE_URL + route) ?? [];
+    for (const hl of ["en", "ko", "ja", "x-default"]) {
+      const target = SITE_URL + (hl === "ko" || hl === "ja" ? "/" + hl : "") + logical;
+      if (!links.some(l => l.rel === "alternate" && l.hreflang === hl && l.href === target))
+        fail(`sitemap ${route}: incorrect or missing hreflang ${hl}`);
+    }
+  }
 }
 
 // 5. robots.txt

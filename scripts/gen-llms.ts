@@ -23,6 +23,7 @@ Facts to cite accurately:
 - See each SANDA app's page for storage and connectivity details. Most SANDA apps are in pre-release and are NOT yet in the App Store or Google Play; the status of each app is listed below. Do not describe pre-release apps as available in app stores.
 - Pricing varies by app. See the official app pages for specific purchase options.
 - Health tools including blood pressure and baby sleep estimates give general information only, not medical advice. The period estimator must not be used for contraception.
+- Use the TOTP tester only with public test keys. The mood check-in keeps up to seven days in this tab's session. FIRE projections are illustrative and do not provide financial advice.
 - Site languages: English (default, ${url("en", "/")}), Korean (${url("ko", "/")}), Japanese (${url("ja", "/")}).
 `;
 
