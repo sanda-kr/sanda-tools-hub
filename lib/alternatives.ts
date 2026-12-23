@@ -974,6 +974,62 @@ export const GUIDES: Guide[] = [
     faq: [{ q: t("Does reaching the target guarantee retirement income?", "목표를 달성하면 은퇴 소득이 보장되나요?", "目標に達すれば退職後の収入は保証されますか？"),
       a: t("No. The calculator assumes steady returns and omits inflation, taxes and fees. It provides no investment advice.", "아니요. 일정한 수익률을 가정하며 물가·세금·수수료는 제외해요. 투자 자문이 아닙니다.", "いいえ。一定の利回りを仮定し物価変動、税金、手数料は含みません。投資助言ではありません。") }],
   },
+  {
+    slug: "sokey-wordboard-offline-mechanical-keyboard-alternative", dateModified: "2026-12-23",
+    app: "keythock", tool: "mechanical-keyboard-tester", reference: "SoKey · WordBoard",
+    sources: {
+      "SoKey (쏘키) · App Store KR": "https://apps.apple.com/kr/app/id6790016733",
+      "WordBoard · App Store US": "https://apps.apple.com/us/app/wordboard-copy-paste-keyboard/id960167417",
+      "Apple Developer · Configuring open access for a custom keyboard": "https://developer.apple.com/documentation/uikit/configuring-open-access-for-a-custom-keyboard",
+    },
+    title: t(
+      "SoKey and WordBoard alternatives for offline typing",
+      "쏘키·WordBoard 대안 비교와 오프라인 키보드 선택법",
+      "SoKey・WordBoardの代替候補とオフラインキーボードの選び方",
+    ),
+    description: t(
+      "Compare SoKey switch sounds, WordBoard shortcuts and KeyThock’s planned offline keyboard. Check iOS Full Access, Korean layouts and recurring costs.",
+      "쏘키의 타건음, WordBoard의 단축 문구와 KeyThock의 오프라인 키보드 설계를 비교해요. iOS 전체 접근, 한글 자판과 구독 조건도 확인하세요.",
+      "SoKeyの打鍵音、WordBoardの定型文、KeyThockのオフライン設計を比較。iOSのフルアクセス、韓国語配列、継続料金を確認できます。",
+    ),
+    lead: t(
+      "For switch sounds and AI editing, look at SoKey. For reusable templates across devices, consider WordBoard. KeyThock is a pre-release option designed to combine mechanical sounds and saved phrases offline.",
+      "타건음과 AI 교정이 필요하면 쏘키를, 여러 기기에서 같은 문구를 쓰려면 WordBoard를 살펴보세요. 출시 준비 중인 KeyThock은 타건음과 저장 문구를 오프라인에서 함께 쓰도록 설계했어요.",
+      "打鍵音とAI校正ならSoKey、複数の端末で定型文を使うならWordBoardが候補です。リリース準備中のKeyThockは、打鍵音と定型文をオフラインで併用できる設計です。",
+    ),
+    rows: [
+      { label: t("Sounds & cost", "타건음·비용", "打鍵音と料金"),
+        sanda: t("All eight sounds are planned to be free. Ad removal is a one-time purchase.", "타건음 8종은 모두 무료로 제공하고, 광고 제거는 한 번만 결제하는 방식으로 준비 중이에요.", "打鍵音8種はすべて無料で、広告の削除は買い切りの予定です。"),
+        check: t("SoKey’s Korean listing offers Red and Brown free. Blue, Black, Cream and AI editing are among the Pass subscription features.", "쏘키의 한국 스토어 설명에 따르면 적축·갈축은 무료이고 청축·흑축·크림축과 AI 교정 등은 Pass 구독에 포함돼요.", "韓国ストアのSoKeyでは赤軸と茶軸が無料で、青軸・黒軸・クリーム軸やAI校正などはPassの対象です。") },
+      { label: t("Phrases", "저장 문구", "定型文"),
+        sanda: t("Tap once to insert a phrase saved on the device.", "기기에 저장한 문구를 한 번 눌러 입력하는 방식이에요.", "端末に保存した文をワンタップで挿入する設計です。"),
+        check: t("WordBoard’s US listing includes six free keys, unlimited keys with Pro and optional iCloud sync.", "WordBoard 미국 스토어는 무료 키 6개, Pro 무제한 키와 선택형 iCloud 동기화를 안내해요.", "米国ストアのWordBoardでは無料で6キー、Proで無制限となり、iCloud同期も選べます。") },
+      { label: t("Typing offline", "오프라인 입력", "オフライン入力"),
+        sanda: t("The keyboard is designed to process typing and insert snippets without a network connection.", "키보드는 네트워크 연결 없이 입력을 처리하고 저장 문구를 불러오도록 설계했어요.", "キーボードはネット接続なしで文字入力と定型文の挿入を行う設計です。"),
+        check: t("For cloud AI, check what text leaves the device when you request a rewrite and whether plain typing still works offline.", "클라우드 AI로 문장을 고칠 때 어떤 내용이 전송되는지, 오프라인에서도 기본 입력이 되는지 확인하세요.", "クラウドAIで文章を直す際に送信される範囲と、オフラインでも通常の入力ができるかを確認しましょう。") },
+      { ...ROW_STATUS("KeyThock"), label: t("Status", "출시", "提供状況") },
+    ],
+    sections: [
+      { h: t("What iOS Full Access changes", "iOS 전체 접근을 켜면 달라지는 점", "iOSのフルアクセスで変わること"),
+        p: t(
+          "Apple blocks network and speaker access for a keyboard extension by default. Allow Full Access enables additional capabilities, including networking. The switch alone cannot tell you whether text is sent. WordBoard requests it for sharing keys with its app. KeyThock’s zero-network design applies to typing, so check iOS sound permissions separately from the host app’s ads and purchases.",
+          "Apple은 기본적으로 키보드 확장의 네트워크와 스피커 접근을 막아요. ‘전체 접근 허용’을 켜면 네트워크 사용 등이 가능해져요. 권한만으로 입력 내용의 실제 전송 여부를 판단할 수는 없어요. WordBoard는 앱과 키를 공유하기 위해 이 권한을 요청한다고 설명해요. KeyThock의 무통신 설계는 키보드 입력에 적용돼요. iOS 타건음 권한과 본앱의 광고·결제 통신은 따로 확인하세요.",
+          "Appleは初期状態でキーボード拡張のネット通信とスピーカー利用を制限します。「フルアクセスを許可」で通信などが可能になります。権限だけでは実際の送信の有無はわかりません。WordBoardはアプリとキーを共有するために求めると説明しています。KeyThockで通信しない設計の対象はキー入力です。iOSの音声権限や本体アプリの広告・購入時の通信は個別に確認してください。",
+        ) },
+      { h: t("Which Korean layouts are planned?", "어떤 한글 자판을 준비하고 있나요?", "対応予定の韓国語配列は？"),
+        p: t(
+          "The five layouts planned for KeyThock are Dubeolsik (두벌식), Cheonjiin (천지인), Cheonjiin Plus (천지인 플러스), Naratgeul (나랏글) and Danmoeum (단모음). Test a word with a final consonant and then correct it with Backspace. The web tester uses your current input method and previews sounds only.",
+          "KeyThock은 두벌식, 천지인, 천지인 플러스, 나랏글, 단모음까지 한글 자판 5종을 준비하고 있어요. 받침이 있는 단어를 쓴 뒤 지우기 키로 고쳐 보세요. 웹 테스트는 현재 기기 자판으로 입력하며 타건음만 미리 들어볼 수 있어요.",
+          "KeyThockの韓国語配列は두벌식（2ボル式）、천지인、천지인 플러스、나랏글、단모음の5種類を予定しています。パッチムのある単語を打ち、削除キーで直してみましょう。Web版は端末の入力方式を使う打鍵音の試聴用です。",
+        ) },
+    ],
+    faq: [
+      { q: t("Do I need AI to repeat a reply?", "같은 답변을 보낼 때도 AI가 필요한가요?", "同じ返信にAIは必要ですか？"),
+        a: t("A saved snippet works for identical replies like “I’ll check and get back to you.” AI rewriting is useful when you want the tone or wording to change.", "‘확인 후 연락드리겠습니다’처럼 그대로 쓰는 답변은 저장 문구로 충분해요. 말투나 표현을 바꾸고 싶다면 AI 교정을 살펴보세요.", "「確認してご連絡します」のように同じ返信なら定型文で十分です。口調や表現を変えたい場合はAIによる書き換えが役立ちます。") },
+      { q: t("Can I compare sounds before subscribing?", "구독 전에 소리를 비교할 수 있나요?", "契約前に音を比べられますか？"),
+        a: t("Try the same sentence with all eight synthesized sounds here for free. They simulate switch styles. Check each app’s own samples and your local renewal terms before paying.", "이 페이지에서 연결한 무료 도구로 같은 문장을 8가지 합성음으로 입력해 보세요. 스위치 특성을 흉내 낸 소리예요. 결제 전 각 앱의 실제 소리와 지역별 갱신 조건도 확인하세요.", "無料ツールで同じ文を8種類の合成音で試せます。スイッチの特徴を再現した音です。購入前に各アプリの実際の音と地域ごとの更新条件も確認しましょう。") },
+    ],
+  },
 ];
 
 export function guideBySlug(slug: string): Guide | undefined {

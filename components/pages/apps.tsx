@@ -34,7 +34,7 @@ export function AppsPage({ locale }: { locale: Locale }) {
         itemListElement: APPS.map((app, i) => ({
           "@type": "ListItem",
           position: i + 1,
-          item: { "@type": "SoftwareApplication", name: app.name[locale], url: appPageUrl(locale, app.slug), description: app.summary[locale], publisher: ORG },
+          item: { "@type": "SoftwareApplication", name: app.name[locale], identifier: app.identifier, url: appPageUrl(locale, app.slug), description: app.summary[locale], publisher: ORG },
         })),
       },
       breadcrumb(locale, [{ name: UI.home[locale], path: "/" }, { name: UI.appsHeading[locale], path: "/apps/" }]),

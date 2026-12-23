@@ -59,7 +59,7 @@ export async function ToolPage({ locale, params }: SlugProps & { locale: Locale 
         const app = appBySlug(slug);
         return {
           "@type": "SoftwareApplication",
-          name: app.name[locale],
+          name: app.name[locale], identifier: app.identifier,
           url: appPageUrl(locale, slug),
           description: app.summary[locale],
           applicationCategory: CATEGORY[tool.category],

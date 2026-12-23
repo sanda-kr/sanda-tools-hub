@@ -966,6 +966,33 @@ export const TOOLS: ToolMeta[] = [
     disclaimer: t("Illustrative estimates only. No financial advice or guarantee that funds will last.", "예시 계산으로 재무 자문에 해당하지 않으며 자금 지속을 보장하지 않아요.", "試算であり、金融助言や資金が持続する保証ではありません。"),
     sources: { "Charles Schwab": "https://www.schwab.com/learn/story/beyond-4-rule-how-much-can-you-spend-retirement" },
   },
+  {
+    slug: "mechanical-keyboard-tester", apps: ["keythock"], category: "life",
+    name: t("Mechanical keyboard sound tester", "기계식 키보드 타건음 테스트", "メカニカルキーボード打鍵音テスト"),
+    title: t("Mechanical keyboard tester with 8 switch sounds", "기계식 키보드 타건음 8종과 타자 속도 테스트", "メカニカルキーボードの打鍵音8種とタイピング速度テスト"),
+    description: t(
+      "Try eight synthesized switch sounds, from Creamy Thock to a typewriter with an Enter bell. Type in English, Korean or Japanese and see live WPM, CPM and keystrokes.",
+      "크림축부터 엔터 벨이 울리는 타자기까지 8가지 타건음을 비교하세요. 한글·영어·일본어 예문으로 WPM, CPM과 타수를 바로 볼 수 있어요.",
+      "クリーミーな打鍵音から改行ベル付きタイプライターまで8種類を聴き比べ、日本語・英語・韓国語の例文でWPM、CPM、打鍵数を確認できます。",
+    ),
+    intro: t(
+      "Tap a switch to hear it, then type on your keyboard or the keys below. Try Enter on Vintage Typewriter for the bell.",
+      "스위치를 골라 소리를 듣고 실제 키보드나 화면의 키를 눌러 보세요. 타자기에서 엔터를 누르면 벨이 울려요.",
+      "スイッチを選び、手元のキーボードか画面のキーを押してみましょう。タイプライターではEnterでベルが鳴ります。",
+    ),
+    steps: [
+      t("Set the volume and compare the same keys across switches.", "음량을 맞추고 스위치를 바꿔 가며 같은 키를 눌러 보세요.", "音量を調整し、スイッチを替えながら同じキーを押します。"),
+      t("Choose EN, KO or JA. For Korean or Japanese, focus the text box and use your device’s input method. Changing languages clears the test.", "EN, KO, JA 중 예문 언어를 고르세요. 한글·일본어는 입력란을 누르고 기기 자판으로 입력하세요. 언어를 바꾸면 기록이 초기화돼요.", "EN、KO、JAから例文を選びます。日本語や韓国語は入力欄を選び、端末の入力方式を使ってください。言語を替えると記録がリセットされます。"),
+      t("Match the sentence to stop the clock, or type freely. Reset clears the text and counters.", "예문과 일치하면 시간이 멈춰요. 자유롭게 써도 됩니다. 초기화를 누르면 입력과 기록이 지워져요.", "例文と一致すると計測が止まります。自由入力もできます。リセットで入力内容と記録が消えます。"),
+    ],
+    faq: [
+      { q: t("Are these recordings?", "실제 키보드를 녹음한 소리인가요?", "実機の録音ですか？"),
+        a: t("Web Audio synthesizes the sounds locally. Once loaded, the tester works offline without audio downloads. Real keyboards vary with the case and keycaps.", "웹 오디오로 브라우저에서 합성한 소리예요. 페이지를 불러오면 음원 다운로드 없이 오프라인으로 작동해요. 실제 타건음은 하우징과 키캡에 따라 달라져요.", "Web Audioで合成した音です。読み込み後は音源のダウンロードなしでオフラインで動きます。実際の音はケースやキーキャップによって変わります。") },
+      { q: t("How is speed measured?", "타자 속도는 어떻게 계산하나요?", "速度の計算方法は？"),
+        a: t("After one second, CPM uses the characters left in the box, including spaces, per minute. WPM counts five characters as one word. One composed character can take several keystrokes.", "첫 1초가 지나면 공백을 포함해 입력란에 남은 글자 수를 분당 글자 수(CPM)로 환산해요. WPM은 5자를 한 단어로 봐요. 한 글자에 여러 타가 필요할 수 있어요.", "1秒後から空白を含む入力欄の文字数を1分あたりに換算します（CPM）。WPMは5文字を1語とします。1文字に複数回の打鍵が必要な場合があります。") },
+      { q: t("Is my text saved?", "입력한 내용이 저장되나요?", "入力内容は保存されますか？"), a: PRIVATE },
+    ],
+  },
 ];
 
 export function toolBySlug(slug: string): ToolMeta | undefined {
