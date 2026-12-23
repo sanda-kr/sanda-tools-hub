@@ -437,6 +437,34 @@ export const APPS: SandaApp[] = [
     summary: t("Keep appliance serial numbers, warranty dates and filter schedules offline.", "가전 일련번호와 보증 만료일, 필터 교체 일정을 오프라인으로 관리해요.", "家電の製造番号と保証期限、フィルター交換日をオフラインで管理します。"),
     status: PRE,
   },
+  {
+    slug: "vaultotp", tool: "totp-tester",
+    name: t("VaultOTP", "VaultOTP", "VaultOTP"),
+    category: t("2FA security vault", "2FA 보안 금고", "2FAセキュリティ金庫"),
+    summary: t("Generate TOTP and HOTP offline and manage your own encrypted backup file.", "오프라인에서 TOTP·HOTP 코드를 생성하고 암호화 백업 파일을 직접 관리해요.", "オフラインでTOTP・HOTPを生成し、暗号化バックアップを自分で管理します。"),
+    status: PRE,
+  },
+  {
+    slug: "cleanday", tool: "quit-savings",
+    name: t("CleanDay", "CleanDay", "CleanDay"),
+    category: t("Quit & recovery", "습관 단절·회복", "禁酒・習慣断ち"),
+    summary: t("Track multiple habits, time and money saved, daily check-ins and personal milestones.", "여러 습관의 경과 시간과 절약액, 매일의 기록과 이정표를 관리해요.", "複数の習慣の経過時間や節約額、毎日の記録と節目を管理します。"),
+    status: PRE,
+  },
+  {
+    slug: "moodpulse", tool: "mood-checkin",
+    name: t("MoodPulse", "MoodPulse", "MoodPulse"),
+    category: t("Mood & energy journal", "기분·에너지 일기", "気分・エネルギー日記"),
+    summary: t("Compare mood and energy over 14 days, explore activity patterns and view a year in pixels.", "14일간의 기분과 에너지, 활동별 차이와 한 해의 기록을 색으로 살펴봐요.", "14日間の気分とエネルギー、活動別の違い、色で示した1年の記録を確認できます。"),
+    status: PRE,
+  },
+  {
+    slug: "wealthdeck", tool: "fire-calculator",
+    name: t("WealthDeck", "WealthDeck", "WealthDeck"),
+    category: t("Net worth & FIRE", "순자산·FIRE 관리", "純資産・FIRE管理"),
+    summary: t("Record assets and debts in four currencies, track monthly net worth and model FIRE without a bank login.", "은행 로그인 없이 네 통화로 자산·부채를 기록하고 월별 순자산과 FIRE 목표를 살펴봐요.", "銀行ログインなしで4通貨の資産・負債を記録し、毎月の純資産とFIRE目標を確認できます。"),
+    status: PRE,
+  },
 ];
 
 export function appBySlug(slug: string): SandaApp {

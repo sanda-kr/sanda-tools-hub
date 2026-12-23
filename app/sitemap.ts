@@ -4,7 +4,7 @@ import { allRoutes } from "@/lib/routes";
 
 export const dynamic = "force-static";
 
-const LAST_MODIFIED = new Date("2026-12-22T00:00:00Z");
+const LAST_MODIFIED = new Date("2026-12-23T00:00:00Z");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return allRoutes().map(({ locale, path, route }) => ({

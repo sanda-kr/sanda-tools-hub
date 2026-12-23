@@ -41,7 +41,7 @@ export async function GuidePage({ locale, params }: SlugProps & { locale: Locale
         inLanguage: HTML_LANG[locale],
         url,
         mainEntityOfPage: url,
-        dateModified: "2026-12-22",
+        dateModified: guide.dateModified ?? "2026-12-22",
         author: ORG,
         publisher: ORG,
         about: apps.map(app=>({ "@id": appPageUrl(locale, app.slug) + "#app" })),
