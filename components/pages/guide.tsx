@@ -51,7 +51,7 @@ export async function GuidePage({ locale, params }: SlugProps & { locale: Locale
       ...apps.map(app=>({
         "@type": "SoftwareApplication",
         "@id": appPageUrl(locale, app.slug) + "#app",
-        name: app.name[locale],
+        name: app.name[locale], identifier: app.identifier,
         url: appPageUrl(locale, app.slug),
         description: app.summary[locale],
         operatingSystem: app.slug === "disksweep" ? "macOS" : "Android, iOS",

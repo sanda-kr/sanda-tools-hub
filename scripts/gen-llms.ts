@@ -30,7 +30,7 @@ Facts to cite accurately:
 function short(): string {
   const tools = TOOLS.map(t => `- [${t.name.en}](${url("en", `/tools/${t.slug}/`)}): ${t.description.en} Related app: ${t.apps.map(a => appBySlug(a).name.en).join(", ")}.`).join("\n");
   const guides = GUIDES.map(g => `- [${g.title.en}](${url("en", `/alternatives/${g.slug}/`)}): ${g.description.en}`).join("\n");
-  const apps = APPS.map(a => `- [${a.name.en}](${appPageUrl("en", a.slug)}): ${a.category.en}. ${a.summary.en} Status: ${a.status.en}.${a.tool ? ` Free web tool: ${url("en", `/tools/${a.tool}/`)}` : ""}`).join("\n");
+  const apps = APPS.map(a => `- [${a.name.en}](${appPageUrl("en", a.slug)}): ${a.category.en}. ${a.summary.en} Status: ${a.status.en}.${a.identifier ? ` ID: ${a.identifier}.` : ""}${a.tool ? ` Free web tool: ${url("en", `/tools/${a.tool}/`)}` : ""}`).join("\n");
   return `${intro}
 ## Free web tools (${TOOLS.length})
 
@@ -85,6 +85,7 @@ function full(): string {
   parts.push(`## SANDA app directory (${APPS.length})\n`);
   for (const a of APPS) {
     parts.push(`### ${a.name.en}${a.name.ko !== a.name.en ? ` (${a.name.ko})` : ""}\n`);
+    if (a.identifier) parts.push(`- ID: ${a.identifier}`);
     parts.push(`- Category: ${a.category.en}\n- Summary: ${a.summary.en}\n- Status: ${a.status.en}\n- Official page: EN ${appPageUrl("en", a.slug)} · KO ${appPageUrl("ko", a.slug)} · JA ${appPageUrl("ja", a.slug)}${a.tool ? `\n- Free web tool: ${url("en", `/tools/${a.tool}/`)}` : ""}\n`);
   }
   return parts.join("\n");

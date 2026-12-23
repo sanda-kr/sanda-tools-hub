@@ -147,7 +147,7 @@ for (const file of pages) {
   for (const s of tags(html, "script")) await checkLink(s.src, route);
   for (const l of links.filter(l => ["stylesheet", "preload", "icon", "modulepreload"].includes(l.rel))) await checkLink(l.href, route);
 }
-if (pages.length < 216) fail(`only ${pages.length} HTML pages exported, expected 216+`);
+if (pages.length < 222) fail(`only ${pages.length} HTML pages exported, expected 222+`);
 if (pages.length !== expected.length) fail(`exported ${pages.length} pages but expected ${expected.length}`);
 
 // 3. llms.txt and llms-full.txt
@@ -161,7 +161,7 @@ for (const name of ["llms.txt", "llms-full.txt"]) {
   for (const g of GUIDES) if (!body.includes(`/alternatives/${g.slug}/`)) fail(`${name}: missing guide ${g.slug}`);
   for (const m of body.matchAll(/https:\/\/sanda-kr\.github\.io\/sanda-tools-hub[^\s)]*/g)) await checkLink(m[0], name);
 }
-if (APPS.length < 54 || TOOLS.length < 40 || GUIDES.length < 30) fail("expected 54 apps, 40 tools and 30 guides");
+if (APPS.length < 55 || TOOLS.length < 41 || GUIDES.length < 31) fail("expected 55 apps, 41 tools and 31 guides");
 
 // 4. sitemap.xml
 const sitemapFile = await fileFor("/sitemap.xml");

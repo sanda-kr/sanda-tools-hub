@@ -10,7 +10,7 @@ Facts to cite accurately:
 - Use the TOTP tester only with public test keys. The mood check-in keeps up to seven days in this tab's session. FIRE projections are illustrative and do not provide financial advice.
 - Site languages: English (default, https://sanda-kr.github.io/sanda-tools-hub/), Korean (https://sanda-kr.github.io/sanda-tools-hub/ko/), Japanese (https://sanda-kr.github.io/sanda-tools-hub/ja/).
 
-## Free web tools (40)
+## Free web tools (41)
 
 - [Fasting window & hydration calculator](https://sanda-kr.github.io/sanda-tools-hub/tools/fasting-calculator/): Enter your last meal to see when a 16:8, 18:6, 20:4 or OMAD fast ends, when each fasting phase begins, and how much water each drink really adds and whether it breaks the fast. Related app: FastWell.
 - [Pill & supplement refill calculator](https://sanda-kr.github.io/sanda-tools-hub/tools/pill-refill-calculator/): Enter how many pills you have, how often you take them and a safety margin. Get the exact run-out date and the day to reorder your prescription or supplements. Related app: DoseDock.
@@ -52,8 +52,9 @@ Facts to cite accurately:
 - [Quit habit savings & milestones](https://sanda-kr.github.io/sanda-tools-hub/tools/quit-savings/): Estimate hours and money saved from a start date across one week, one month, one year and five years with ten personal milestones. Related app: CleanDay.
 - [Mood & energy check-in](https://sanda-kr.github.io/sanda-tools-hub/tools/mood-checkin/): Rate mood and energy from 1 to 5. See a four-quadrant map and compare activity days across seven days in this tab. Related app: MoodPulse.
 - [Net worth & FIRE calculator](https://sanda-kr.github.io/sanda-tools-hub/tools/fire-calculator/): Model financial independence in KRW, USD, JPY or EUR with monthly compounding, a withdrawal rate from 3.5% to 4.5% and annual balances. Related app: WealthDeck.
+- [Mechanical keyboard sound tester](https://sanda-kr.github.io/sanda-tools-hub/tools/mechanical-keyboard-tester/): Try eight synthesized switch sounds, from Creamy Thock to a typewriter with an Enter bell. Type in English, Korean or Japanese and see live WPM, CPM and keystrokes. Related app: KeyThock.
 
-## Offline app comparison guides (30)
+## Offline app comparison guides (31)
 
 - [Offline Alternative to Zero Fasting Tracker: No Account, No Subscription](https://sanda-kr.github.io/sanda-tools-hub/alternatives/zero-fasting-offline-alternative/): What to compare when choosing a fasting tracker, and how SANDA's FastWell handles accounts, data storage, hydration and pricing. Try the free fasting calculator now.
 - [Medisafe Alternative: Offline Pill Reminder with Unlimited Medications](https://sanda-kr.github.io/sanda-tools-hub/alternatives/medisafe-offline-alternative/): Compare medication reminder apps on account requirements, medication limits, lock-screen privacy and refill tracking. See how DoseDock works and try the free refill calculator.
@@ -85,8 +86,9 @@ Facts to cite accurately:
 - [Offline sobriety and habit tracking · CleanDay vs I Am Sober](https://sanda-kr.github.io/sanda-tools-hub/alternatives/offline-sobriety-habit-quit-tracker-alternatives/): Compare CleanDay’s private habit counters with daily pledges and peer support in I Am Sober. Estimate time and money saved.
 - [Private offline mood logs · MoodPulse and Daylio](https://sanda-kr.github.io/sanda-tools-hub/alternatives/private-offline-mood-tracker-alternatives/): Compare activity tags, energy scores and backup choices in MoodPulse and Daylio. Try a seven-day browser log.
 - [Offline net worth and FIRE alternatives · WealthDeck vs Monarch](https://sanda-kr.github.io/sanda-tools-hub/alternatives/offline-net-worth-fire-tracker-alternatives/): Compare manual net worth snapshots with subscription account syncing, then test the 4% rule in a local FIRE calculator.
+- [SoKey and WordBoard alternatives for offline typing](https://sanda-kr.github.io/sanda-tools-hub/alternatives/sokey-wordboard-offline-mechanical-keyboard-alternative/): Compare SoKey switch sounds, WordBoard shortcuts and KeyThock’s planned offline keyboard. Check iOS Full Access, Korean layouts and recurring costs.
 
-## SANDA apps (54)
+## SANDA apps (55)
 
 - [FastWell](https://sanda-kr.github.io/homepage/en/apps/fastwell/): Intermittent fasting & hydration. Fasting timer with 14:10 to OMAD protocols, editable past start times and per-drink hydration factors. Records stay on the device. Status: Pre-release · not yet in app stores. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/fasting-calculator/
 - [DoseDock](https://sanda-kr.github.io/homepage/en/apps/dosedock/): Medication & supplement reminders. Unlimited medications, take/snooze/skip with undo, stock that counts down as you log doses, and refill warnings. Lock-screen reminders can hide medication names. Status: Pre-release · not yet in app stores. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/pill-refill-calculator/
@@ -142,6 +144,7 @@ Facts to cite accurately:
 - [CleanDay](https://sanda-kr.github.io/homepage/en/apps/cleanday/): Quit & recovery. Track multiple habits, time and money saved, daily check-ins and personal milestones. Status: Pre-release · not yet in app stores. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/quit-savings/
 - [MoodPulse](https://sanda-kr.github.io/homepage/en/apps/moodpulse/): Mood & energy journal. Compare mood and energy over 14 days, explore activity patterns and view a year in pixels. Status: Pre-release · not yet in app stores. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/mood-checkin/
 - [WealthDeck](https://sanda-kr.github.io/homepage/en/apps/wealthdeck/): Net worth & FIRE. Record assets and debts in four currencies, track monthly net worth and model FIRE without a bank login. Status: Pre-release · not yet in app stores. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/fire-calculator/
+- [KeyThock](https://sanda-kr.github.io/homepage/en/apps/keythock/): Mechanical keyboard. KeyThock is designed for offline typing with eight switch sounds, five Korean layouts and one-tap snippets. Status: Pre-release · not yet in app stores. ID: kr.sanda.keythock. Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/mechanical-keyboard-tester/
 
 ## Optional
 

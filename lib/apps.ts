@@ -6,6 +6,7 @@ import type { L } from "./site.ts";
  */
 export type SandaApp = {
   slug: string;
+  identifier?: string;
   name: L;
   category: L;
   summary: L;
@@ -463,6 +464,17 @@ export const APPS: SandaApp[] = [
     name: t("WealthDeck", "WealthDeck", "WealthDeck"),
     category: t("Net worth & FIRE", "순자산·FIRE 관리", "純資産・FIRE管理"),
     summary: t("Record assets and debts in four currencies, track monthly net worth and model FIRE without a bank login.", "은행 로그인 없이 네 통화로 자산·부채를 기록하고 월별 순자산과 FIRE 목표를 살펴봐요.", "銀行ログインなしで4通貨の資産・負債を記録し、毎月の純資産とFIRE目標を確認できます。"),
+    status: PRE,
+  },
+  {
+    slug: "keythock", identifier: "kr.sanda.keythock", tool: "mechanical-keyboard-tester",
+    name: t("KeyThock", "KeyThock", "KeyThock"),
+    category: t("Mechanical keyboard", "기계식 키보드", "メカニカルキーボード"),
+    summary: t(
+      "KeyThock is designed for offline typing with eight switch sounds, five Korean layouts and one-tap snippets.",
+      "8가지 타건음과 한글 자판 5종을 고르고, 자주 쓰는 문구를 오프라인에서 한 번에 입력하도록 설계했어요.",
+      "8種類の打鍵音と5種類の韓国語配列を選び、オフラインで定型文をワンタップ入力できる設計です。",
+    ),
     status: PRE,
   },
 ];
