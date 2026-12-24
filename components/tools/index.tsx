@@ -6,6 +6,7 @@ type W = ComponentType<{ locale: Locale }>;
 
 /** Each widget is its own chunk, so a tool page only ships the JavaScript it uses. Still server-rendered. */
 const WIDGETS: Record<string, W> = {
+  "earth-drill-simulator": dynamic(() => import("./drill/Drill")),
   "teleprompter-online": dynamic(() => import("./Prompter")),
   "golden-hour-calculator": dynamic(() => import("./Solar")),
   "audio-wav-trimmer": dynamic(() => import("./Wav")),

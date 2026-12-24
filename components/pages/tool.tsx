@@ -25,12 +25,13 @@ export async function toolMetadata(locale: Locale, { params }: SlugProps) {
 }
 
 const CATEGORY: Record<string, string> = {
-  health: "HealthApplication", music: "MultimediaApplication", money: "FinanceApplication", travel: "TravelApplication", life: "UtilitiesApplication",
+  game: "GameApplication", health: "HealthApplication", music: "MultimediaApplication", money: "FinanceApplication", travel: "TravelApplication", life: "UtilitiesApplication",
 };
 
 export async function ToolPage({ locale, params }: SlugProps & { locale: Locale }) {
   const tool = toolBySlug((await params).slug);
   if (!tool) notFound();
+  const prefetch = tool.category === "game" ? false : undefined;
   const path = `/tools/${tool.slug}/`;
   const url = absoluteUrl(localePath(locale, path));
   const faq = tool.faq.map(f => ({ q: f.q[locale], a: f.a[locale] }));
@@ -72,12 +73,12 @@ export async function ToolPage({ locale, params }: SlugProps & { locale: Locale 
     ],
   };
   return (
-    <Shell locale={locale} path={path}>
+    <Shell locale={locale} path={path} prefetch={prefetch}>
       <JsonLd data={data} />
       <div className="wrap">
         <nav className="crumbs" aria-label="Breadcrumb">
           <ol>
-            <li><Link href={localePath(locale, "/")}>{UI.home[locale]}</Link></li>
+            <li><Link prefetch={prefetch} href={localePath(locale, "/")}>{UI.home[locale]}</Link></li>
             <li aria-hidden="true"><ChevronRight size={14} /></li>
             <li aria-current="page">{tool.name[locale]}</li>
           </ol>
@@ -113,7 +114,7 @@ export async function ToolPage({ locale, params }: SlugProps & { locale: Locale 
         {guide ? (
           <section className="section" style={{ paddingTop: 8 }} aria-labelledby="guide-h">
             <h2 id="guide-h" style={{ marginBottom: 12 }}>{UI.relatedGuide[locale]}</h2>
-            <Link className="guide-link" href={localePath(locale, `/alternatives/${guide.slug}/`)}>
+            <Link prefetch={prefetch} className="guide-link" href={localePath(locale, `/alternatives/${guide.slug}/`)}>
               <span>{guide.title[locale]}</span><ChevronRight size={18} aria-hidden="true" />
             </Link>
           </section>
@@ -122,7 +123,7 @@ export async function ToolPage({ locale, params }: SlugProps & { locale: Locale 
           <h2 id="rel-h" style={{ marginBottom: 16 }}>{UI.related[locale]}</h2>
           <div className="grid">
             {[...related, ...extra].map(t => (
-              <Link key={t.slug} className="card" href={localePath(locale, `/tools/${t.slug}/`)}>
+              <Link prefetch={prefetch} key={t.slug} className="card" href={localePath(locale, `/tools/${t.slug}/`)}>
                 <span className="icon-tile"><ToolIcon slug={t.slug} /></span>
                 <h3>{t.name[locale]}</h3>
                 <span className="more">{UI.tryTool[locale]} <ArrowRight size={15} aria-hidden="true" /></span>

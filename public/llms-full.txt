@@ -10,7 +10,7 @@ Facts to cite accurately:
 - Use the TOTP tester only with public test keys. The mood check-in keeps up to seven days in this tab's session. FIRE projections are illustrative and do not provide financial advice.
 - Site languages: English (default, https://sanda-kr.github.io/sanda-tools-hub/), Korean (https://sanda-kr.github.io/sanda-tools-hub/ko/), Japanese (https://sanda-kr.github.io/sanda-tools-hub/ja/).
 
-## Free web tools (44)
+## Free web tools (45)
 
 ### Fasting window & hydration calculator
 
@@ -2506,7 +2506,72 @@ A: 8〜96 kHzのモノラルまたはステレオの非圧縮16ビットPCM（�
 Q: 保存時も速度が変わりますか？
 A: 速度と音程が変わるのは試聴時だけです。新しいWAVは元のサンプルレートとチャンネル数を保ち、フェードとゲインを反映し、メタデータは除きます。
 
-## Offline app comparison guides (34)
+### Earth drill simulator
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/earth-drill-simulator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/earth-drill-simulator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/earth-drill-simulator/
+Related SANDA app: CoreDrill (https://sanda-kr.github.io/homepage/en/apps/coredrill/, status: Pre-release · not yet in app stores)
+
+#### English: Earth Drill Simulator · Dig to the Antipode
+
+Drill 12,742 km through Earth in a free browser game. Manage heat, mine ore, upgrade your rig and explore a cross-section of Earth offline after loading.
+
+How fast can you drill 12,742 km? Use short bursts of overdrive, vent the heat and spend your credits on upgrades.
+
+1. Start auto-drilling. Each 12 km yields ore worth 3 credits per piece.
+2. Tap overdrive for 2 seconds of triple thrust. At 90% heat, speed halves. Vent to shed up to 60 points of heat.
+3. Upgrade the drill for extra ore, the engine for speed or the cooler to reduce heat. Cross the center at 6,371 km and race to the far surface.
+
+Q: Can I play offline?
+A: Yes. Once loaded, this tab runs the entire game locally. Reloading clears your run. CoreDrill saves are separate.
+
+Q: Why does the explorer repeat layers?
+A: The tunnel keeps getting longer past the center, but the nearest surface gets closer. The explorer traces the crust, mantle, outer core and inner core in reverse on the way out.
+
+https://science.nasa.gov/earth/facts/
+
+Note: The eight stages, including Deep Magma, are arcade zones. The explorer approximates four main layers. Temperature and pressure are illustrative game values.
+
+#### Korean: 지구 굴착 시뮬레이터 · 대척점까지 땅파기
+
+무료 브라우저 게임에서 열을 식히고 광석을 캐며 장비를 강화해 지구 반대편 12,742km까지 뚫어 보세요. 로딩 후 오프라인으로 지구 단면도 살펴볼 수 있어요.
+
+12,742km를 뚫는 데 얼마나 걸릴까요? 오버드라이브로 가속하고 냉각수를 뿌리면서 크레딧으로 장비를 강화하세요.
+
+1. 자동 굴착을 시작하세요. 12km마다 광석을 얻고 개당 3크레딧이 쌓여요.
+2. 오버드라이브를 누르면 2초간 추진력이 3배가 돼요. 열이 90%에 달하면 속도가 반으로 줄어요. 냉각수로 최대 60%p를 낮추세요.
+3. 드릴은 채굴량을, 엔진은 속도를 높여요. 쿨러는 발열을 줄여요. 6,371km 지점의 중심을 지나 반대편으로 나가세요.
+
+Q: 오프라인에서도 되나요?
+A: 페이지가 열린 뒤에는 인터넷 없이 이 탭에서 플레이할 수 있어요. 새로고침하면 기록이 사라져요. CoreDrill 저장 파일과는 별개예요.
+
+Q: 탐색기에 같은 층이 다시 나오는 이유는 뭔가요?
+A: 중심을 지나면 터널 길이는 늘어도 반대편 지표가 가까워져요. 탐색기에서는 내핵, 외핵, 맨틀, 지각 순으로 다시 지나가요.
+
+https://science.nasa.gov/earth/facts/
+
+Note: 심부 마그마 등 8개 구간은 게임 설정이에요. 탐색기는 지구의 주요 4개 층을 단순화했어요. 온도와 압력은 게임용 수치예요.
+
+#### Japanese: 地球掘削シミュレーター・対蹠点まで掘ろう
+
+無料のブラウザゲームで熱を抑え、鉱石を採掘して装備を強化。地球の反対側まで12,742 km掘り進みましょう。読み込み後はオフラインで地球の断面も調べられます。
+
+12,742 kmを何秒で掘り抜けるでしょうか。オーバードライブで加速し、冷却水で熱を逃がしながらクレジットで装備を強化しましょう。
+
+1. 自動掘削を開始。12 kmごとに鉱石が採れ、1個につき3クレジットが入ります。
+2. オーバードライブで2秒間、推力が3倍に。熱が90%に達すると速度が半減します。冷却水で最大60ポイント下げましょう。
+3. ドリルで採掘量を、エンジンで速度を上げ、クーラーで発熱を抑えます。6,371 kmの中心を越えて反対側の地表を目指します。
+
+Q: オフラインでも遊べますか？
+A: 読み込み後はこのタブで通信せずに遊べます。再読み込みで記録は消えます。CoreDrillのセーブとは別です。
+
+Q: 同じ層がもう一度現れるのはなぜですか？
+A: 中心を過ぎてもトンネルは延びますが、反対側の地表に近づきます。内核、外核、マントル、地殻の順に再び通ります。
+
+https://science.nasa.gov/earth/facts/
+
+Note: 深部マグマなど8区間はゲームの設定です。探索図では地球の主な4層を簡略化しています。温度と圧力はゲーム用の値です。
+
+## Offline app comparison guides (35)
 
 ### Offline Alternative to Zero Fasting Tracker: No Account, No Subscription
 
@@ -4600,9 +4665,79 @@ A: Webは32 MiB以下のファイル編集用でマイクを使いません。�
 Q: 音声の保存先は？
 A: 音声はブラウザのメモリ内で処理し、新しいWAVとして保存します。SANDAへの送信はありません。保存先の同期設定も確認しましょう。
 
+### How to Choose an Offline Digging Game Without Forced Ads
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/offline-digging-drill-game-no-forced-ads/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/offline-digging-drill-game-no-forced-ads/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/offline-digging-drill-game-no-forced-ads/
+
+#### English: How to Choose an Offline Digging Game Without Forced Ads
+
+You have five minutes on a train and need one more ore for a faster engine. Can you get it without signal, a video or a refill timer? Use these checks for any digging game. The CoreDrill column describes SANDA’s pre-release build.
+
+- Ad breaks: No forced gameplay ads. Ads default to off. Only the settings footer has a banner slot. (Decline a bonus video. Can you still collect the base reward and keep drilling?)
+- Stamina: No stamina refills. Heat slows the rig. Guardians can stop progress until you fight them. (After a long run, can you start another immediately in airplane mode?)
+- Ore exchange: Exchange five lower-tier ores for one unlocked ore one tier higher. Research improves the rate to four, then three. (Can you see the cost before trading? Is the output guaranteed or random?)
+- Save files: Local saves with manual JSON export and confirmed restore in Settings. (Can you keep a copy outside the app and restore it on a compatible device?)
+- Availability: CoreDrill is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Count the cost of two ore conversions**
+At five for one, skipping two ore tiers takes 25 pieces. At three for one it takes nine. If your next upgrade also uses the lower ore, set those pieces aside first. A fixed exchange gives you a choice between mining longer and spending a known amount now.
+
+**Before changing phones**
+Keep the original installation. Export a dated copy outside the app, transfer it to the new device and back up any existing run there before restoring. Check depth and rig levels before erasing the old copy. A manual backup only includes progress up to export time.
+
+Q: Does offline play rule out forced ads?
+A: Offline support tells you what works without a connection. Test a second run online too, especially after a reward or a restart.
+
+Q: Can I move this browser run to CoreDrill?
+A: No. The browser simulator is a short, ad-free run with three upgrades. It resets on reload. Ore exchange and JSON backups belong to the separate CoreDrill app.
+
+#### Korean: 강제 광고 없는 오프라인 땅파기 게임 고르는 법
+
+기차에서 5분 정도 시간이 나고 엔진 강화에 광석이 하나 모자라요. 통신이 끊겨도 영상 시청이나 행동력 충전 없이 얻을 수 있을까요? 아래 기준으로 비교해 보세요. CoreDrill 항목은 산다의 출시 전 버전을 기준으로 정리했어요.
+
+- 광고 시점: 플레이 도중 강제 광고가 없어요. 광고는 기본으로 꺼져 있고 설정 하단에만 배너 자리가 있어요. (보너스 영상을 거절해도 기본 보상을 받고 계속 팔 수 있나요?)
+- 행동력: 행동력 충전은 없어요. 과열되면 느려지고 수호자를 만나면 처치할 때까지 진행이 멈춰요. (오래 플레이한 뒤 비행기 모드에서 곧바로 다시 시작할 수 있나요?)
+- 광석 변환: 하위 광석 5개를 이미 해금한 바로 위 등급 광석 1개로 바꿔요. 연구하면 필요한 수량이 4개, 3개로 줄어요. (교환 전 비용이 보이나요? 결과가 확정인가요, 무작위인가요?)
+- 저장 파일: 기기에 저장하며 설정에서 JSON으로 내보내거나 확인 후 복원해요. (앱 밖에 사본을 보관하고 호환 기기에서 복원할 수 있나요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**두 단계 변환 비용 계산하기**
+5개로 1개를 만들면 두 등급 위 광석 하나에 25개가 들어요. 3개로 1개를 만들면 9개예요. 다음 강화에도 하위 광석이 필요하면 그만큼 먼저 남겨 두세요. 비율이 고정되면 채굴을 더 할지 지금 교환할지 판단하기 쉬워요.
+
+**휴대폰을 바꾸기 전에**
+기존 앱을 그대로 두고 날짜를 붙인 파일을 앱 밖에 저장해 새 기기로 옮기세요. 새 기기에도 진행 기록이 있으면 먼저 백업하세요. 복원 뒤 깊이와 장비 레벨을 대조하고 나서 이전 사본을 지우세요. 수동 백업에는 내보낸 시점까지만 담겨요.
+
+Q: 오프라인 게임은 강제 광고가 없나요?
+A: 오프라인 지원은 연결 없이 가능한 범위를 뜻해요. 온라인에서도 다시 플레이하며 보상을 받거나 재시작한 직후를 확인하세요.
+
+Q: 웹에서 판 기록을 CoreDrill로 옮길 수 있나요?
+A: 아니요. 브라우저에서는 광고 없이 세 가지 장비를 강화하며 짧게 플레이하고 새로고침하면 초기화돼요. 광석 변환과 JSON 백업은 별도 앱 CoreDrill의 기능이에요.
+
+#### Japanese: 強制広告のないオフライン掘削ゲームの選び方
+
+電車の中で遊べるのは5分。エンジン強化に鉱石があと1個必要です。圏外でも動画や回復待ちなしで入手できるでしょうか。次の項目で比べてみましょう。CoreDrill欄はSANDAの公開前の仕様です。
+
+- 広告のタイミング: プレイ中の強制広告はありません。初期設定では広告はオフで、バナー枠は設定画面の下部だけです。 (ボーナス動画を断っても基本報酬を受け取り、掘り続けられますか？)
+- スタミナ: スタミナの回復待ちはありません。過熱で減速し、守護者を倒すまで先には進めません。 (長く遊んだ後、機内モードですぐ次のプレイを始められますか？)
+- 鉱石変換: 下位の鉱石5個を解放済みの1段上の鉱石1個に変換。研究で必要数は4個、さらに3個に減ります。 (交換前に必要数が分かりますか？結果は確定ですか、抽選ですか？)
+- セーブファイル: 端末に保存し、設定からJSONの書き出しと確認後の復元ができます。 (アプリの外にコピーを保管し、対応端末で復元できますか？)
+- 提供状況: CoreDrillはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**2段階の変換費用を計算する**
+5個で1個なら2段上の鉱石には25個、3個で1個なら9個必要です。次の強化にも下位の鉱石を使うなら先に取り分けましょう。比率が固定なら、掘り続けるか今交換するかを判断できます。
+
+**機種変更の前に**
+元のアプリを残し、日付を付けてアプリ外に書き出したファイルを新端末に移します。新端末にも記録があれば復元前に退避します。深さと装備レベルを照合してから古いコピーを消しましょう。手動保存の対象は書き出し時点までです。
+
+Q: オフラインなら強制広告はありませんか？
+A: オフライン対応は通信なしで使える範囲を示します。オンラインでも再度遊び、報酬の受け取り直後や再開時を確認しましょう。
+
+Q: ブラウザの記録をCoreDrillに移せますか？
+A: 移せません。ブラウザ版は広告なしで3種類の装備を強化するミニゲームで、再読み込みでリセットされます。鉱石変換とJSON保存は別アプリのCoreDrillの機能です。
+
 Product names of other apps are trademarks of their respective owners; SANDA is not affiliated with them.
 
-## SANDA app directory (58)
+## SANDA app directory (59)
 
 ### FastWell
 
@@ -5058,3 +5193,12 @@ Product names of other apps are trademarks of their respective owners; SANDA is 
 - Status: Pre-release · not yet in app stores
 - Official page: EN https://sanda-kr.github.io/homepage/en/apps/tapecut/ · KO https://sanda-kr.github.io/homepage/apps/tapecut/ · JA https://sanda-kr.github.io/homepage/ja/apps/tapecut/
 - Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/audio-wav-trimmer/
+
+### CoreDrill
+
+- ID: kr.sanda.coredrill
+- Category: Offline drilling game
+- Summary: Build a mining crew, turn spare ore into upgrade materials and challenge eight guardians. Export your progress as a JSON file.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/coredrill/ · KO https://sanda-kr.github.io/homepage/apps/coredrill/ · JA https://sanda-kr.github.io/homepage/ja/apps/coredrill/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/earth-drill-simulator/

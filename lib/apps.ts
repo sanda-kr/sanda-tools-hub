@@ -498,6 +498,17 @@ export const APPS: SandaApp[] = [
     summary: t("Bookmark a take while recording, loop a passage and save an edited mono WAV copy.", "녹음 중에 북마크를 찍고 구간을 반복해서 들은 뒤 편집본을 모노 WAV로 저장해요.", "録音中に目印を付け、区間を繰り返し聴いて編集結果をモノラルWAVに保存できます。"),
     status: PRE,
   },
+  {
+    slug: "coredrill", identifier: "kr.sanda.coredrill", tool: "earth-drill-simulator",
+    name: t("CoreDrill", "CoreDrill", "CoreDrill"),
+    category: t("Offline drilling game", "오프라인 땅파기 게임", "オフライン掘削ゲーム"),
+    summary: t(
+      "Build a mining crew, turn spare ore into upgrade materials and challenge eight guardians. Export your progress as a JSON file.",
+      "채굴대를 꾸리고 남는 광석을 강화 재료로 바꿔 수호자 8명에게 도전하세요. 진행 기록은 JSON 파일로 백업할 수 있어요.",
+      "採掘隊を編成し、余った鉱石を強化素材に変えて8体の守護者に挑戦。進行状況をJSONファイルに保存できます。",
+    ),
+    status: PRE,
+  },
 ];
 
 export function appBySlug(slug: string): SandaApp {
