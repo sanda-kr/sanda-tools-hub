@@ -1,0 +1,21 @@
+1:"$Sreact.fragment"
+2:"/sanda-tools-hub/_next/static/chunks/3m1ey3ae31zl2.js"
+3:I[22016,["$2"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+9:I[97367,["$2"],"OutletBoundary"]
+a:"$Sreact.suspense"
+c:"ViewportBoundary"
+d:I[97367,["$2"],"$c"]
+f:"MetadataBoundary"
+10:I[97367,["$2"],"$f"]
+12:I[68027,[],"default",1]
+:HL["/sanda-tools-hub/_next/static/chunks/3xqszm-ncs8fm.css","style"]
+7:X
+8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[null,null,["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
+4:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/sanda-tools-hub/_next/static/chunks/3xqszm-ncs8fm.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/sanda-tools-hub/_next/static/chunks/3m1ey3ae31zl2.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","main",null,{"id":"main","className":"wrap","style":{"padding":"96px 20px"},"children":[["$","p",null,{"className":"kicker","children":"404"}],["$","h1",null,{"style":{"fontSize":36,"marginTop":12},"children":"Page not found"}],["$","p",null,{"style":{"marginTop":8,"color":"var(--muted)"},"children":["페이지를 찾을 수 없어요"," · ","ページが見つかりません"]}],["$","div",null,{"className":"row","style":{"marginTop":28},"children":[["$","$L3","en",{"className":"btn btn-ghost","href":"/","lang":"en","children":"English"}],["$","$L3","ko",{"className":"btn btn-ghost","href":"/ko/","lang":"ko","children":"한국어"}],["$","$L3","ja",{"className":"btn btn-ghost","href":"/ja/","lang":"ja","children":"日本語"}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"b8csMszbkXTHEokUKTGCW"}
+7:C
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+b:null
+11:[["$","title","0",{"children":"404 · SANDA Tools"}],["$","meta","1",{"name":"robots","content":"noindex"}]]

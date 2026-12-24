@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Falternatives\u002F[slug]","\u002Fja\u002Falternatives\u002F[slug]","\u002Fja\u002Ftools\u002F[slug]","\u002Fko\u002Falternatives\u002F[slug]","\u002Fko\u002Ftools\u002F[slug]","\u002Ftools\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
