@@ -5,7 +5,7 @@ export type ToolMeta = {
   slug: string;
   /** SANDA apps this tool leads to (first is primary). */
   apps: string[];
-  category: "health" | "music" | "money" | "travel" | "life";
+  category: "health" | "music" | "money" | "travel" | "life" | "game";
   name: L;
   /** <title> without the site suffix. */
   title: L;
@@ -1047,6 +1047,34 @@ export const TOOLS: ToolMeta[] = [
       { q: t("Does the download change speed?", "저장한 파일의 속도도 바뀌나요?", "保存時も速度が変わりますか？"),
         a: t("Preview speed changes playback and pitch only while listening. The new WAV keeps the original sample rate and channel count, applies fades and gain, and omits metadata.", "속도와 음높이 변화는 미리 듣기에만 적용돼요. 새 WAV는 원래 샘플레이트와 채널 수를 유지하고 페이드와 게인을 반영해요. 메타데이터는 제외해요.", "速度と音程が変わるのは試聴時だけです。新しいWAVは元のサンプルレートとチャンネル数を保ち、フェードとゲインを反映し、メタデータは除きます。") },
     ],
+  },
+  {
+    slug: "earth-drill-simulator", apps: ["coredrill"], category: "game",
+    name: t("Earth drill simulator", "지구 굴착 시뮬레이터", "地球掘削シミュレーター"),
+    title: t("Earth Drill Simulator · Dig to the Antipode", "지구 굴착 시뮬레이터 · 대척점까지 땅파기", "地球掘削シミュレーター・対蹠点まで掘ろう"),
+    description: t(
+      "Drill 12,742 km through Earth in a free browser game. Manage heat, mine ore, upgrade your rig and explore a cross-section of Earth offline after loading.",
+      "무료 브라우저 게임에서 열을 식히고 광석을 캐며 장비를 강화해 지구 반대편 12,742km까지 뚫어 보세요. 로딩 후 오프라인으로 지구 단면도 살펴볼 수 있어요.",
+      "無料のブラウザゲームで熱を抑え、鉱石を採掘して装備を強化。地球の反対側まで12,742 km掘り進みましょう。読み込み後はオフラインで地球の断面も調べられます。",
+    ),
+    intro: t(
+      "How fast can you drill 12,742 km? Use short bursts of overdrive, vent the heat and spend your credits on upgrades.",
+      "12,742km를 뚫는 데 얼마나 걸릴까요? 오버드라이브로 가속하고 냉각수를 뿌리면서 크레딧으로 장비를 강화하세요.",
+      "12,742 kmを何秒で掘り抜けるでしょうか。オーバードライブで加速し、冷却水で熱を逃がしながらクレジットで装備を強化しましょう。",
+    ),
+    steps: [
+      t("Start auto-drilling. Each 12 km yields ore worth 3 credits per piece.", "자동 굴착을 시작하세요. 12km마다 광석을 얻고 개당 3크레딧이 쌓여요.", "自動掘削を開始。12 kmごとに鉱石が採れ、1個につき3クレジットが入ります。"),
+      t("Tap overdrive for 2 seconds of triple thrust. At 90% heat, speed halves. Vent to shed up to 60 points of heat.", "오버드라이브를 누르면 2초간 추진력이 3배가 돼요. 열이 90%에 달하면 속도가 반으로 줄어요. 냉각수로 최대 60%p를 낮추세요.", "オーバードライブで2秒間、推力が3倍に。熱が90%に達すると速度が半減します。冷却水で最大60ポイント下げましょう。"),
+      t("Upgrade the drill for extra ore, the engine for speed or the cooler to reduce heat. Cross the center at 6,371 km and race to the far surface.", "드릴은 채굴량을, 엔진은 속도를 높여요. 쿨러는 발열을 줄여요. 6,371km 지점의 중심을 지나 반대편으로 나가세요.", "ドリルで採掘量を、エンジンで速度を上げ、クーラーで発熱を抑えます。6,371 kmの中心を越えて反対側の地表を目指します。"),
+    ],
+    faq: [
+      { q: t("Can I play offline?", "오프라인에서도 되나요?", "オフラインでも遊べますか？"),
+        a: t("Yes. Once loaded, this tab runs the entire game locally. Reloading clears your run. CoreDrill saves are separate.", "페이지가 열린 뒤에는 인터넷 없이 이 탭에서 플레이할 수 있어요. 새로고침하면 기록이 사라져요. CoreDrill 저장 파일과는 별개예요.", "読み込み後はこのタブで通信せずに遊べます。再読み込みで記録は消えます。CoreDrillのセーブとは別です。") },
+      { q: t("Why does the explorer repeat layers?", "탐색기에 같은 층이 다시 나오는 이유는 뭔가요?", "同じ層がもう一度現れるのはなぜですか？"),
+        a: t("The tunnel keeps getting longer past the center, but the nearest surface gets closer. The explorer traces the crust, mantle, outer core and inner core in reverse on the way out.", "중심을 지나면 터널 길이는 늘어도 반대편 지표가 가까워져요. 탐색기에서는 내핵, 외핵, 맨틀, 지각 순으로 다시 지나가요.", "中心を過ぎてもトンネルは延びますが、反対側の地表に近づきます。内核、外核、マントル、地殻の順に再び通ります。") },
+    ],
+    disclaimer: t("The eight stages, including Deep Magma, are arcade zones. The explorer approximates four main layers. Temperature and pressure are illustrative game values.", "심부 마그마 등 8개 구간은 게임 설정이에요. 탐색기는 지구의 주요 4개 층을 단순화했어요. 온도와 압력은 게임용 수치예요.", "深部マグマなど8区間はゲームの設定です。探索図では地球の主な4層を簡略化しています。温度と圧力はゲーム用の値です。"),
+    sources: { "NASA · Earth Facts": "https://science.nasa.gov/earth/facts/" },
   },
 ];
 

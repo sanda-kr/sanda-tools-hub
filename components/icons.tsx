@@ -1,6 +1,7 @@
-import { MonitorPlay, Sun, Scissors, Keyboard, KeyRound, Sunrise, Smile, ChartSpline, GlassWater, Coffee, Backpack, Coins, Clock, Wheat, Link2, Crosshair, Baby, PawPrint, Wind, Utensils, Dumbbell, Brain, Receipt, HeartPulse, Sprout, BookOpen, Fuel, Grid3X3, ScanBarcode, TimerReset, Radar, Shirt, TriangleRight, CalendarClock, AudioLines, CalendarHeart, Luggage, Medal, Moon, PiggyBank, Pill, Timer, Users, Volume2, type LucideIcon } from "lucide-react";
+import { Drill, MonitorPlay, Sun, Scissors, Keyboard, KeyRound, Sunrise, Smile, ChartSpline, GlassWater, Coffee, Backpack, Coins, Clock, Wheat, Link2, Crosshair, Baby, PawPrint, Wind, Utensils, Dumbbell, Brain, Receipt, HeartPulse, Sprout, BookOpen, Fuel, Grid3X3, ScanBarcode, TimerReset, Radar, Shirt, TriangleRight, CalendarClock, AudioLines, CalendarHeart, Luggage, Medal, Moon, PiggyBank, Pill, Timer, Users, Volume2, type LucideIcon } from "lucide-react";
 
 export const TOOL_ICONS: Record<string, LucideIcon> = {
+  "earth-drill-simulator": Drill,
   "teleprompter-online": MonitorPlay,
   "golden-hour-calculator": Sun,
   "audio-wav-trimmer": Scissors,

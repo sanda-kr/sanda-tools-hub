@@ -1093,6 +1093,45 @@ export const GUIDES: Guide[] = [
     ],
     sources: { "Voice Recorder & Audio Editor · US App Store": "https://apps.apple.com/us/app/voice-recorder-audio-editor/id685310398" },
   },
+  {
+    dateModified: "2026-12-24",
+    slug: "offline-digging-drill-game-no-forced-ads", app: "coredrill", tool: "earth-drill-simulator",
+    reference: "Offline digging games",
+    title: t("How to Choose an Offline Digging Game Without Forced Ads", "강제 광고 없는 오프라인 땅파기 게임 고르는 법", "強制広告のないオフライン掘削ゲームの選び方"),
+    description: t("Compare forced videos, stamina timers, ore exchange rates and JSON backups with CoreDrill’s pre-release design. Try a free browser drill run.", "강제 광고와 행동력 제한, 광석 교환 비율, JSON 백업을 출시 준비 중인 CoreDrill과 비교하고 브라우저에서 직접 굴착해 보세요.", "強制広告、スタミナ制限、鉱石の交換比率、JSONバックアップを公開準備中のCoreDrillと比較。ブラウザで掘削を試せます。"),
+    lead: t(
+      "You have five minutes on a train and need one more ore for a faster engine. Can you get it without signal, a video or a refill timer? Use these checks for any digging game. The CoreDrill column describes SANDA’s pre-release build.",
+      "기차에서 5분 정도 시간이 나고 엔진 강화에 광석이 하나 모자라요. 통신이 끊겨도 영상 시청이나 행동력 충전 없이 얻을 수 있을까요? 아래 기준으로 비교해 보세요. CoreDrill 항목은 산다의 출시 전 버전을 기준으로 정리했어요.",
+      "電車の中で遊べるのは5分。エンジン強化に鉱石があと1個必要です。圏外でも動画や回復待ちなしで入手できるでしょうか。次の項目で比べてみましょう。CoreDrill欄はSANDAの公開前の仕様です。",
+    ),
+    rows: [
+      { label: t("Ad breaks", "광고 시점", "広告のタイミング"),
+        sanda: t("No forced gameplay ads. Ads default to off. Only the settings footer has a banner slot.", "플레이 도중 강제 광고가 없어요. 광고는 기본으로 꺼져 있고 설정 하단에만 배너 자리가 있어요.", "プレイ中の強制広告はありません。初期設定では広告はオフで、バナー枠は設定画面の下部だけです。"),
+        check: t("Decline a bonus video. Can you still collect the base reward and keep drilling?", "보너스 영상을 거절해도 기본 보상을 받고 계속 팔 수 있나요?", "ボーナス動画を断っても基本報酬を受け取り、掘り続けられますか？") },
+      { label: t("Stamina", "행동력", "スタミナ"),
+        sanda: t("No stamina refills. Heat slows the rig. Guardians can stop progress until you fight them.", "행동력 충전은 없어요. 과열되면 느려지고 수호자를 만나면 처치할 때까지 진행이 멈춰요.", "スタミナの回復待ちはありません。過熱で減速し、守護者を倒すまで先には進めません。"),
+        check: t("After a long run, can you start another immediately in airplane mode?", "오래 플레이한 뒤 비행기 모드에서 곧바로 다시 시작할 수 있나요?", "長く遊んだ後、機内モードですぐ次のプレイを始められますか？") },
+      { label: t("Ore exchange", "광석 변환", "鉱石変換"),
+        sanda: t("Exchange five lower-tier ores for one unlocked ore one tier higher. Research improves the rate to four, then three.", "하위 광석 5개를 이미 해금한 바로 위 등급 광석 1개로 바꿔요. 연구하면 필요한 수량이 4개, 3개로 줄어요.", "下位の鉱石5個を解放済みの1段上の鉱石1個に変換。研究で必要数は4個、さらに3個に減ります。"),
+        check: t("Can you see the cost before trading? Is the output guaranteed or random?", "교환 전 비용이 보이나요? 결과가 확정인가요, 무작위인가요?", "交換前に必要数が分かりますか？結果は確定ですか、抽選ですか？") },
+      { label: t("Save files", "저장 파일", "セーブファイル"),
+        sanda: t("Local saves with manual JSON export and confirmed restore in Settings.", "기기에 저장하며 설정에서 JSON으로 내보내거나 확인 후 복원해요.", "端末に保存し、設定からJSONの書き出しと確認後の復元ができます。"),
+        check: t("Can you keep a copy outside the app and restore it on a compatible device?", "앱 밖에 사본을 보관하고 호환 기기에서 복원할 수 있나요?", "アプリの外にコピーを保管し、対応端末で復元できますか？") },
+      ROW_STATUS("CoreDrill"),
+    ],
+    sections: [
+      { h: t("Count the cost of two ore conversions", "두 단계 변환 비용 계산하기", "2段階の変換費用を計算する"),
+        p: t("At five for one, skipping two ore tiers takes 25 pieces. At three for one it takes nine. If your next upgrade also uses the lower ore, set those pieces aside first. A fixed exchange gives you a choice between mining longer and spending a known amount now.", "5개로 1개를 만들면 두 등급 위 광석 하나에 25개가 들어요. 3개로 1개를 만들면 9개예요. 다음 강화에도 하위 광석이 필요하면 그만큼 먼저 남겨 두세요. 비율이 고정되면 채굴을 더 할지 지금 교환할지 판단하기 쉬워요.", "5個で1個なら2段上の鉱石には25個、3個で1個なら9個必要です。次の強化にも下位の鉱石を使うなら先に取り分けましょう。比率が固定なら、掘り続けるか今交換するかを判断できます。") },
+      { h: t("Before changing phones", "휴대폰을 바꾸기 전에", "機種変更の前に"),
+        p: t("Keep the original installation. Export a dated copy outside the app, transfer it to the new device and back up any existing run there before restoring. Check depth and rig levels before erasing the old copy. A manual backup only includes progress up to export time.", "기존 앱을 그대로 두고 날짜를 붙인 파일을 앱 밖에 저장해 새 기기로 옮기세요. 새 기기에도 진행 기록이 있으면 먼저 백업하세요. 복원 뒤 깊이와 장비 레벨을 대조하고 나서 이전 사본을 지우세요. 수동 백업에는 내보낸 시점까지만 담겨요.", "元のアプリを残し、日付を付けてアプリ外に書き出したファイルを新端末に移します。新端末にも記録があれば復元前に退避します。深さと装備レベルを照合してから古いコピーを消しましょう。手動保存の対象は書き出し時点までです。") },
+    ],
+    faq: [
+      { q: t("Does offline play rule out forced ads?", "오프라인 게임은 강제 광고가 없나요?", "オフラインなら強制広告はありませんか？"),
+        a: t("Offline support tells you what works without a connection. Test a second run online too, especially after a reward or a restart.", "오프라인 지원은 연결 없이 가능한 범위를 뜻해요. 온라인에서도 다시 플레이하며 보상을 받거나 재시작한 직후를 확인하세요.", "オフライン対応は通信なしで使える範囲を示します。オンラインでも再度遊び、報酬の受け取り直後や再開時を確認しましょう。") },
+      { q: t("Can I move this browser run to CoreDrill?", "웹에서 판 기록을 CoreDrill로 옮길 수 있나요?", "ブラウザの記録をCoreDrillに移せますか？"),
+        a: t("No. The browser simulator is a short, ad-free run with three upgrades. It resets on reload. Ore exchange and JSON backups belong to the separate CoreDrill app.", "아니요. 브라우저에서는 광고 없이 세 가지 장비를 강화하며 짧게 플레이하고 새로고침하면 초기화돼요. 광석 변환과 JSON 백업은 별도 앱 CoreDrill의 기능이에요.", "移せません。ブラウザ版は広告なしで3種類の装備を強化するミニゲームで、再読み込みでリセットされます。鉱石変換とJSON保存は別アプリのCoreDrillの機能です。") },
+    ],
+  },
 ];
 
 export function guideBySlug(slug: string): Guide | undefined {

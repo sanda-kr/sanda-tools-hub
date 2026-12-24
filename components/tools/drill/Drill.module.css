@@ -1,0 +1,90 @@
+.console {
+  container-type: inline-size;
+  background: #101a24;
+  color: #eef6ff;
+  border-radius: 16px;
+  padding: clamp(12px, 3vw, 22px);
+  margin-bottom: 14px;
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.console :focus-visible { outline-color: #86e9ff; }
+.top, .scale, .heat, .probe {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: space-between;
+}
+.top { margin-bottom: 12px; flex-wrap: wrap; }
+.top strong, .upgrades strong { color: #ffcc73; }
+.screen {
+  display: grid;
+  grid-template-columns: 36% minmax(0, 1fr);
+  background: #1d2b3a;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.shaft { width: 100%; height: 100%; min-height: 218px; max-height: 340px; }
+.head { transition: transform .1s linear; }
+@media (prefers-reduced-motion: no-preference) {
+  .shaft[data-moving=true] .walls { animation: roll 1.8s linear infinite; }
+  .shaft[data-boost=true] .walls { animation-duration: .6s; }
+  .sparks { animation: scatter .35s ease-out infinite; transform-origin: 100px 24px; }
+}
+@keyframes roll { to { transform: translateY(-100px); } }
+@keyframes scatter { from { transform: scale(.5); } to { transform: scale(1.2); opacity: 0; } }
+.telemetry { align-self: center; padding: 4cqi; color: #becede; }
+.depth { font: bold clamp(1.25rem, 6cqi, 2.6rem)/1.5 var(--mono); color: #fff; }
+.telemetry dl { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0 0; }
+.telemetry dd { margin: 0; font-weight: 700; color: #fff; font-size: 1.12rem; }
+.telemetry dl div:nth-last-child(-n+2) dd { color: #7de7dc; }
+.track { height: 8px; border-radius: 4px; background: #435062; overflow: hidden; }
+.track > div { background: #64e5d8; height: 100%; }
+.screen + .track { margin: 16px 0 6px; background: linear-gradient(90deg,#435062 49.7%,white 49.7% 50.3%,#435062 50.3%); }
+.scale { font-size: .8rem; text-align: center; }
+.heat { margin: 16px 0; }
+.heat .track { flex: 1; }
+.heat .track > div { background: #ffb848; }
+.heat[data-hot=true] { color: #ff9386; }
+.heat[data-hot=true] .track > div { background: currentColor; }
+.console h2 { font-size: 1rem; margin: 20px 0 10px; }
+.controls, .upgrades { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; }
+.console button {
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap;
+  gap: 4px; min-width: 0; min-height: 48px; padding: 10px 5px; line-height: 1.4;
+  font-weight: 700; border-radius: 9px; border: 1px solid #597084; background: #273a4c;
+  cursor: pointer; touch-action: manipulation; scroll-margin-top: 110px;
+}
+.controls button:first-child { color: #211506; background: #ffbf58; border-color: transparent; }
+.controls button:nth-child(2) { background: #983619; border-color: #ea7148; }
+.controls button:last-child { background: #145568; border-color: #48b5d0; }
+.console button:disabled { background: #192532; border-color: #405568; color: #b9c8d6; cursor: default; }
+.console button:enabled:hover { filter: brightness(1.15); }
+.console button:enabled:active { transform: translateY(2px); }
+.upgrades button { flex-direction: column; }
+.upgrades small { font-weight: 450; font-size: .8rem; }
+.upgrades strong { display: flex; align-items: center; }
+.upgrades button:disabled strong { color: inherit; }
+.hint { color: var(--muted); font-size: .9rem; margin: 6px 0 14px; }
+.probe { justify-content: flex-start; gap: 5%; font-size: .9rem; }
+.probe svg { flex: none; width: min(30%,104px); height: auto; }
+.probe strong { font-size: 1rem; }
+input.range[type=range] { height: 48px; accent-color: #14645e; margin: 0; }
+@container (max-width: 510px) {
+  .controls { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .controls button:first-child { grid-column: 1/-1; }
+  .screen { grid-template-columns: 35% minmax(0,1fr); }
+  .telemetry dl { grid-template-columns: 1fr; gap: 4px; }
+  .telemetry dl div { display: flex; justify-content: space-between; flex-wrap: wrap; column-gap: 6px; }
+  .telemetry dd { font-size: .91rem; }
+  .telemetry { font-size: .82rem; }
+  .upgrades, .controls { gap: 5px; }
+  .upgrades button, .controls button { font-size: .83rem; }
+}
+@container (max-width: 340px) {
+  .upgrades { grid-template-columns: 1fr; }
+  .upgrades button { flex-direction: row; justify-content: space-between; padding: 8px; }
+  .controls button { flex-direction: column; }
+  .scale { font-size: .75rem; }
+}
