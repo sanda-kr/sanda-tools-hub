@@ -1030,6 +1030,69 @@ export const GUIDES: Guide[] = [
         a: t("Try the same sentence with all eight synthesized sounds here for free. They simulate switch styles. Check each app’s own samples and your local renewal terms before paying.", "이 페이지에서 연결한 무료 도구로 같은 문장을 8가지 합성음으로 입력해 보세요. 스위치 특성을 흉내 낸 소리예요. 결제 전 각 앱의 실제 소리와 지역별 갱신 조건도 확인하세요.", "無料ツールで同じ文を8種類の合成音で試せます。スイッチの特徴を再現した音です。購入前に各アプリの実際の音と地域ごとの更新条件も確認しましょう。") },
     ],
   },
+  {
+    slug: "teleprompter-offline-free-alternative", dateModified: "2026-12-24",
+    app: "cueprompt", tool: "teleprompter-online", reference: "Teleprompter for Video",
+    title: t("Free offline teleprompter or a video subscription?", "무료 오프라인 프롬프터와 영상 구독 앱, 어느 쪽이 맞을까요?", "無料のオフラインプロンプターと動画サブスクの選び方"),
+    description: t("Compare timed scrolling in the free web tool and CuePrompt with the recording and voice-assisted features in Teleprompter for Video.", "무료 웹 도구와 CuePrompt의 정속 스크롤을 Teleprompter for Video의 녹화·음성 지원 기능과 비교해요.", "無料WebツールとCuePromptの定速表示を、Teleprompter for Videoの録画や音声連動と比べます。"),
+    lead: t("If another device films you, try the browser prompter first. If you pause often or film yourself on one phone, voice tracking or an integrated camera may be worth paying for.", "다른 기기로 촬영한다면 웹 프롬프터부터 써 보세요. 자주 멈추거나 휴대폰 한 대로 촬영한다면 음성 추적이나 녹화 기능을 살펴보세요.", "別の機器で撮るなら、まずブラウザで試せます。間が多い場合やスマホ1台で撮る場合は音声連動や録画機能に価値があります。"),
+    rows: [
+      { label: t("Pacing","속도","速度"), sanda: t("Set a tempo and insert timed pauses in saved scripts.","저장한 대본에 속도와 멈춤 시간을 지정해요.","台本に速度と間を指定できます。"), check: t("Can the text follow your voice in your language?","내 언어로 말할 때도 음성을 따라가나요?","使う言語で音声に追従しますか？") },
+      { label: t("Camera","카메라","カメラ"), sanda: t("Rehearsal and mirror display only. Use a separate camera.","리허설과 반전 표시를 지원해요. 촬영은 별도예요.","練習と反転表示用です。撮影は別途行います。"), check: t("Do you need captions on the same phone?","한 기기에서 자막 작업까지 해야 하나요?","同じ端末で字幕も必要ですか？") },
+      ROW_STATUS("CuePrompt"),
+    ],
+    sections: [
+      { h: t("What the subscription offers","구독 전에 볼 기능","契約前に確認する機能"), p: t("The US App Store lists monthly and annual Premium options for Teleprompter for Video. The app describes voice-assisted scrolling, recording and captions. Check the tier for each feature and your local renewal price.", "미국 App Store에는 Teleprompter for Video의 월간·연간 Premium이 있어요. 앱은 음성 연동 스크롤, 녹화, 자막을 소개해요. 필요한 기능이 어느 요금제에 있는지와 현지 갱신가를 확인하세요.", "米国App StoreにはTeleprompter for Videoの月額・年額Premiumがあります。音声連動、録画、字幕が紹介されています。必要な機能の対象プランと地域の更新料金を確認しましょう。") },
+      { h: t("Run a one-minute rehearsal","1분 리허설","1分間の練習"), p: t("Read 120 words at 120 WPM and pause once for emphasis. If the line gets ahead, slow the browser down. CuePrompt adds saved scripts and timed holds for repeated takes.", "120 WPM으로 영어 120단어를 읽으며 한 번 쉬어 보세요. 글이 앞서면 속도를 낮추세요. CuePrompt에서는 대본과 멈춤 시간을 저장해 반복할 수 있어요.", "120 WPMで英語120語を読み、一度間を取ります。表示が先行したら速度を下げます。CuePromptでは台本と間を保存して繰り返せます。") },
+    ],
+    faq: [
+      { q: t("Can I rehearse offline today?","지금 오프라인 연습이 되나요?","今すぐオフラインで練習できますか？"), a: t("Load the free tool before disconnecting and keep the tab open. Reloading clears the script.","무료 도구를 먼저 열고 연결을 끊은 뒤 탭을 유지하세요. 새로고침하면 대본이 사라져요.","無料ツールを読み込んでから切断し、タブを開いたまま使います。再読み込みで台本は消えます。") },
+      { q: t("Should I mirror the script?","반전이 필요한가요?","反転は必要ですか？"), a: t("Mirror it for a single reflection in prompter glass. Leave it off when reading directly.","반사판에 한 번 비추면 켜고 화면을 직접 읽을 때는 꺼 두세요.","反射板に一度映す場合はオン、画面を直接読む場合はオフにします。") },
+    ],
+    sources: { "Teleprompter for Video · US App Store": "https://apps.apple.com/us/app/teleprompter-for-video/id1139307843" },
+  },
+  {
+    slug: "photopills-sun-seeker-offline-alternative", dateModified: "2026-12-24",
+    app: "sunarc", tool: "golden-hour-calculator", reference: "PhotoPills · Sun Seeker",
+    title: t("PhotoPills and Sun Seeker alternatives for offline golden hour planning", "PhotoPills·Sun Seeker 대안으로 골든아워 계산하기", "PhotoPills・Sun Seekerの代わりにオフラインで撮影時間を調べる"),
+    description: t("Compare free solar calculations and SunArc with paid map and AR planners for photography.", "무료 태양 계산기와 SunArc를 유료 지도·AR 촬영 플래너와 비교해요.", "無料の太陽計算とSunArcを、有料の地図・AR撮影プランナーと比較します。"),
+    lead: t("For a start time and shadow length, coordinates are enough. For a shot of the sun between two towers, a map or camera overlay can save a scouting trip.", "촬영 시간과 그림자 길이는 좌표로 계산해요. 건물 두 동 사이로 해가 뜨는 구도를 찾으려면 지도나 카메라 오버레이가 유용해요.", "撮影時刻と影の長さは座標から計算できます。ビルの間に太陽を入れる構図なら地図やカメラへの重ね表示が役立ちます。"),
+    rows: [
+      { label: t("Location","장소","場所"), sanda: t("Save cities or coordinates and dates on the device.","도시나 좌표와 날짜를 기기에 저장해요.","都市や座標と日付を端末に保存します。"), check: t("Do you need to place a pin on a map?","지도에서 지점을 찍어야 하나요?","地図で地点を指定しますか？") },
+      { label: t("Light","빛","光"), sanda: t("Check sun and moon paths and model an obstruction by height and distance.","해와 달의 경로를 보고 높이와 거리로 장애물 영향을 계산해요.","太陽と月の軌道を確認し、障害物の高さと距離で遮光を試算します。"), check: t("Do you need an AR preview in the field?","현장에서 AR로 미리 봐야 하나요?","現地でAR表示が必要ですか？") },
+      ROW_STATUS("SunArc"),
+    ],
+    sections: [
+      { h: t("When an upfront purchase helps","선결제 앱이 유용할 때","有料アプリが役立つ場面"), p: t("Both US App Store pages list an upfront price. PhotoPills includes map planning for the sun, moon and Milky Way. Sun Seeker shows a solar path over the camera view. Check local pricing and device compatibility before buying.", "미국 App Store에서 두 앱 모두 구매 가격을 표시해요. PhotoPills는 지도에서 해·달·은하수 구도를 계획하고 Sun Seeker는 카메라 화면에 태양 경로를 표시해요. 결제 전 국내 가격과 호환 기기를 확인하세요.", "米国App Storeではどちらも購入価格が表示されます。PhotoPillsは太陽・月・天の川の地図計画、Sun Seekerはカメラ上の太陽軌道に対応します。地域の価格と対応端末を確認しましょう。") },
+      { h: t("Plan a portrait without a map","지도 없이 인물 촬영 준비하기","地図なしでポートレートを計画"), p: t("Enter the subject’s height and try two times near sunset. As altitude falls, the shadow grows in the direction opposite the sun. Check the actual horizon for walls and trees.", "키를 입력하고 일몰 전 두 시각을 비교하세요. 고도가 낮아질수록 그림자가 해 반대쪽으로 길어져요. 현장에서는 벽이나 나무가 가리는지 살펴보세요.", "身長を入れて日没前の2時刻を比べます。高度が下がるほど太陽の反対側に影が伸びます。現地では壁や木の位置も確認します。") },
+    ],
+    faq: [
+      { q: t("Is GPS required?","GPS가 필요한가요?","GPSは必要ですか？"), a: t("The free calculator uses typed coordinates or eight city presets. Once loaded it needs no location permission or network.","무료 계산기는 좌표나 도시 8곳을 사용해요. 페이지를 연 뒤에는 위치 권한과 네트워크가 필요 없어요.","無料計算機は座標入力か8都市から選べます。読み込み後は位置情報の許可も通信も不要です。") },
+      { q: t("Why can two planners disagree?","계산기마다 결과가 다른 이유는요?","時刻がアプリごとに違う理由は？"), a: t("Compare time zones, daylight saving and the chosen altitude limits. This tool uses −4° to +6° for golden hour.","시간대와 서머타임, 기준 고도를 확인하세요. 여기서는 골든아워를 −4°~+6°로 계산해요.","時差、夏時間、高度の基準を確認してください。ここでは−4°〜+6°を使います。") },
+    ],
+    sources: { "PhotoPills · US App Store": "https://apps.apple.com/us/app/photopills/id596026805", "Sun Seeker · US App Store": "https://apps.apple.com/us/app/sun-seeker-sunlight-tracker/id330247123" },
+  },
+  {
+    slug: "voice-recorder-wav-trimmer-offline-alternative", dateModified: "2026-12-24",
+    app: "tapecut", tool: "audio-wav-trimmer", reference: "Voice Recorder & Audio Editor",
+    title: t("Offline WAV trimming or a voice recorder subscription?", "오프라인 WAV 편집과 음성 녹음 앱 구독 비교", "オフラインWAV編集と録音アプリのサブスクを比較"),
+    description: t("Compare a local cut and download with TapeCut bookmarks and the subscription options in Voice Recorder & Audio Editor.", "기기에서 바로 자르고 저장하는 방법, TapeCut 북마크, Voice Recorder & Audio Editor 구독 범위를 비교해요.", "端末内での切り出し、TapeCutの目印、Voice Recorder & Audio Editorの契約範囲を比較します。"),
+    lead: t("Already have a 16-bit PCM WAV? Trim a copy in the free browser tool. If you still need to capture an interview, choose a recorder based on how you will find and share a passage later.", "이미 16비트 PCM WAV가 있다면 무료 웹 도구로 사본을 만드세요. 인터뷰를 녹음하기 전이라면 나중에 필요한 구간을 찾고 공유하는 방식부터 비교하세요.", "16ビットPCM WAVがあれば無料Webツールで切り出せます。これから取材するなら、後で該当箇所を探して渡す方法で録音アプリを選びましょう。"),
+    rows: [
+      { label: t("Capture","녹음","録音"), sanda: t("Mark moments during a voice recording and replay a loop.","녹음 중에 표시하고 구간을 반복 재생해요.","録音中に目印を付け、区間を繰り返し再生します。"), check: t("Do you need searchable text or just bookmarks?","검색할 수 있는 텍스트가 필요한가요, 북마크면 충분한가요?","文字検索が必要ですか？目印で足りますか？") },
+      { label: t("Output","저장","保存"), sanda: t("Save an edited mono WAV separately from the take.","원본과 별도로 모노 WAV를 저장해요.","元の録音とは別にモノラルWAVを保存します。"), check: t("Can you export the format your editor needs?","편집기에 맞는 형식으로 내보낼 수 있나요?","編集ソフト用の形式で書き出せますか？") },
+      ROW_STATUS("TapeCut"),
+    ],
+    sections: [
+      { h: t("Check what actually needs a plan","구독이 필요한 기능 확인하기","契約が必要な機能を確認"), p: t("TapMedia’s Voice Recorder & Audio Editor lists trimming, speed control and cloud export. Its US listing identifies call recording as subscription-based and also lists a monthly Pro bundle. That does not establish a paywall for basic trimming. Check your regional offer.", "TapMedia의 Voice Recorder & Audio Editor는 자르기, 속도 조절, 클라우드 내보내기를 소개해요. 미국 설명은 통화 녹음에 구독이 필요하다고 밝히며 월간 Pro 묶음도 안내해요. 기본 자르기까지 유료라는 뜻은 아니에요. 현지 조건을 확인하세요.", "TapMediaのVoice Recorder & Audio Editorは切り出し、速度調整、クラウド出力を案内しています。米国版では通話録音に契約が必要で、月額Proも掲載されています。基本の切り出しまで有料とは限りません。地域の条件を確認しましょう。") },
+      { h: t("Test an edit before choosing","직접 편집해 보기","編集を試して選ぶ"), p: t("Select a few seconds of the demo tone. Add a short fade to each edge, listen at half speed and download. Open the copy to verify its length at normal speed.", "데모 음에서 몇 초를 고르고 양끝에 짧은 페이드를 넣어 보세요. 절반 속도로 들은 후 저장하고 다시 열어 원래 속도에서 길이를 확인하세요.", "デモ音の数秒を選び、両端に短いフェードをかけます。半速で聴いて保存し、再度開いて通常速度で長さを確認しましょう。") },
+    ],
+    faq: [
+      { q: t("Can the web tool record my voice?","웹에서 녹음도 되나요?","Webで録音できますか？"), a: t("It edits existing files up to 32 MiB and never asks for a microphone. TapeCut is a separate pre-release recorder.","웹은 32 MiB 이하 파일을 편집하며 마이크를 쓰지 않아요. 녹음 앱 TapeCut은 출시 준비 중이에요.","Webは32 MiB以下のファイル編集用でマイクを使いません。録音用のTapeCutは公開準備中です。") },
+      { q: t("Where does the audio go?","오디오는 어디에 저장되나요?","音声の保存先は？"), a: t("Audio stays in browser memory until you download a new WAV. The page sends no audio to SANDA. Check whether your download folder syncs elsewhere.","오디오는 브라우저 메모리에서 처리하고 새 WAV로 저장해요. SANDA에 전송하지 않아요. 다운로드 폴더의 동기화 설정은 따로 확인하세요.","音声はブラウザのメモリ内で処理し、新しいWAVとして保存します。SANDAへの送信はありません。保存先の同期設定も確認しましょう。") },
+    ],
+    sources: { "Voice Recorder & Audio Editor · US App Store": "https://apps.apple.com/us/app/voice-recorder-audio-editor/id685310398" },
+  },
 ];
 
 export function guideBySlug(slug: string): Guide | undefined {

@@ -993,6 +993,61 @@ export const TOOLS: ToolMeta[] = [
       { q: t("Is my text saved?", "입력한 내용이 저장되나요?", "入力内容は保存されますか？"), a: PRIVATE },
     ],
   },
+  {
+    slug: "teleprompter-online", apps: ["cueprompt"], category: "life",
+    name: t("Online teleprompter", "온라인 텔레프롬프터", "オンラインプロンプター"),
+    title: t("Free online teleprompter with mirror mode and WPM control", "무료 텔레프롬프터 · 좌우 반전과 WPM 조절", "無料プロンプター・左右反転とWPM調整"),
+    description: t("Rehearse an English, Korean or Japanese script in your browser. Estimate reading time, adjust the type size and scroll at your own pace.", "영어·한국어·일본어 대본의 예상 시간을 확인하고 글자 크기와 스크롤 속도를 조절해 연습하세요.", "英語・韓国語・日本語の台本の所要時間を見積もり、文字サイズやスクロール速度を調節して練習できます。"),
+    intro: t("Paste your script, line up the amber guide with the lens and start reading. You can change the pace mid-take.", "대본을 붙여 넣고 주황색 안내선을 렌즈 높이에 맞춰 읽어 보세요. 읽는 중에도 속도를 바꿀 수 있어요.", "台本を貼り付け、オレンジの線をレンズの高さに合わせます。読みながら速さを変えられます。"),
+    steps: [
+      t("Replace the sample with your script.", "예시를 지우고 대본을 넣으세요.", "例文を自分の台本に置き換えます。"),
+      t("Set a comfortable size and pace. For reflective glass, switch on mirroring.", "크기와 속도를 맞추고 반사 유리를 쓴다면 좌우 반전을 켜세요.", "文字と速度を調整し、反射板を使う場合は左右反転にします。"),
+      t("Start, pause for a retake or rewind to the first line.", "시작한 뒤 잠시 멈추거나 첫 줄로 돌아가세요.", "開始し、撮り直すときは一時停止するか先頭に戻ります。"),
+    ],
+    faq: [
+      { q: t("How is reading time estimated?", "읽는 시간은 어떻게 계산하나요?", "読み上げ時間の目安は？"),
+        a: t("Each English word, Hangul syllable, kana beat or kanji counts as one unit. At 150 WPM, 300 units take two minutes. Kanji readings and pauses vary, so time a rehearsal.", "영어 단어, 한글 음절, 일본어 가나 한 박, 한자 한 글자를 각각 한 단위로 봐요. 150 WPM이면 300단위에 2분이 걸려요. 한자 독음과 쉼에 따라 달라지니 직접 읽어 보세요.", "英単語、ハングルの音節、仮名の拍、漢字1字を各1単位とします。150 WPMで300単位なら2分です。漢字の読みや間に合わせて調節してください。") },
+      { q: t("Does ON AIR mean I am being recorded?", "ON AIR가 뜨면 녹화 중인가요?", "ON AIRは録画中という意味ですか？"),
+        a: t("It signals scrolling only. The page never opens a camera or microphone. Keep a separate copy of your script before reloading.", "스크롤 중이라는 뜻이에요. 카메라나 마이크를 켜지 않아요. 새로고침 전 대본은 따로 저장하세요.", "スクロール中の表示です。カメラやマイクは使いません。再読み込みの前に台本を別途保存してください。") },
+    ],
+  },
+  {
+    slug: "golden-hour-calculator", apps: ["sunarc"], category: "travel",
+    name: t("Golden hour calculator", "골든아워 계산기", "ゴールデンアワー計算機"),
+    title: t("Golden hour, blue hour and shadow length calculator", "골든아워·블루아워와 그림자 길이 계산기", "ゴールデンアワー・ブルーアワーと影の長さの計算"),
+    description: t("Find sunrise, sunset, solar noon and morning and evening light windows by city or coordinates. Check sun altitude, azimuth and shadow length at a chosen time.", "도시나 좌표로 일출·일몰, 남중과 아침저녁 촬영 시간을 확인하세요. 원하는 시각의 태양 고도와 방위각, 그림자 길이도 계산해요.", "都市や座標から日の出・日の入り、南中、朝夕の撮影時間帯を調べ、指定時刻の太陽高度、方位角、影の長さを計算できます。"),
+    intro: t("Choose a shooting date and place. Change the time to see how far a subject’s shadow stretches across level ground.", "촬영 날짜와 장소를 고르세요. 시각을 바꾸면 평지에서 피사체의 그림자가 얼마나 길어지는지 확인할 수 있어요.", "撮影日と場所を選び、時刻を変えて平地での影の長さを確かめましょう。"),
+    steps: [
+      t("Pick a city or enter coordinates and the UTC offset in effect on that date.", "도시를 고르거나 좌표와 해당 날짜의 UTC 시차를 입력하세요.", "都市を選ぶか、座標と当日のUTC時差を入力します。"),
+      t("Compare the morning and evening windows in local time.", "현지 시각으로 아침과 저녁 촬영 시간을 비교하세요.", "現地時刻で朝と夕方の時間帯を比べます。"),
+      t("Enter height in metres. Azimuth runs clockwise from true north.", "높이는 미터로 입력하세요. 방위각은 진북에서 시계 방향으로 잰 값이에요.", "高さはメートルで入力します。方位角は真北から時計回りです。"),
+    ],
+    faq: [
+      { q: t("Which sun angles define the windows?", "어떤 고도를 기준으로 쓰나요?", "各時間帯の太陽高度は？"),
+        a: t("We use −4° to +6° for golden light, −6° to −4° for blue light and −0.833° for sunrise and sunset. A window can last more or less than an hour.", "골든아워는 −4°~+6°, 블루아워는 −6°~−4°, 일출·일몰은 −0.833°를 써요. 실제 구간은 한 시간보다 짧거나 길 수 있어요.", "ゴールデンは−4°〜+6°、ブルーは−6°〜−4°、日の出・日の入りは−0.833°です。長さは日や場所で変わります。") },
+      { q: t("How is the shadow calculated?", "그림자 길이는 어떻게 구하나요?", "影の長さの計算方法は？"),
+        a: t("Divide vertical height by the tangent of the geometric sun altitude above the horizon. At 45° the shadow equals the height. Terrain, clouds and refraction can change what you see.", "수직 높이를 지평선 위 태양 고도의 탄젠트로 나눠요. 고도 45°에서는 그림자와 높이가 같아요. 지형, 구름, 대기 굴절에 따라 관측값은 달라져요.", "垂直の高さを地平線より上の太陽高度の正接で割ります。45°では影と高さが同じです。地形や雲、大気差で見え方は変わります。") },
+    ],
+    sources: { "NOAA · Solar Calculation Details": "https://gml.noaa.gov/grad/solcalc/calcdetails.html" },
+  },
+  {
+    slug: "audio-wav-trimmer", apps: ["tapecut"], category: "music",
+    name: t("WAV trimmer", "WAV 자르기", "WAVトリミング"),
+    title: t("Trim WAV audio online with fades and gain", "WAV 파일 자르기 · 페이드와 게인 조절", "WAV音声の切り出し・フェードとゲイン調整"),
+    description: t("Cut a 16-bit PCM WAV in your browser, preview at different speeds and download the edited clip without uploading your audio.", "16비트 PCM WAV를 업로드 없이 자르고 속도를 바꿔 들어본 뒤 편집본을 저장하세요.", "16ビットPCM WAVをアップロードせずに切り出し、速度を変えて試聴し、編集結果を保存できます。"),
+    intro: t("Try the demo tone or open a WAV from your device. The waveform shows the full file with the selected passage in mint.", "데모 음을 쓰거나 기기의 WAV를 여세요. 전체 파형에서 민트색 부분이 저장할 구간이에요.", "デモ音または端末のWAVを使います。波形のミント色の部分が保存されます。"),
+    steps: [
+      t("Choose a file up to 32 MiB.", "32 MiB 이하 파일을 고르세요.", "32 MiB以下のファイルを選びます。"),
+      t("Tap the waveform or move the start and end sliders.", "파형을 누르거나 시작·끝 슬라이더를 옮기세요.", "波形をタップするか、開始と終了のスライダーを動かします。"),
+      t("Preview the fades and gain, then download the selection.", "페이드와 게인을 조절해 듣고 선택 구간을 저장하세요.", "フェードとゲインを試聴し、選択範囲を保存します。"),
+    ],
+    faq: [
+      { q: t("What kind of WAV can I open?", "어떤 WAV를 열 수 있나요?", "対応するWAV形式は？"),
+        a: t("Use uncompressed 16-bit PCM (format 1), mono or stereo, at 8–96 kHz. Compressed WAV, floating point and MP3 are unsupported.", "8~96 kHz 모노 또는 스테레오 비압축 16비트 PCM(형식 1)을 지원해요. 압축 WAV, 부동소수점 파일, MP3는 열 수 없어요.", "8〜96 kHzのモノラルまたはステレオの非圧縮16ビットPCM（形式1）に対応します。圧縮WAV、浮動小数点、MP3は対象外です。") },
+      { q: t("Does the download change speed?", "저장한 파일의 속도도 바뀌나요?", "保存時も速度が変わりますか？"),
+        a: t("Preview speed changes playback and pitch only while listening. The new WAV keeps the original sample rate and channel count, applies fades and gain, and omits metadata.", "속도와 음높이 변화는 미리 듣기에만 적용돼요. 새 WAV는 원래 샘플레이트와 채널 수를 유지하고 페이드와 게인을 반영해요. 메타데이터는 제외해요.", "速度と音程が変わるのは試聴時だけです。新しいWAVは元のサンプルレートとチャンネル数を保ち、フェードとゲインを反映し、メタデータは除きます。") },
+    ],
+  },
 ];
 
 export function toolBySlug(slug: string): ToolMeta | undefined {

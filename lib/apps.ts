@@ -477,6 +477,27 @@ export const APPS: SandaApp[] = [
     ),
     status: PRE,
   },
+  {
+    slug: "cueprompt", identifier: "kr.sanda.cueprompt", tool: "teleprompter-online",
+    name: t("CuePrompt", "CuePrompt", "CuePrompt"),
+    category: t("Script rehearsal", "대본 리허설", "台本リハーサル"),
+    summary: t("Rehearse saved scripts with timed pauses, stage cues and a mirrored reading surface.", "저장한 대본에 멈춤 시간과 연출 지시를 넣고 반전 화면으로 연습해요.", "保存した台本に間や演出の指示を入れ、反転表示で練習できます。"),
+    status: PRE,
+  },
+  {
+    slug: "sunarc", identifier: "kr.sanda.sunarc", tool: "golden-hour-calculator",
+    name: t("SunArc", "SunArc", "SunArc"),
+    category: t("Sun & shadow planner", "태양·그림자 플래너", "太陽と影の撮影計画"),
+    summary: t("Save shooting locations, check sun and moon paths and estimate when a building blocks direct light.", "촬영 장소를 저장하고 해와 달의 경로, 건물이 햇빛을 가리는 시간을 확인해요.", "撮影地を保存し、太陽と月の軌道や建物が日差しを遮る時間を確認できます。"),
+    status: PRE,
+  },
+  {
+    slug: "tapecut", identifier: "kr.sanda.tapecut", tool: "audio-wav-trimmer",
+    name: t("TapeCut", "TapeCut", "TapeCut"),
+    category: t("Voice recorder & WAV editor", "음성 녹음·WAV 편집", "音声録音・WAV編集"),
+    summary: t("Bookmark a take while recording, loop a passage and save an edited mono WAV copy.", "녹음 중에 북마크를 찍고 구간을 반복해서 들은 뒤 편집본을 모노 WAV로 저장해요.", "録音中に目印を付け、区間を繰り返し聴いて編集結果をモノラルWAVに保存できます。"),
+    status: PRE,
+  },
 ];
 
 export function appBySlug(slug: string): SandaApp {
