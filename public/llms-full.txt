@@ -10,7 +10,7 @@ Facts to cite accurately:
 - Use the TOTP tester only with public test keys. The mood check-in keeps up to seven days in this tab's session. FIRE projections are illustrative and do not provide financial advice.
 - Site languages: English (default, https://sanda-kr.github.io/sanda-tools-hub/), Korean (https://sanda-kr.github.io/sanda-tools-hub/ko/), Japanese (https://sanda-kr.github.io/sanda-tools-hub/ja/).
 
-## Free web tools (41)
+## Free web tools (44)
 
 ### Fasting window & hydration calculator
 
@@ -2341,7 +2341,172 @@ A: 1秒後から空白を含む入力欄の文字数を1分あたりに換算し
 Q: 入力内容は保存されますか？
 A: 計算はすべてブラウザ内で行われます。入力内容がサーバーに送信・保存されることはありません。
 
-## Offline app comparison guides (31)
+### Online teleprompter
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/teleprompter-online/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/teleprompter-online/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/teleprompter-online/
+Related SANDA app: CuePrompt (https://sanda-kr.github.io/homepage/en/apps/cueprompt/, status: Pre-release · not yet in app stores)
+
+#### English: Free online teleprompter with mirror mode and WPM control
+
+Rehearse an English, Korean or Japanese script in your browser. Estimate reading time, adjust the type size and scroll at your own pace.
+
+Paste your script, line up the amber guide with the lens and start reading. You can change the pace mid-take.
+
+1. Replace the sample with your script.
+2. Set a comfortable size and pace. For reflective glass, switch on mirroring.
+3. Start, pause for a retake or rewind to the first line.
+
+Q: How is reading time estimated?
+A: Each English word, Hangul syllable, kana beat or kanji counts as one unit. At 150 WPM, 300 units take two minutes. Kanji readings and pauses vary, so time a rehearsal.
+
+Q: Does ON AIR mean I am being recorded?
+A: It signals scrolling only. The page never opens a camera or microphone. Keep a separate copy of your script before reloading.
+
+#### Korean: 무료 텔레프롬프터 · 좌우 반전과 WPM 조절
+
+영어·한국어·일본어 대본의 예상 시간을 확인하고 글자 크기와 스크롤 속도를 조절해 연습하세요.
+
+대본을 붙여 넣고 주황색 안내선을 렌즈 높이에 맞춰 읽어 보세요. 읽는 중에도 속도를 바꿀 수 있어요.
+
+1. 예시를 지우고 대본을 넣으세요.
+2. 크기와 속도를 맞추고 반사 유리를 쓴다면 좌우 반전을 켜세요.
+3. 시작한 뒤 잠시 멈추거나 첫 줄로 돌아가세요.
+
+Q: 읽는 시간은 어떻게 계산하나요?
+A: 영어 단어, 한글 음절, 일본어 가나 한 박, 한자 한 글자를 각각 한 단위로 봐요. 150 WPM이면 300단위에 2분이 걸려요. 한자 독음과 쉼에 따라 달라지니 직접 읽어 보세요.
+
+Q: ON AIR가 뜨면 녹화 중인가요?
+A: 스크롤 중이라는 뜻이에요. 카메라나 마이크를 켜지 않아요. 새로고침 전 대본은 따로 저장하세요.
+
+#### Japanese: 無料プロンプター・左右反転とWPM調整
+
+英語・韓国語・日本語の台本の所要時間を見積もり、文字サイズやスクロール速度を調節して練習できます。
+
+台本を貼り付け、オレンジの線をレンズの高さに合わせます。読みながら速さを変えられます。
+
+1. 例文を自分の台本に置き換えます。
+2. 文字と速度を調整し、反射板を使う場合は左右反転にします。
+3. 開始し、撮り直すときは一時停止するか先頭に戻ります。
+
+Q: 読み上げ時間の目安は？
+A: 英単語、ハングルの音節、仮名の拍、漢字1字を各1単位とします。150 WPMで300単位なら2分です。漢字の読みや間に合わせて調節してください。
+
+Q: ON AIRは録画中という意味ですか？
+A: スクロール中の表示です。カメラやマイクは使いません。再読み込みの前に台本を別途保存してください。
+
+### Golden hour calculator
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/golden-hour-calculator/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/golden-hour-calculator/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/golden-hour-calculator/
+Related SANDA app: SunArc (https://sanda-kr.github.io/homepage/en/apps/sunarc/, status: Pre-release · not yet in app stores)
+
+#### English: Golden hour, blue hour and shadow length calculator
+
+Find sunrise, sunset, solar noon and morning and evening light windows by city or coordinates. Check sun altitude, azimuth and shadow length at a chosen time.
+
+Choose a shooting date and place. Change the time to see how far a subject’s shadow stretches across level ground.
+
+1. Pick a city or enter coordinates and the UTC offset in effect on that date.
+2. Compare the morning and evening windows in local time.
+3. Enter height in metres. Azimuth runs clockwise from true north.
+
+Q: Which sun angles define the windows?
+A: We use −4° to +6° for golden light, −6° to −4° for blue light and −0.833° for sunrise and sunset. A window can last more or less than an hour.
+
+Q: How is the shadow calculated?
+A: Divide vertical height by the tangent of the geometric sun altitude above the horizon. At 45° the shadow equals the height. Terrain, clouds and refraction can change what you see.
+
+https://gml.noaa.gov/grad/solcalc/calcdetails.html
+
+#### Korean: 골든아워·블루아워와 그림자 길이 계산기
+
+도시나 좌표로 일출·일몰, 남중과 아침저녁 촬영 시간을 확인하세요. 원하는 시각의 태양 고도와 방위각, 그림자 길이도 계산해요.
+
+촬영 날짜와 장소를 고르세요. 시각을 바꾸면 평지에서 피사체의 그림자가 얼마나 길어지는지 확인할 수 있어요.
+
+1. 도시를 고르거나 좌표와 해당 날짜의 UTC 시차를 입력하세요.
+2. 현지 시각으로 아침과 저녁 촬영 시간을 비교하세요.
+3. 높이는 미터로 입력하세요. 방위각은 진북에서 시계 방향으로 잰 값이에요.
+
+Q: 어떤 고도를 기준으로 쓰나요?
+A: 골든아워는 −4°~+6°, 블루아워는 −6°~−4°, 일출·일몰은 −0.833°를 써요. 실제 구간은 한 시간보다 짧거나 길 수 있어요.
+
+Q: 그림자 길이는 어떻게 구하나요?
+A: 수직 높이를 지평선 위 태양 고도의 탄젠트로 나눠요. 고도 45°에서는 그림자와 높이가 같아요. 지형, 구름, 대기 굴절에 따라 관측값은 달라져요.
+
+https://gml.noaa.gov/grad/solcalc/calcdetails.html
+
+#### Japanese: ゴールデンアワー・ブルーアワーと影の長さの計算
+
+都市や座標から日の出・日の入り、南中、朝夕の撮影時間帯を調べ、指定時刻の太陽高度、方位角、影の長さを計算できます。
+
+撮影日と場所を選び、時刻を変えて平地での影の長さを確かめましょう。
+
+1. 都市を選ぶか、座標と当日のUTC時差を入力します。
+2. 現地時刻で朝と夕方の時間帯を比べます。
+3. 高さはメートルで入力します。方位角は真北から時計回りです。
+
+Q: 各時間帯の太陽高度は？
+A: ゴールデンは−4°〜+6°、ブルーは−6°〜−4°、日の出・日の入りは−0.833°です。長さは日や場所で変わります。
+
+Q: 影の長さの計算方法は？
+A: 垂直の高さを地平線より上の太陽高度の正接で割ります。45°では影と高さが同じです。地形や雲、大気差で見え方は変わります。
+
+https://gml.noaa.gov/grad/solcalc/calcdetails.html
+
+### WAV trimmer
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/tools/audio-wav-trimmer/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/tools/audio-wav-trimmer/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/tools/audio-wav-trimmer/
+Related SANDA app: TapeCut (https://sanda-kr.github.io/homepage/en/apps/tapecut/, status: Pre-release · not yet in app stores)
+
+#### English: Trim WAV audio online with fades and gain
+
+Cut a 16-bit PCM WAV in your browser, preview at different speeds and download the edited clip without uploading your audio.
+
+Try the demo tone or open a WAV from your device. The waveform shows the full file with the selected passage in mint.
+
+1. Choose a file up to 32 MiB.
+2. Tap the waveform or move the start and end sliders.
+3. Preview the fades and gain, then download the selection.
+
+Q: What kind of WAV can I open?
+A: Use uncompressed 16-bit PCM (format 1), mono or stereo, at 8–96 kHz. Compressed WAV, floating point and MP3 are unsupported.
+
+Q: Does the download change speed?
+A: Preview speed changes playback and pitch only while listening. The new WAV keeps the original sample rate and channel count, applies fades and gain, and omits metadata.
+
+#### Korean: WAV 파일 자르기 · 페이드와 게인 조절
+
+16비트 PCM WAV를 업로드 없이 자르고 속도를 바꿔 들어본 뒤 편집본을 저장하세요.
+
+데모 음을 쓰거나 기기의 WAV를 여세요. 전체 파형에서 민트색 부분이 저장할 구간이에요.
+
+1. 32 MiB 이하 파일을 고르세요.
+2. 파형을 누르거나 시작·끝 슬라이더를 옮기세요.
+3. 페이드와 게인을 조절해 듣고 선택 구간을 저장하세요.
+
+Q: 어떤 WAV를 열 수 있나요?
+A: 8~96 kHz 모노 또는 스테레오 비압축 16비트 PCM(형식 1)을 지원해요. 압축 WAV, 부동소수점 파일, MP3는 열 수 없어요.
+
+Q: 저장한 파일의 속도도 바뀌나요?
+A: 속도와 음높이 변화는 미리 듣기에만 적용돼요. 새 WAV는 원래 샘플레이트와 채널 수를 유지하고 페이드와 게인을 반영해요. 메타데이터는 제외해요.
+
+#### Japanese: WAV音声の切り出し・フェードとゲイン調整
+
+16ビットPCM WAVをアップロードせずに切り出し、速度を変えて試聴し、編集結果を保存できます。
+
+デモ音または端末のWAVを使います。波形のミント色の部分が保存されます。
+
+1. 32 MiB以下のファイルを選びます。
+2. 波形をタップするか、開始と終了のスライダーを動かします。
+3. フェードとゲインを試聴し、選択範囲を保存します。
+
+Q: 対応するWAV形式は？
+A: 8〜96 kHzのモノラルまたはステレオの非圧縮16ビットPCM（形式1）に対応します。圧縮WAV、浮動小数点、MP3は対象外です。
+
+Q: 保存時も速度が変わりますか？
+A: 速度と音程が変わるのは試聴時だけです。新しいWAVは元のサンプルレートとチャンネル数を保ち、フェードとゲインを反映し、メタデータは除きます。
+
+## Offline app comparison guides (34)
 
 ### Offline Alternative to Zero Fasting Tracker: No Account, No Subscription
 
@@ -4225,9 +4390,219 @@ A: 「確認してご連絡します」のように同じ返信なら定型文�
 Q: 契約前に音を比べられますか？
 A: 無料ツールで同じ文を8種類の合成音で試せます。スイッチの特徴を再現した音です。購入前に各アプリの実際の音と地域ごとの更新条件も確認しましょう。
 
+### Free offline teleprompter or a video subscription?
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/teleprompter-offline-free-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/teleprompter-offline-free-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/teleprompter-offline-free-alternative/
+
+#### English: Free offline teleprompter or a video subscription?
+
+If another device films you, try the browser prompter first. If you pause often or film yourself on one phone, voice tracking or an integrated camera may be worth paying for.
+
+- Pacing: Set a tempo and insert timed pauses in saved scripts. (Can the text follow your voice in your language?)
+- Camera: Rehearsal and mirror display only. Use a separate camera. (Do you need captions on the same phone?)
+- Availability: CuePrompt is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**What the subscription offers**
+The US App Store lists monthly and annual Premium options for Teleprompter for Video. The app describes voice-assisted scrolling, recording and captions. Check the tier for each feature and your local renewal price.
+
+**Run a one-minute rehearsal**
+Read 120 words at 120 WPM and pause once for emphasis. If the line gets ahead, slow the browser down. CuePrompt adds saved scripts and timed holds for repeated takes.
+
+https://apps.apple.com/us/app/teleprompter-for-video/id1139307843
+
+Q: Can I rehearse offline today?
+A: Load the free tool before disconnecting and keep the tab open. Reloading clears the script.
+
+Q: Should I mirror the script?
+A: Mirror it for a single reflection in prompter glass. Leave it off when reading directly.
+
+#### Korean: 무료 오프라인 프롬프터와 영상 구독 앱, 어느 쪽이 맞을까요?
+
+다른 기기로 촬영한다면 웹 프롬프터부터 써 보세요. 자주 멈추거나 휴대폰 한 대로 촬영한다면 음성 추적이나 녹화 기능을 살펴보세요.
+
+- 속도: 저장한 대본에 속도와 멈춤 시간을 지정해요. (내 언어로 말할 때도 음성을 따라가나요?)
+- 카메라: 리허설과 반전 표시를 지원해요. 촬영은 별도예요. (한 기기에서 자막 작업까지 해야 하나요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**구독 전에 볼 기능**
+미국 App Store에는 Teleprompter for Video의 월간·연간 Premium이 있어요. 앱은 음성 연동 스크롤, 녹화, 자막을 소개해요. 필요한 기능이 어느 요금제에 있는지와 현지 갱신가를 확인하세요.
+
+**1분 리허설**
+120 WPM으로 영어 120단어를 읽으며 한 번 쉬어 보세요. 글이 앞서면 속도를 낮추세요. CuePrompt에서는 대본과 멈춤 시간을 저장해 반복할 수 있어요.
+
+https://apps.apple.com/us/app/teleprompter-for-video/id1139307843
+
+Q: 지금 오프라인 연습이 되나요?
+A: 무료 도구를 먼저 열고 연결을 끊은 뒤 탭을 유지하세요. 새로고침하면 대본이 사라져요.
+
+Q: 반전이 필요한가요?
+A: 반사판에 한 번 비추면 켜고 화면을 직접 읽을 때는 꺼 두세요.
+
+#### Japanese: 無料のオフラインプロンプターと動画サブスクの選び方
+
+別の機器で撮るなら、まずブラウザで試せます。間が多い場合やスマホ1台で撮る場合は音声連動や録画機能に価値があります。
+
+- 速度: 台本に速度と間を指定できます。 (使う言語で音声に追従しますか？)
+- カメラ: 練習と反転表示用です。撮影は別途行います。 (同じ端末で字幕も必要ですか？)
+- 提供状況: CuePromptはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**契約前に確認する機能**
+米国App StoreにはTeleprompter for Videoの月額・年額Premiumがあります。音声連動、録画、字幕が紹介されています。必要な機能の対象プランと地域の更新料金を確認しましょう。
+
+**1分間の練習**
+120 WPMで英語120語を読み、一度間を取ります。表示が先行したら速度を下げます。CuePromptでは台本と間を保存して繰り返せます。
+
+https://apps.apple.com/us/app/teleprompter-for-video/id1139307843
+
+Q: 今すぐオフラインで練習できますか？
+A: 無料ツールを読み込んでから切断し、タブを開いたまま使います。再読み込みで台本は消えます。
+
+Q: 反転は必要ですか？
+A: 反射板に一度映す場合はオン、画面を直接読む場合はオフにします。
+
+### PhotoPills and Sun Seeker alternatives for offline golden hour planning
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/photopills-sun-seeker-offline-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/photopills-sun-seeker-offline-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/photopills-sun-seeker-offline-alternative/
+
+#### English: PhotoPills and Sun Seeker alternatives for offline golden hour planning
+
+For a start time and shadow length, coordinates are enough. For a shot of the sun between two towers, a map or camera overlay can save a scouting trip.
+
+- Location: Save cities or coordinates and dates on the device. (Do you need to place a pin on a map?)
+- Light: Check sun and moon paths and model an obstruction by height and distance. (Do you need an AR preview in the field?)
+- Availability: SunArc is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**When an upfront purchase helps**
+Both US App Store pages list an upfront price. PhotoPills includes map planning for the sun, moon and Milky Way. Sun Seeker shows a solar path over the camera view. Check local pricing and device compatibility before buying.
+
+**Plan a portrait without a map**
+Enter the subject’s height and try two times near sunset. As altitude falls, the shadow grows in the direction opposite the sun. Check the actual horizon for walls and trees.
+
+https://apps.apple.com/us/app/photopills/id596026805 · https://apps.apple.com/us/app/sun-seeker-sunlight-tracker/id330247123
+
+Q: Is GPS required?
+A: The free calculator uses typed coordinates or eight city presets. Once loaded it needs no location permission or network.
+
+Q: Why can two planners disagree?
+A: Compare time zones, daylight saving and the chosen altitude limits. This tool uses −4° to +6° for golden hour.
+
+#### Korean: PhotoPills·Sun Seeker 대안으로 골든아워 계산하기
+
+촬영 시간과 그림자 길이는 좌표로 계산해요. 건물 두 동 사이로 해가 뜨는 구도를 찾으려면 지도나 카메라 오버레이가 유용해요.
+
+- 장소: 도시나 좌표와 날짜를 기기에 저장해요. (지도에서 지점을 찍어야 하나요?)
+- 빛: 해와 달의 경로를 보고 높이와 거리로 장애물 영향을 계산해요. (현장에서 AR로 미리 봐야 하나요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**선결제 앱이 유용할 때**
+미국 App Store에서 두 앱 모두 구매 가격을 표시해요. PhotoPills는 지도에서 해·달·은하수 구도를 계획하고 Sun Seeker는 카메라 화면에 태양 경로를 표시해요. 결제 전 국내 가격과 호환 기기를 확인하세요.
+
+**지도 없이 인물 촬영 준비하기**
+키를 입력하고 일몰 전 두 시각을 비교하세요. 고도가 낮아질수록 그림자가 해 반대쪽으로 길어져요. 현장에서는 벽이나 나무가 가리는지 살펴보세요.
+
+https://apps.apple.com/us/app/photopills/id596026805 · https://apps.apple.com/us/app/sun-seeker-sunlight-tracker/id330247123
+
+Q: GPS가 필요한가요?
+A: 무료 계산기는 좌표나 도시 8곳을 사용해요. 페이지를 연 뒤에는 위치 권한과 네트워크가 필요 없어요.
+
+Q: 계산기마다 결과가 다른 이유는요?
+A: 시간대와 서머타임, 기준 고도를 확인하세요. 여기서는 골든아워를 −4°~+6°로 계산해요.
+
+#### Japanese: PhotoPills・Sun Seekerの代わりにオフラインで撮影時間を調べる
+
+撮影時刻と影の長さは座標から計算できます。ビルの間に太陽を入れる構図なら地図やカメラへの重ね表示が役立ちます。
+
+- 場所: 都市や座標と日付を端末に保存します。 (地図で地点を指定しますか？)
+- 光: 太陽と月の軌道を確認し、障害物の高さと距離で遮光を試算します。 (現地でAR表示が必要ですか？)
+- 提供状況: SunArcはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**有料アプリが役立つ場面**
+米国App Storeではどちらも購入価格が表示されます。PhotoPillsは太陽・月・天の川の地図計画、Sun Seekerはカメラ上の太陽軌道に対応します。地域の価格と対応端末を確認しましょう。
+
+**地図なしでポートレートを計画**
+身長を入れて日没前の2時刻を比べます。高度が下がるほど太陽の反対側に影が伸びます。現地では壁や木の位置も確認します。
+
+https://apps.apple.com/us/app/photopills/id596026805 · https://apps.apple.com/us/app/sun-seeker-sunlight-tracker/id330247123
+
+Q: GPSは必要ですか？
+A: 無料計算機は座標入力か8都市から選べます。読み込み後は位置情報の許可も通信も不要です。
+
+Q: 時刻がアプリごとに違う理由は？
+A: 時差、夏時間、高度の基準を確認してください。ここでは−4°〜+6°を使います。
+
+### Offline WAV trimming or a voice recorder subscription?
+
+URLs: English https://sanda-kr.github.io/sanda-tools-hub/alternatives/voice-recorder-wav-trimmer-offline-alternative/ · Korean https://sanda-kr.github.io/sanda-tools-hub/ko/alternatives/voice-recorder-wav-trimmer-offline-alternative/ · Japanese https://sanda-kr.github.io/sanda-tools-hub/ja/alternatives/voice-recorder-wav-trimmer-offline-alternative/
+
+#### English: Offline WAV trimming or a voice recorder subscription?
+
+Already have a 16-bit PCM WAV? Trim a copy in the free browser tool. If you still need to capture an interview, choose a recorder based on how you will find and share a passage later.
+
+- Capture: Mark moments during a voice recording and replay a loop. (Do you need searchable text or just bookmarks?)
+- Output: Save an edited mono WAV separately from the take. (Can you export the format your editor needs?)
+- Availability: TapeCut is in pre-release and not yet in app stores. The free web tool on this site works today. (Is it available for your device and region?)
+
+**Check what actually needs a plan**
+TapMedia’s Voice Recorder & Audio Editor lists trimming, speed control and cloud export. Its US listing identifies call recording as subscription-based and also lists a monthly Pro bundle. That does not establish a paywall for basic trimming. Check your regional offer.
+
+**Test an edit before choosing**
+Select a few seconds of the demo tone. Add a short fade to each edge, listen at half speed and download. Open the copy to verify its length at normal speed.
+
+https://apps.apple.com/us/app/voice-recorder-audio-editor/id685310398
+
+Q: Can the web tool record my voice?
+A: It edits existing files up to 32 MiB and never asks for a microphone. TapeCut is a separate pre-release recorder.
+
+Q: Where does the audio go?
+A: Audio stays in browser memory until you download a new WAV. The page sends no audio to SANDA. Check whether your download folder syncs elsewhere.
+
+#### Korean: 오프라인 WAV 편집과 음성 녹음 앱 구독 비교
+
+이미 16비트 PCM WAV가 있다면 무료 웹 도구로 사본을 만드세요. 인터뷰를 녹음하기 전이라면 나중에 필요한 구간을 찾고 공유하는 방식부터 비교하세요.
+
+- 녹음: 녹음 중에 표시하고 구간을 반복 재생해요. (검색할 수 있는 텍스트가 필요한가요, 북마크면 충분한가요?)
+- 저장: 원본과 별도로 모노 WAV를 저장해요. (편집기에 맞는 형식으로 내보낼 수 있나요?)
+- 이용 가능 여부: 출시 준비 중이며 아직 앱스토어에 없어요. 이 사이트의 무료 웹 도구는 지금 바로 쓸 수 있어요. (사용 중인 기기와 지역에서 설치할 수 있나요?)
+
+**구독이 필요한 기능 확인하기**
+TapMedia의 Voice Recorder & Audio Editor는 자르기, 속도 조절, 클라우드 내보내기를 소개해요. 미국 설명은 통화 녹음에 구독이 필요하다고 밝히며 월간 Pro 묶음도 안내해요. 기본 자르기까지 유료라는 뜻은 아니에요. 현지 조건을 확인하세요.
+
+**직접 편집해 보기**
+데모 음에서 몇 초를 고르고 양끝에 짧은 페이드를 넣어 보세요. 절반 속도로 들은 후 저장하고 다시 열어 원래 속도에서 길이를 확인하세요.
+
+https://apps.apple.com/us/app/voice-recorder-audio-editor/id685310398
+
+Q: 웹에서 녹음도 되나요?
+A: 웹은 32 MiB 이하 파일을 편집하며 마이크를 쓰지 않아요. 녹음 앱 TapeCut은 출시 준비 중이에요.
+
+Q: 오디오는 어디에 저장되나요?
+A: 오디오는 브라우저 메모리에서 처리하고 새 WAV로 저장해요. SANDA에 전송하지 않아요. 다운로드 폴더의 동기화 설정은 따로 확인하세요.
+
+#### Japanese: オフラインWAV編集と録音アプリのサブスクを比較
+
+16ビットPCM WAVがあれば無料Webツールで切り出せます。これから取材するなら、後で該当箇所を探して渡す方法で録音アプリを選びましょう。
+
+- 録音: 録音中に目印を付け、区間を繰り返し再生します。 (文字検索が必要ですか？目印で足りますか？)
+- 保存: 元の録音とは別にモノラルWAVを保存します。 (編集ソフト用の形式で書き出せますか？)
+- 提供状況: TapeCutはリリース準備中で、まだストアにありません。このサイトの無料Webツールは今すぐ使えます。 (お使いの端末と地域で入手できますか？)
+
+**契約が必要な機能を確認**
+TapMediaのVoice Recorder & Audio Editorは切り出し、速度調整、クラウド出力を案内しています。米国版では通話録音に契約が必要で、月額Proも掲載されています。基本の切り出しまで有料とは限りません。地域の条件を確認しましょう。
+
+**編集を試して選ぶ**
+デモ音の数秒を選び、両端に短いフェードをかけます。半速で聴いて保存し、再度開いて通常速度で長さを確認しましょう。
+
+https://apps.apple.com/us/app/voice-recorder-audio-editor/id685310398
+
+Q: Webで録音できますか？
+A: Webは32 MiB以下のファイル編集用でマイクを使いません。録音用のTapeCutは公開準備中です。
+
+Q: 音声の保存先は？
+A: 音声はブラウザのメモリ内で処理し、新しいWAVとして保存します。SANDAへの送信はありません。保存先の同期設定も確認しましょう。
+
 Product names of other apps are trademarks of their respective owners; SANDA is not affiliated with them.
 
-## SANDA app directory (55)
+## SANDA app directory (58)
 
 ### FastWell
 
@@ -4656,3 +5031,30 @@ Product names of other apps are trademarks of their respective owners; SANDA is 
 - Status: Pre-release · not yet in app stores
 - Official page: EN https://sanda-kr.github.io/homepage/en/apps/keythock/ · KO https://sanda-kr.github.io/homepage/apps/keythock/ · JA https://sanda-kr.github.io/homepage/ja/apps/keythock/
 - Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/mechanical-keyboard-tester/
+
+### CuePrompt
+
+- ID: kr.sanda.cueprompt
+- Category: Script rehearsal
+- Summary: Rehearse saved scripts with timed pauses, stage cues and a mirrored reading surface.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/cueprompt/ · KO https://sanda-kr.github.io/homepage/apps/cueprompt/ · JA https://sanda-kr.github.io/homepage/ja/apps/cueprompt/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/teleprompter-online/
+
+### SunArc
+
+- ID: kr.sanda.sunarc
+- Category: Sun & shadow planner
+- Summary: Save shooting locations, check sun and moon paths and estimate when a building blocks direct light.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/sunarc/ · KO https://sanda-kr.github.io/homepage/apps/sunarc/ · JA https://sanda-kr.github.io/homepage/ja/apps/sunarc/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/golden-hour-calculator/
+
+### TapeCut
+
+- ID: kr.sanda.tapecut
+- Category: Voice recorder & WAV editor
+- Summary: Bookmark a take while recording, loop a passage and save an edited mono WAV copy.
+- Status: Pre-release · not yet in app stores
+- Official page: EN https://sanda-kr.github.io/homepage/en/apps/tapecut/ · KO https://sanda-kr.github.io/homepage/apps/tapecut/ · JA https://sanda-kr.github.io/homepage/ja/apps/tapecut/
+- Free web tool: https://sanda-kr.github.io/sanda-tools-hub/tools/audio-wav-trimmer/

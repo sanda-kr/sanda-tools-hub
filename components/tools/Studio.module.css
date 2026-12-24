@@ -1,0 +1,127 @@
+.deck {
+  --indigo: #91400c;
+  --indigo-strong: #632701;
+  font-variant-numeric: tabular-nums;
+}
+.deck input[type="range"],
+.sun input[type="range"] {
+  height: 48px;
+  min-width: 0;
+  margin: 0;
+}
+.deck textarea {
+  font-family: inherit;
+  line-height: 1.5;
+}
+.deck button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 14px;
+}
+.monitor {
+  background: #11171e;
+  color: #f6f8fb;
+  border-radius: 16px;
+  padding: 14px;
+}
+.monitor strong {
+  background: #343d49;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+.monitor .live {
+  background: #b62038;
+}
+.stage {
+  height: clamp(240px, 40vh, 440px);
+  overflow: hidden;
+  position: relative;
+  margin: 10px 0;
+}
+.stage::before {
+  content: "";
+  position: absolute;
+  inset: 30% 0 auto;
+  border-top: 2px solid #ffc45a;
+}
+.stage::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 30%;
+  border: 7px solid transparent;
+  border-left: 9px solid #ffc45a;
+  transform: translateY(-40%);
+}
+.stage div {
+  position: absolute;
+  top: 30%;
+  width: 100%;
+  padding: 0 12px;
+  line-height: 1.42;
+  font-weight: 650;
+  white-space: pre-wrap;
+}
+.track {
+  height: 4px;
+  background: #425267;
+}
+.track div {
+  height: 100%;
+  background: #ffc45a;
+}
+.sun {
+  --indigo: #84470a;
+  --indigo-soft: #fff1d5;
+  --indigo-strong: #6b3706;
+  font-variant-numeric: tabular-nums;
+}
+.horizon {
+  background: linear-gradient(115deg, #122441, #384267);
+  color: white;
+  padding: 20px;
+  border-radius: 16px;
+}
+.horizon b {
+  font-size: 18px;
+  color: #ffda8b;
+}
+.light {
+  height: 8px;
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 15px auto;
+  background: #6675aa;
+}
+.light span {
+  display: block;
+  height: 100%;
+  margin: auto;
+  background: linear-gradient(90deg, #ffad6b, #fff0ad, #ffad6b);
+}
+.wave {
+  touch-action: pan-y;
+  width: 100%;
+  height: 140px;
+  display: block;
+  cursor: crosshair;
+  margin: 10px auto;
+}
+.file {
+  padding: 4px;
+  font-size: 14px;
+  text-overflow: ellipsis;
+}
+.file::file-selector-button {
+  min-height: 48px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
